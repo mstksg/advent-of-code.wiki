@@ -29,10 +29,11 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2023/day01.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d01p]* / *[Code][d01g]*
+*[Prompt][d01p]* / *[Code][d01g]* / *[Standalone][d01s]*
 
 [d01p]: https://adventofcode.com/2023/day/1
 [d01g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day01.hs
+[d01s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2023/day01.md
 
 This year's day 1 was definitely a little spicier than most!  But Haskell's
 stream processing works well for us, again.
@@ -120,10 +121,11 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2023/day02.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d02p]* / *[Code][d02g]*
+*[Prompt][d02p]* / *[Code][d02g]* / *[Standalone][d02s]*
 
 [d02p]: https://adventofcode.com/2023/day/2
 [d02g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day02.hs
+[d02s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2023/day02.md
 
 This one was definitely a bit too heavy on the parsing side heh. But maybe the
 more interesting Haskell insight would be that we can use a nice data type --
@@ -210,10 +212,11 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2023/day03.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d03p]* / *[Code][d03g]*
+*[Prompt][d03p]* / *[Code][d03g]* / *[Standalone][d03s]*
 
 [d03p]: https://adventofcode.com/2023/day/3
 [d03g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day03.hs
+[d03s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2023/day03.md
 
 
 
@@ -249,10 +252,11 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2023/day04.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d04p]* / *[Code][d04g]*
+*[Prompt][d04p]* / *[Code][d04g]* / *[Standalone][d04s]*
 
 [d04p]: https://adventofcode.com/2023/day/4
 [d04g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day04.hs
+[d04s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2023/day04.md
 
 
 
@@ -288,10 +292,11 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2023/day05.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d05p]* / *[Code][d05g]*
+*[Prompt][d05p]* / *[Code][d05g]* / *[Standalone][d05s]*
 
 [d05p]: https://adventofcode.com/2023/day/5
 [d05g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day05.hs
+[d05s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2023/day05.md
 
 Another year and another puzzle where I feel like using Haskell's
 [data-interval][] is cheating :)  It lets us work with ranged intervals and
@@ -410,10 +415,11 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2023/day06.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d06p]* / *[Code][d06g]*
+*[Prompt][d06p]* / *[Code][d06g]* / *[Standalone][d06s]*
 
 [d06p]: https://adventofcode.com/2023/day/6
 [d06g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day06.hs
+[d06s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2023/day06.md
 
 
 
@@ -451,10 +457,11 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2023/day07.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d07p]* / *[Code][d07g]*
+*[Prompt][d07p]* / *[Code][d07g]* / *[Standalone][d07s]*
 
 [d07p]: https://adventofcode.com/2023/day/7
 [d07g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day07.hs
+[d07s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2023/day07.md
 
 
 
@@ -486,10 +493,11 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2023/day08.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d08p]* / *[Code][d08g]*
+*[Prompt][d08p]* / *[Code][d08g]* / *[Standalone][d08s]*
 
 [d08p]: https://adventofcode.com/2023/day/8
 [d08g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day08.hs
+[d08s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2023/day08.md
 
 
 
@@ -525,10 +533,11 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2023/day09.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d09p]* / *[Code][d09g]*
+*[Prompt][d09p]* / *[Code][d09g]* / *[Standalone][d09s]*
 
 [d09p]: https://adventofcode.com/2023/day/9
 [d09g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day09.hs
+[d09s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2023/day09.md
 
 
 
@@ -566,10 +575,11 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2023/day10.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d10p]* / *[Code][d10g]*
+*[Prompt][d10p]* / *[Code][d10g]* / *[Standalone][d10s]*
 
 [d10p]: https://adventofcode.com/2023/day/10
 [d10g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day10.hs
+[d10s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2023/day10.md
 
 
 
@@ -606,10 +616,11 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2023/day11.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d11p]* / *[Code][d11g]*
+*[Prompt][d11p]* / *[Code][d11g]* / *[Standalone][d11s]*
 
 [d11p]: https://adventofcode.com/2023/day/11
 [d11g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day11.hs
+[d11s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2023/day11.md
 
 
 
@@ -645,10 +656,11 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2023/day13.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d13p]* / *[Code][d13g]*
+*[Prompt][d13p]* / *[Code][d13g]* / *[Standalone][d13s]*
 
 [d13p]: https://adventofcode.com/2023/day/13
 [d13g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day13.hs
+[d13s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2023/day13.md
 
 
 
@@ -684,10 +696,11 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2023/day14.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d14p]* / *[Code][d14g]*
+*[Prompt][d14p]* / *[Code][d14g]* / *[Standalone][d14s]*
 
 [d14p]: https://adventofcode.com/2023/day/14
 [d14g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day14.hs
+[d14s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2023/day14.md
 
 
 
@@ -724,10 +737,11 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2023/day15.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d15p]* / *[Code][d15g]*
+*[Prompt][d15p]* / *[Code][d15g]* / *[Standalone][d15s]*
 
 [d15p]: https://adventofcode.com/2023/day/15
 [d15g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day15.hs
+[d15s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2023/day15.md
 
 
 
@@ -763,10 +777,11 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2023/day17.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d17p]* / *[Code][d17g]*
+*[Prompt][d17p]* / *[Code][d17g]* / *[Standalone][d17s]*
 
 [d17p]: https://adventofcode.com/2023/day/17
 [d17g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day17.hs
+[d17s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2023/day17.md
 
 
 
@@ -804,10 +819,11 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2023/day19.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d19p]* / *[Code][d19g]*
+*[Prompt][d19p]* / *[Code][d19g]* / *[Standalone][d19s]*
 
 [d19p]: https://adventofcode.com/2023/day/19
 [d19g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day19.hs
+[d19s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2023/day19.md
 
 
 
