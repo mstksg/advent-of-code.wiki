@@ -1,4 +1,6 @@
-This is my super-repository of Advent of Code -- sources and in-depth
-reflections for all of my solutions!
+Check out the reflections page for each year!
 
-It's all Haskell for now but maybe it'll be more in the future?
+* <https://github.com/mstksg/advent-of-code/wiki/Reflections-2020>
+
+* <https://github.com/mstksg/advent-of-code/wiki/Reflections-2023>
+
