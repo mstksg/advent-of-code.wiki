@@ -1,8 +1,3 @@
-Reflections
-===========
-
-2020 / 2023
-
 Day 1
 ------
 
@@ -11,11 +6,10 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2020/day01.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d01p]* / *[Code][d01g]* / *[Rendered][d01h]*
+*[Prompt][d01p]* / *[Code][d01g]*
 
 [d01p]: https://adventofcode.com/2020/day/1
-[d01g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC/Challenge/Day01.hs
-[d01h]: https://mstksg.github.io/advent-of-code/2020/AOC.Challenge.Day01.html
+[d01g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC01/Day01.hs
 
 So there's a simple-ish Haskell solution for these problems,
 
@@ -150,11 +144,10 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2020/day02.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d02p]* / *[Code][d02g]* / *[Rendered][d02h]*
+*[Prompt][d02p]* / *[Code][d02g]*
 
 [d02p]: https://adventofcode.com/2020/day/2
-[d02g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC/Challenge/Day02.hs
-[d02h]: https://mstksg.github.io/advent-of-code/2020/AOC.Challenge.Day02.html
+[d02g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC02/Day02.hs
 
 Day 2, not too bad for Haskell either :)
 
@@ -244,11 +237,10 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2020/day03.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d03p]* / *[Code][d03g]* / *[Rendered][d03h]*
+*[Prompt][d03p]* / *[Code][d03g]*
 
 [d03p]: https://adventofcode.com/2020/day/3
-[d03g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC/Challenge/Day03.hs
-[d03h]: https://mstksg.github.io/advent-of-code/2020/AOC.Challenge.Day03.html
+[d03g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC03/Day03.hs
 
 Here I'm going to list two methods --- one that involves pre-building a set to
 check if a tree is at a given point, and the other involves just a single
@@ -426,11 +418,10 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2020/day04.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d04p]* / *[Code][d04g]* / *[Rendered][d04h]*
+*[Prompt][d04p]* / *[Code][d04g]*
 
 [d04p]: https://adventofcode.com/2020/day/4
-[d04g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC/Challenge/Day04.hs
-[d04h]: https://mstksg.github.io/advent-of-code/2020/AOC.Challenge.Day04.html
+[d04g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC04/Day04.hs
 
 I almost hit the leaderboard today, but hit the 1 minute timeout because I
 didn't read carefully enough to treat `cid` as optional ;\_;
@@ -836,11 +827,10 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2020/day05.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d05p]* / *[Code][d05g]* / *[Rendered][d05h]*
+*[Prompt][d05p]* / *[Code][d05g]*
 
 [d05p]: https://adventofcode.com/2020/day/5
-[d05g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC/Challenge/Day05.hs
-[d05h]: https://mstksg.github.io/advent-of-code/2020/AOC.Challenge.Day05.html
+[d05g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC05/Day05.hs
 
 So, compared to yesterday's, this was decently chill :)
 
@@ -970,11 +960,10 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2020/day06.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d06p]* / *[Code][d06g]* / *[Rendered][d06h]*
+*[Prompt][d06p]* / *[Code][d06g]*
 
 [d06p]: https://adventofcode.com/2020/day/6
-[d06g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC/Challenge/Day06.hs
-[d06h]: https://mstksg.github.io/advent-of-code/2020/AOC.Challenge.Day06.html
+[d06g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC06/Day06.hs
 
 Another day that is fairly straightforward in Haskell, I feel!  But in other
 languages that support functional approaches, it should be straightforward as
@@ -1052,11 +1041,10 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2020/day07.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d07p]* / *[Code][d07g]* / *[Rendered][d07h]*
+*[Prompt][d07p]* / *[Code][d07g]*
 
 [d07p]: https://adventofcode.com/2020/day/7
-[d07g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC/Challenge/Day07.hs
-[d07h]: https://mstksg.github.io/advent-of-code/2020/AOC.Challenge.Day07.html
+[d07g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC07/Day07.hs
 
 Another AoC staple, a graph search that can be solved with recursive knot
 tying!  The last one I remember off the top of my head was [2019 Day
@@ -1212,11 +1200,10 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2020/day08.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d08p]* / *[Code][d08g]* / *[Rendered][d08h]*
+*[Prompt][d08p]* / *[Code][d08g]*
 
 [d08p]: https://adventofcode.com/2020/day/8
-[d08g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC/Challenge/Day08.hs
-[d08h]: https://mstksg.github.io/advent-of-code/2020/AOC.Challenge.Day08.html
+[d08g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC08/Day08.hs
 
 Nothing tooooo complicated about today's, I feel: it is another staple of
 AoC --- simulating a virtual machine! :)  Only this time our program is
@@ -1551,11 +1538,10 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2020/day09.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d09p]* / *[Code][d09g]* / *[Rendered][d09h]*
+*[Prompt][d09p]* / *[Code][d09g]*
 
 [d09p]: https://adventofcode.com/2020/day/9
-[d09g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC/Challenge/Day09.hs
-[d09h]: https://mstksg.github.io/advent-of-code/2020/AOC.Challenge.Day09.html
+[d09g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC09/Day09.hs
 
 Let's tackle day 9!
 
@@ -1679,11 +1665,10 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2020/day10.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d10p]* / *[Code][d10g]* / *[Rendered][d10h]*
+*[Prompt][d10p]* / *[Code][d10g]*
 
 [d10p]: https://adventofcode.com/2020/day/10
-[d10g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC/Challenge/Day10.hs
-[d10h]: https://mstksg.github.io/advent-of-code/2020/AOC.Challenge.Day10.html
+[d10g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC10/Day10.hs
 
 Today is another day where the "automatically build a memoized recursive map"
 in Haskell really shines :)  It's essentially the same problem as Day 7.
@@ -1791,11 +1776,10 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2020/day11.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d11p]* / *[Code][d11g]* / *[Rendered][d11h]*
+*[Prompt][d11p]* / *[Code][d11g]*
 
 [d11p]: https://adventofcode.com/2020/day/11
-[d11g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC/Challenge/Day11.hs
-[d11h]: https://mstksg.github.io/advent-of-code/2020/AOC.Challenge.Day11.html
+[d11g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC11/Day11.hs
 
 My first day on the leaderboard! :D  21 / 352.  Had a big dip on my second part
 because I had some silly typos that were difficult to catch in the moment D:
@@ -1951,11 +1935,10 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2020/day12.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d12p]* / *[Code][d12g]* / *[Rendered][d12h]*
+*[Prompt][d12p]* / *[Code][d12g]*
 
 [d12p]: https://adventofcode.com/2020/day/12
-[d12g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC/Challenge/Day12.hs
-[d12h]: https://mstksg.github.io/advent-of-code/2020/AOC.Challenge.Day12.html
+[d12g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC12/Day12.hs
 
 Hello!  Today's puzzle for me ended up a neat exercise in fitting together
 simple parts into something fun.
@@ -2169,11 +2152,10 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2020/day13.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d13p]* / *[Code][d13g]* / *[Rendered][d13h]*
+*[Prompt][d13p]* / *[Code][d13g]*
 
 [d13p]: https://adventofcode.com/2020/day/13
-[d13g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC/Challenge/Day13.hs
-[d13h]: https://mstksg.github.io/advent-of-code/2020/AOC.Challenge.Day13.html
+[d13g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC13/Day13.hs
 
 Aw man, I feel like I would have leaderboarded today had I not been busy :'(
 These type of number theory problems are the ones I usually do well on.
@@ -2279,11 +2261,10 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2020/day14.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d14p]* / *[Code][d14g]* / *[Rendered][d14h]*
+*[Prompt][d14p]* / *[Code][d14g]*
 
 [d14p]: https://adventofcode.com/2020/day/14
-[d14g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC/Challenge/Day14.hs
-[d14h]: https://mstksg.github.io/advent-of-code/2020/AOC.Challenge.Day14.html
+[d14g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC14/Day14.hs
 
 I guess today is a "here's the algorithm, now implement it" puzzle, to
 contrast/take a break from yesterday's "here's the goal, figure out the
@@ -2430,11 +2411,10 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2020/day15.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d15p]* / *[Code][d15g]* / *[Rendered][d15h]*
+*[Prompt][d15p]* / *[Code][d15g]*
 
 [d15p]: https://adventofcode.com/2020/day/15
-[d15g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC/Challenge/Day15.hs
-[d15h]: https://mstksg.github.io/advent-of-code/2020/AOC.Challenge.Day15.html
+[d15g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC15/Day15.hs
 
 So it is yet another "here's the algorithm, implement it" days again!  Only the
 challenge this time is...you should probably implement it to be really fast!
@@ -2574,11 +2554,10 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2020/day16.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d16p]* / *[Code][d16g]* / *[Rendered][d16h]*
+*[Prompt][d16p]* / *[Code][d16g]*
 
 [d16p]: https://adventofcode.com/2020/day/16
-[d16g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC/Challenge/Day16.hs
-[d16h]: https://mstksg.github.io/advent-of-code/2020/AOC.Challenge.Day16.html
+[d16g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC16/Day16.hs
 
 Today was a nice little self-contained constraint satisfaction problem!  Well,
 it didn't have to be (apparently), but it was fun as one :)
@@ -2729,11 +2708,10 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2020/day17.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d17p]* / *[Code][d17g]* / *[Rendered][d17h]*
+*[Prompt][d17p]* / *[Code][d17g]*
 
 [d17p]: https://adventofcode.com/2020/day/17
-[d17g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC/Challenge/Day17.hs
-[d17h]: https://mstksg.github.io/advent-of-code/2020/AOC.Challenge.Day17.html
+[d17g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC17/Day17.hs
 
 Neat, Game of Life! :D  Actually, the 3D/4D twist does make a big impact for
 the best method we'd pick: we run into the [curse of
@@ -2897,11 +2875,10 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2020/day18.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d18p]* / *[Code][d18g]* / *[Rendered][d18h]*
+*[Prompt][d18p]* / *[Code][d18g]*
 
 [d18p]: https://adventofcode.com/2020/day/18
-[d18g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC/Challenge/Day18.hs
-[d18h]: https://mstksg.github.io/advent-of-code/2020/AOC.Challenge.Day18.html
+[d18g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC18/Day18.hs
 
 Let's parse with parser combinators!
 
@@ -3048,11 +3025,10 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2020/day19.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d19p]* / *[Code][d19g]* / *[Rendered][d19h]*
+*[Prompt][d19p]* / *[Code][d19g]*
 
 [d19p]: https://adventofcode.com/2020/day/19
-[d19g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC/Challenge/Day19.hs
-[d19h]: https://mstksg.github.io/advent-of-code/2020/AOC.Challenge.Day19.html
+[d19g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC19/Day19.hs
 
 I had originally solved this puzzle using recursive knot tying and a funky
 custom Monad --- the writeup for that is [available online
@@ -3320,11 +3296,10 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2020/day20.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d20p]* / *[Code][d20g]* / *[Rendered][d20h]*
+*[Prompt][d20p]* / *[Code][d20g]*
 
 [d20p]: https://adventofcode.com/2020/day/20
-[d20g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC/Challenge/Day20.hs
-[d20h]: https://mstksg.github.io/advent-of-code/2020/AOC.Challenge.Day20.html
+[d20g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC20/Day20.hs
 
 Ah, the infamous Day 20 :)  I actually went through a few different possible
 solutions for this before settling on the one I have now.  It also pushed me to
@@ -3605,11 +3580,10 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2020/day21.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d21p]* / *[Code][d21g]* / *[Rendered][d21h]*
+*[Prompt][d21p]* / *[Code][d21g]*
 
 [d21p]: https://adventofcode.com/2020/day/21
-[d21g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC/Challenge/Day21.hs
-[d21h]: https://mstksg.github.io/advent-of-code/2020/AOC.Challenge.Day21.html
+[d21g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC21/Day21.hs
 
 Another nice self-contained constraint satisfaction problem, along the lines of
 [Day
@@ -3732,11 +3706,10 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2020/day22.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d22p]* / *[Code][d22g]* / *[Rendered][d22h]*
+*[Prompt][d22p]* / *[Code][d22g]*
 
 [d22p]: https://adventofcode.com/2020/day/22
-[d22g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC/Challenge/Day22.hs
-[d22h]: https://mstksg.github.io/advent-of-code/2020/AOC.Challenge.Day22.html
+[d22g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC22/Day22.hs
 
 This one can be a fun exercise in explicit/direct tail recursion :)  It's a
 straightforward implementation of an "imperative" algorithm, but we actually
@@ -3959,11 +3932,10 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2020/day23.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d23p]* / *[Code][d23g]* / *[Rendered][d23h]*
+*[Prompt][d23p]* / *[Code][d23g]*
 
 [d23p]: https://adventofcode.com/2020/day/23
-[d23g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC/Challenge/Day23.hs
-[d23h]: https://mstksg.github.io/advent-of-code/2020/AOC.Challenge.Day23.html
+[d23g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC23/Day23.hs
 
 Day 23 -- this one definitely stumped me a while, and it was the first one to
 take me more than 24 hours!
@@ -4177,11 +4149,10 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2020/day24.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d24p]* / *[Code][d24g]* / *[Rendered][d24h]*
+*[Prompt][d24p]* / *[Code][d24g]*
 
 [d24p]: https://adventofcode.com/2020/day/24
-[d24g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC/Challenge/Day24.hs
-[d24h]: https://mstksg.github.io/advent-of-code/2020/AOC.Challenge.Day24.html
+[d24g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC24/Day24.hs
 
 Day 24 brings us our third cellular automata puzzle of the year! :D  The other
 ones were [Day
@@ -4320,11 +4291,10 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2020/day25.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Prompt][d25p]* / *[Code][d25g]* / *[Rendered][d25h]*
+*[Prompt][d25p]* / *[Code][d25g]*
 
 [d25p]: https://adventofcode.com/2020/day/25
-[d25g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC/Challenge/Day25.hs
-[d25h]: https://mstksg.github.io/advent-of-code/2020/AOC.Challenge.Day25.html
+[d25g]: https://github.com/mstksg/advent-of-code/blob/master/2020/AOC25/Day25.hs
 
 Merry Christmas everyone, it's December 25th :D
 
@@ -4384,5 +4354,4 @@ variance introduced by outliers: 13% (moderately inflated)
 
 * parsing and formatting times excluded
 ```
-
 
