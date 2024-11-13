@@ -1,6 +1,9 @@
-2020 / [2023](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023)
+           2020 / [2023](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023)
 
-* [Day 1](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020#day-1)
+           Table of Contents
+.          -----------------
+
+           * [Day 1](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020#day-1)
 * [Day 2](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020#day-2)
 * [Day 3](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020#day-3)
 * [Day 4](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020#day-4)
