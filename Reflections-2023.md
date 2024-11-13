@@ -1,3 +1,23 @@
+[2020](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020) / 2023
+
+* [Day 1](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-1)
+* [Day 2](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-2)
+* [Day 3](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-3)
+* [Day 4](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-4)
+* [Day 5](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-5)
+* [Day 6](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-6)
+* [Day 7](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-7)
+* [Day 8](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-8)
+* [Day 9](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-9)
+* [Day 10](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-10)
+* [Day 11](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-11)
+* [Day 13](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-13)
+* [Day 14](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-14)
+* [Day 15](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-15)
+* [Day 17](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-17)
+* [Day 19](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-19)
+
+
 Day 1
 ------
 
@@ -810,4 +830,5 @@ variance introduced by outliers: 19% (moderately inflated)
 
 * parsing and formatting times excluded
 ```
+
 
