@@ -5,6 +5,21 @@ Table of Contents
 
 * [Day 1](https://github.com/mstksg/advent-of-code/wiki/Reflections-2021#day-1)
 * [Day 2](https://github.com/mstksg/advent-of-code/wiki/Reflections-2021#day-2)
+* [Day 3](https://github.com/mstksg/advent-of-code/wiki/Reflections-2021#day-3)
+* [Day 4](https://github.com/mstksg/advent-of-code/wiki/Reflections-2021#day-4)
+* [Day 5](https://github.com/mstksg/advent-of-code/wiki/Reflections-2021#day-5)
+* [Day 6](https://github.com/mstksg/advent-of-code/wiki/Reflections-2021#day-6)
+* [Day 7](https://github.com/mstksg/advent-of-code/wiki/Reflections-2021#day-7)
+* [Day 8](https://github.com/mstksg/advent-of-code/wiki/Reflections-2021#day-8)
+* [Day 9](https://github.com/mstksg/advent-of-code/wiki/Reflections-2021#day-9)
+* [Day 10](https://github.com/mstksg/advent-of-code/wiki/Reflections-2021#day-10)
+* [Day 11](https://github.com/mstksg/advent-of-code/wiki/Reflections-2021#day-11)
+* [Day 12](https://github.com/mstksg/advent-of-code/wiki/Reflections-2021#day-12)
+* [Day 13](https://github.com/mstksg/advent-of-code/wiki/Reflections-2021#day-13)
+* [Day 14](https://github.com/mstksg/advent-of-code/wiki/Reflections-2021#day-14)
+* [Day 15](https://github.com/mstksg/advent-of-code/wiki/Reflections-2021#day-15)
+* [Day 16](https://github.com/mstksg/advent-of-code/wiki/Reflections-2021#day-16)
+* [Day 17](https://github.com/mstksg/advent-of-code/wiki/Reflections-2021#day-17)
 
 
 Day 1
@@ -60,6 +75,27 @@ Anyway the parsing in Haskell is straightforward, at least -- we can just do
 -> Int` over each line.  Ta dah!  Fun start to the year :)
 
 
+### Day 1 Benchmarks
+
+```
+>> Day 01a
+benchmarking...
+time                 21.56 μs   (21.53 μs .. 21.59 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 21.55 μs   (21.53 μs .. 21.58 μs)
+std dev              79.03 ns   (62.41 ns .. 111.6 ns)
+
+* parsing and formatting times excluded
+
+>> Day 01b
+benchmarking...
+time                 19.43 μs   (19.39 μs .. 19.47 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 19.36 μs   (19.31 μs .. 19.41 μs)
+std dev              146.8 ns   (116.7 ns .. 199.0 ns)
+
+* parsing and formatting times excluded
+```
 
 
 
@@ -229,5 +265,628 @@ matrix that ended up doing the same thing after some symbolic analysis.)
 the action in terms of how it acts on points!)
 
 
+### Day 2 Benchmarks
+
+```
+>> Day 02a
+benchmarking...
+time                 2.068 μs   (2.065 μs .. 2.071 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 2.085 μs   (2.075 μs .. 2.108 μs)
+std dev              50.18 ns   (32.67 ns .. 74.33 ns)
+variance introduced by outliers: 29% (moderately inflated)
+
+* parsing and formatting times excluded
+
+>> Day 02b
+benchmarking...
+time                 959.8 μs   (957.4 μs .. 962.7 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 954.7 μs   (952.9 μs .. 957.2 μs)
+std dev              7.530 μs   (6.116 μs .. 9.523 μs)
+```
+
+
+
+Day 3
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2021/day03.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Prompt][d03p]* / *[Code][d03g]* / *[Standalone][d03s]*
+
+[d03p]: https://adventofcode.com/2021/day/3
+[d03g]: https://github.com/mstksg/advent-of-code/blob/master/2021/AOC2021/Day03.hs
+[d03s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2021/day03.md
+
+
+
+### Day 3 Benchmarks
+
+```
+>> Day 03a
+benchmarking...
+time                 443.6 μs   (442.8 μs .. 444.6 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 445.0 μs   (444.4 μs .. 445.5 μs)
+std dev              1.850 μs   (1.556 μs .. 2.238 μs)
+
+* parsing and formatting times excluded
+
+>> Day 03b
+benchmarking...
+time                 275.0 μs   (274.6 μs .. 275.3 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 273.4 μs   (272.7 μs .. 274.0 μs)
+std dev              2.242 μs   (1.825 μs .. 2.680 μs)
+
+* parsing and formatting times excluded
+```
+
+
+
+Day 4
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2021/day04.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Prompt][d04p]* / *[Code][d04g]* / *[Standalone][d04s]*
+
+[d04p]: https://adventofcode.com/2021/day/4
+[d04g]: https://github.com/mstksg/advent-of-code/blob/master/2021/AOC2021/Day04.hs
+[d04s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2021/day04.md
+
+
+
+### Day 4 Benchmarks
+
+```
+>> Day 04a
+benchmarking...
+time                 226.6 μs   (226.0 μs .. 227.1 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 225.2 μs   (224.6 μs .. 225.7 μs)
+std dev              1.823 μs   (1.438 μs .. 2.116 μs)
+
+* parsing and formatting times excluded
+
+>> Day 04b
+benchmarking...
+time                 544.0 μs   (537.8 μs .. 551.2 μs)
+                     0.999 R²   (0.998 R² .. 1.000 R²)
+mean                 541.4 μs   (539.2 μs .. 545.3 μs)
+std dev              10.43 μs   (6.177 μs .. 18.27 μs)
+variance introduced by outliers: 10% (moderately inflated)
+
+* parsing and formatting times excluded
+```
+
+
+
+Day 5
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2021/day05.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Prompt][d05p]* / *[Code][d05g]* / *[Standalone][d05s]*
+
+[d05p]: https://adventofcode.com/2021/day/5
+[d05g]: https://github.com/mstksg/advent-of-code/blob/master/2021/AOC2021/Day05.hs
+[d05s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2021/day05.md
+
+
+
+### Day 5 Benchmarks
+
+```
+>> Day 05a
+benchmarking...
+time                 2.276 ms   (2.245 ms .. 2.303 ms)
+                     0.998 R²   (0.997 R² .. 0.999 R²)
+mean                 2.239 ms   (2.219 ms .. 2.262 ms)
+std dev              80.14 μs   (65.88 μs .. 107.1 μs)
+variance introduced by outliers: 21% (moderately inflated)
+
+* parsing and formatting times excluded
+
+>> Day 05b
+benchmarking...
+time                 12.80 ms   (12.71 ms .. 12.88 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 12.87 ms   (12.83 ms .. 12.89 ms)
+std dev              79.03 μs   (63.31 μs .. 100.3 μs)
+
+* parsing and formatting times excluded
+```
+
+
+
+Day 6
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2021/day06.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Prompt][d06p]* / *[Code][d06g]* / *[Standalone][d06s]*
+
+[d06p]: https://adventofcode.com/2021/day/6
+[d06g]: https://github.com/mstksg/advent-of-code/blob/master/2021/AOC2021/Day06.hs
+[d06s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2021/day06.md
+
+
+
+### Day 6 Benchmarks
+
+```
+>> Day 06a
+benchmarking...
+time                 5.432 μs   (5.421 μs .. 5.442 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 5.440 μs   (5.431 μs .. 5.446 μs)
+std dev              27.96 ns   (24.50 ns .. 34.53 ns)
+
+* parsing and formatting times excluded
+
+>> Day 06b
+benchmarking...
+time                 5.431 μs   (5.420 μs .. 5.445 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 5.419 μs   (5.415 μs .. 5.430 μs)
+std dev              20.29 ns   (14.85 ns .. 27.37 ns)
+
+* parsing and formatting times excluded
+```
+
+
+
+Day 7
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2021/day07.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Prompt][d07p]* / *[Code][d07g]* / *[Standalone][d07s]*
+
+[d07p]: https://adventofcode.com/2021/day/7
+[d07g]: https://github.com/mstksg/advent-of-code/blob/master/2021/AOC2021/Day07.hs
+[d07s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2021/day07.md
+
+
+
+### Day 7 Benchmarks
+
+```
+>> Day 07a
+benchmarking...
+time                 257.5 μs   (256.2 μs .. 259.9 μs)
+                     0.998 R²   (0.995 R² .. 1.000 R²)
+mean                 257.4 μs   (256.0 μs .. 262.6 μs)
+std dev              8.661 μs   (488.2 ns .. 18.40 μs)
+variance introduced by outliers: 29% (moderately inflated)
+
+* parsing and formatting times excluded
+
+>> Day 07b
+benchmarking...
+time                 269.8 μs   (269.4 μs .. 270.4 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 269.9 μs   (269.7 μs .. 270.6 μs)
+std dev              1.198 μs   (979.5 ns .. 1.585 μs)
+
+* parsing and formatting times excluded
+```
+
+
+
+Day 8
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2021/day08.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Prompt][d08p]* / *[Code][d08g]* / *[Standalone][d08s]*
+
+[d08p]: https://adventofcode.com/2021/day/8
+[d08g]: https://github.com/mstksg/advent-of-code/blob/master/2021/AOC2021/Day08.hs
+[d08s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2021/day08.md
+
+
+
+### Day 8 Benchmarks
+
+```
+>> Day 08a
+benchmarking...
+time                 30.57 μs   (30.52 μs .. 30.61 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 30.54 μs   (30.52 μs .. 30.58 μs)
+std dev              92.33 ns   (75.65 ns .. 122.4 ns)
+
+* parsing and formatting times excluded
+
+>> Day 08b
+benchmarking...
+time                 312.0 μs   (306.1 μs .. 318.4 μs)
+                     0.998 R²   (0.996 R² .. 0.999 R²)
+mean                 318.3 μs   (314.4 μs .. 327.4 μs)
+std dev              18.23 μs   (7.567 μs .. 33.67 μs)
+variance introduced by outliers: 54% (severely inflated)
+
+* parsing and formatting times excluded
+```
+
+
+
+Day 9
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2021/day09.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Prompt][d09p]* / *[Code][d09g]* / *[Standalone][d09s]*
+
+[d09p]: https://adventofcode.com/2021/day/9
+[d09g]: https://github.com/mstksg/advent-of-code/blob/master/2021/AOC2021/Day09.hs
+[d09s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2021/day09.md
+
+
+
+### Day 9 Benchmarks
+
+```
+>> Day 09a
+benchmarking...
+time                 851.5 μs   (849.9 μs .. 853.1 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 852.0 μs   (850.8 μs .. 853.2 μs)
+std dev              4.482 μs   (3.088 μs .. 6.365 μs)
+
+* parsing and formatting times excluded
+
+>> Day 09b
+benchmarking...
+time                 2.703 ms   (2.697 ms .. 2.710 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 2.679 ms   (2.673 ms .. 2.684 ms)
+std dev              19.23 μs   (16.05 μs .. 25.50 μs)
+
+* parsing and formatting times excluded
+```
+
+
+
+Day 10
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2021/day10.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Prompt][d10p]* / *[Code][d10g]* / *[Standalone][d10s]*
+
+[d10p]: https://adventofcode.com/2021/day/10
+[d10g]: https://github.com/mstksg/advent-of-code/blob/master/2021/AOC2021/Day10.hs
+[d10s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2021/day10.md
+
+
+
+### Day 10 Benchmarks
+
+```
+>> Day 10a
+benchmarking...
+time                 38.41 μs   (38.32 μs .. 38.55 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 38.36 μs   (38.31 μs .. 38.44 μs)
+std dev              237.6 ns   (188.0 ns .. 331.4 ns)
+
+* parsing and formatting times excluded
+
+>> Day 10b
+benchmarking...
+time                 44.86 μs   (44.24 μs .. 45.50 μs)
+                     0.999 R²   (0.998 R² .. 1.000 R²)
+mean                 44.10 μs   (43.95 μs .. 44.43 μs)
+std dev              764.1 ns   (402.1 ns .. 1.398 μs)
+variance introduced by outliers: 13% (moderately inflated)
+
+* parsing and formatting times excluded
+```
+
+
+
+Day 11
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2021/day11.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Prompt][d11p]* / *[Code][d11g]* / *[Standalone][d11s]*
+
+[d11p]: https://adventofcode.com/2021/day/11
+[d11g]: https://github.com/mstksg/advent-of-code/blob/master/2021/AOC2021/Day11.hs
+[d11s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2021/day11.md
+
+
+
+### Day 11 Benchmarks
+
+```
+>> Day 11a
+benchmarking...
+time                 5.651 ms   (5.620 ms .. 5.739 ms)
+                     0.998 R²   (0.992 R² .. 1.000 R²)
+mean                 5.681 ms   (5.654 ms .. 5.762 ms)
+std dev              146.8 μs   (17.72 μs .. 280.0 μs)
+
+* parsing and formatting times excluded
+
+>> Day 11b
+benchmarking...
+time                 11.18 ms   (11.15 ms .. 11.21 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 11.19 ms   (11.18 ms .. 11.20 ms)
+std dev              28.54 μs   (21.73 μs .. 37.19 μs)
+
+* parsing and formatting times excluded
+```
+
+
+
+Day 12
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2021/day12.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Prompt][d12p]* / *[Code][d12g]* / *[Standalone][d12s]*
+
+[d12p]: https://adventofcode.com/2021/day/12
+[d12g]: https://github.com/mstksg/advent-of-code/blob/master/2021/AOC2021/Day12.hs
+[d12s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2021/day12.md
+
+
+
+### Day 12 Benchmarks
+
+```
+>> Day 12a
+benchmarking...
+time                 2.712 ms   (2.701 ms .. 2.726 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 2.706 ms   (2.702 ms .. 2.714 ms)
+std dev              15.19 μs   (6.637 μs .. 27.74 μs)
+
+>> Day 12b
+benchmarking...
+time                 83.12 ms   (82.73 ms .. 83.45 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 83.35 ms   (83.21 ms .. 83.59 ms)
+std dev              330.7 μs   (201.8 μs .. 499.5 μs)
+```
+
+
+
+Day 13
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2021/day13.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Prompt][d13p]* / *[Code][d13g]* / *[Standalone][d13s]*
+
+[d13p]: https://adventofcode.com/2021/day/13
+[d13g]: https://github.com/mstksg/advent-of-code/blob/master/2021/AOC2021/Day13.hs
+[d13s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2021/day13.md
+
+
+
+### Day 13 Benchmarks
+
+```
+>> Day 13a
+benchmarking...
+time                 178.2 μs   (178.1 μs .. 178.4 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 178.0 μs   (177.9 μs .. 178.2 μs)
+std dev              481.7 ns   (410.0 ns .. 569.1 ns)
+
+* parsing and formatting times excluded
+
+>> Day 13b
+benchmarking...
+time                 445.8 μs   (444.9 μs .. 446.8 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 446.2 μs   (445.5 μs .. 446.8 μs)
+std dev              2.269 μs   (1.865 μs .. 2.807 μs)
+
+* parsing and formatting times excluded
+```
+
+
+
+Day 14
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2021/day14.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Prompt][d14p]* / *[Code][d14g]* / *[Standalone][d14s]*
+
+[d14p]: https://adventofcode.com/2021/day/14
+[d14g]: https://github.com/mstksg/advent-of-code/blob/master/2021/AOC2021/Day14.hs
+[d14s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2021/day14.md
+
+
+
+### Day 14 Benchmarks
+
+```
+>> Day 14a
+benchmarking...
+time                 168.0 μs   (167.7 μs .. 168.4 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 168.3 μs   (168.1 μs .. 168.5 μs)
+std dev              639.8 ns   (510.7 ns .. 882.4 ns)
+
+* parsing and formatting times excluded
+
+>> Day 14b
+benchmarking...
+time                 704.3 μs   (703.4 μs .. 705.1 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 704.4 μs   (703.7 μs .. 705.2 μs)
+std dev              2.520 μs   (1.972 μs .. 3.377 μs)
+
+* parsing and formatting times excluded
+```
+
+
+
+Day 15
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2021/day15.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Prompt][d15p]* / *[Code][d15g]* / *[Standalone][d15s]*
+
+[d15p]: https://adventofcode.com/2021/day/15
+[d15g]: https://github.com/mstksg/advent-of-code/blob/master/2021/AOC2021/Day15.hs
+[d15s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2021/day15.md
+
+
+
+### Day 15 Benchmarks
+
+```
+>> Day 15a
+benchmarking...
+time                 36.30 ms   (35.96 ms .. 36.74 ms)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 35.88 ms   (35.65 ms .. 36.06 ms)
+std dev              476.5 μs   (322.4 μs .. 689.0 μs)
+
+* parsing and formatting times excluded
+
+>> Day 15b
+benchmarking...
+time                 1.450 s    (1.414 s .. 1.525 s)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 1.447 s    (1.435 s .. 1.458 s)
+std dev              13.92 ms   (8.694 ms .. 16.94 ms)
+variance introduced by outliers: 19% (moderately inflated)
+
+* parsing and formatting times excluded
+```
+
+
+
+Day 16
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2021/day16.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Prompt][d16p]* / *[Code][d16g]* / *[Standalone][d16s]*
+
+[d16p]: https://adventofcode.com/2021/day/16
+[d16g]: https://github.com/mstksg/advent-of-code/blob/master/2021/AOC2021/Day16.hs
+[d16s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2021/day16.md
+
+
+
+### Day 16 Benchmarks
+
+```
+>> Day 16a
+benchmarking...
+time                 294.1 μs   (289.8 μs .. 300.9 μs)
+                     0.998 R²   (0.996 R² .. 1.000 R²)
+mean                 290.0 μs   (288.8 μs .. 292.2 μs)
+std dev              5.852 μs   (2.390 μs .. 11.73 μs)
+variance introduced by outliers: 13% (moderately inflated)
+
+* parsing and formatting times excluded
+
+>> Day 16b
+benchmarking...
+time                 334.9 μs   (333.1 μs .. 336.4 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 333.7 μs   (332.7 μs .. 334.4 μs)
+std dev              2.457 μs   (1.993 μs .. 2.881 μs)
+
+* parsing and formatting times excluded
+```
+
+
+
+Day 17
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2021/day17.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Prompt][d17p]* / *[Code][d17g]* / *[Standalone][d17s]*
+
+[d17p]: https://adventofcode.com/2021/day/17
+[d17g]: https://github.com/mstksg/advent-of-code/blob/master/2021/AOC2021/Day17.hs
+[d17s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2021/day17.md
+
+
+
+### Day 17 Benchmarks
+
+```
+>> Day 17a
+benchmarking...
+time                 5.192 ms   (5.152 ms .. 5.246 ms)
+                     0.999 R²   (0.999 R² .. 1.000 R²)
+mean                 5.213 ms   (5.191 ms .. 5.236 ms)
+std dev              75.12 μs   (54.28 μs .. 106.9 μs)
+
+* parsing and formatting times excluded
+
+>> Day 17b
+benchmarking...
+time                 5.168 ms   (5.142 ms .. 5.199 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 5.200 ms   (5.186 ms .. 5.216 ms)
+std dev              46.42 μs   (39.03 μs .. 58.25 μs)
+
+* parsing and formatting times excluded
+```
 
 
