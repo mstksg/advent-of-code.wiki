@@ -3,12 +3,31 @@
 Table of Contents
 -----------------
 
-* [Day
-aoc2020](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020#day-aoc2020) (benchmark only)
-* [Day
-aoc2021](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020#day-aoc2021) (benchmark only)
-* [Day
-aoc2023](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020#day-aoc2023) (benchmark only)
+* [Day 1](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020#day-1)
+* [Day 2](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020#day-2)
+* [Day 3](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020#day-3)
+* [Day 4](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020#day-4)
+* [Day 5](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020#day-5)
+* [Day 6](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020#day-6)
+* [Day 7](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020#day-7)
+* [Day 8](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020#day-8)
+* [Day 9](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020#day-9)
+* [Day 10](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020#day-10)
+* [Day 11](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020#day-11)
+* [Day 12](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020#day-12)
+* [Day 13](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020#day-13)
+* [Day 14](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020#day-14)
+* [Day 15](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020#day-15)
+* [Day 16](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020#day-16)
+* [Day 17](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020#day-17)
+* [Day 18](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020#day-18)
+* [Day 19](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020#day-19)
+* [Day 20](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020#day-20)
+* [Day 21](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020#day-21)
+* [Day 22](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020#day-22)
+* [Day 23](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020#day-23)
+* [Day 24](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020#day-24)
+* [Day 25](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020#day-25)
 
 
 Day 1
