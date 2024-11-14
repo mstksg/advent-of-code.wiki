@@ -4,37 +4,11 @@ Table of Contents
 -----------------
 
 * [Day
-1](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-1) (benchmark only)
+aoc2020](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-aoc2020) (benchmark only)
 * [Day
-2](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-2) (benchmark only)
+aoc2021](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-aoc2021) (benchmark only)
 * [Day
-3](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-3) (benchmark only)
-* [Day
-4](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-4) (benchmark only)
-* [Day
-5](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-5) (benchmark only)
-* [Day
-6](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-6) (benchmark only)
-* [Day
-7](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-7) (benchmark only)
-* [Day
-8](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-8) (benchmark only)
-* [Day
-9](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-9) (benchmark only)
-* [Day
-10](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-10) (benchmark only)
-* [Day
-11](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-11) (benchmark only)
-* [Day
-13](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-13) (benchmark only)
-* [Day
-14](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-14) (benchmark only)
-* [Day
-15](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-15) (benchmark only)
-* [Day
-17](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-17) (benchmark only)
-* [Day
-19](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-19) (benchmark only)
+aoc2023](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023#day-aoc2023) (benchmark only)
 
 
 Day 1
