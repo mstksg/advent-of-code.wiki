@@ -1,4 +1,4 @@
-2020 / [2023](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023)
+2020 / [2021](https://github.com/mstksg/advent-of-code/wiki/Reflections-2021) / [2023](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023)
 
 Table of Contents
 -----------------
@@ -145,27 +145,6 @@ Definitely very unnecessary, but it does shave my time on Part 2 down from
 around 2ms to around 20μs :)
 
 
-### Day 1 Benchmarks
-
-```
->> Day 01a
-benchmarking...
-time                 4.166 μs   (4.158 μs .. 4.177 μs)
-                     1.000 R²   (1.000 R² .. 1.000 R²)
-mean                 4.164 μs   (4.158 μs .. 4.170 μs)
-std dev              21.00 ns   (16.85 ns .. 24.70 ns)
-
-* parsing and formatting times excluded
-
->> Day 01b
-benchmarking...
-time                 29.82 μs   (29.77 μs .. 29.88 μs)
-                     1.000 R²   (1.000 R² .. 1.000 R²)
-mean                 29.85 μs   (29.82 μs .. 29.89 μs)
-std dev              119.1 ns   (99.73 ns .. 149.0 ns)
-
-* parsing and formatting times excluded
-```
 
 
 
@@ -239,27 +218,6 @@ part2 = countTrue validate2
 ```
 
 
-### Day 2 Benchmarks
-
-```
->> Day 02a
-benchmarking...
-time                 63.45 μs   (63.37 μs .. 63.58 μs)
-                     1.000 R²   (1.000 R² .. 1.000 R²)
-mean                 63.86 μs   (63.67 μs .. 64.19 μs)
-std dev              845.2 ns   (551.1 ns .. 1.398 μs)
-
-* parsing and formatting times excluded
-
->> Day 02b
-benchmarking...
-time                 61.02 μs   (60.43 μs .. 61.64 μs)
-                     1.000 R²   (0.999 R² .. 1.000 R²)
-mean                 60.48 μs   (60.21 μs .. 60.71 μs)
-std dev              869.0 ns   (744.8 ns .. 1.093 μs)
-
-* parsing and formatting times excluded
-```
 
 
 
@@ -420,28 +378,6 @@ faster).  The benchmarks for this optimized version are what is presented
 below.
 
 
-### Day 3 Benchmarks
-
-```
->> Day 03a
-benchmarking...
-time                 220.2 μs   (219.7 μs .. 220.6 μs)
-                     1.000 R²   (1.000 R² .. 1.000 R²)
-mean                 219.5 μs   (219.1 μs .. 219.8 μs)
-std dev              1.210 μs   (972.0 ns .. 1.602 μs)
-
-* parsing and formatting times excluded
-
->> Day 03b
-benchmarking...
-time                 1.050 ms   (1.045 ms .. 1.067 ms)
-                     0.995 R²   (0.985 R² .. 1.000 R²)
-mean                 1.060 ms   (1.047 ms .. 1.105 ms)
-std dev              65.92 μs   (4.189 μs .. 127.9 μs)
-variance introduced by outliers: 50% (moderately inflated)
-
-* parsing and formatting times excluded
-```
 
 
 
@@ -831,27 +767,6 @@ part1 = mapMaybe loadPassport . splitOn "\n\n"
 ```
 
 
-### Day 4 Benchmarks
-
-```
->> Day 04a
-benchmarking...
-time                 1.255 ms   (1.251 ms .. 1.258 ms)
-                     1.000 R²   (1.000 R² .. 1.000 R²)
-mean                 1.255 ms   (1.253 ms .. 1.258 ms)
-std dev              8.828 μs   (5.498 μs .. 14.25 μs)
-
-* parsing and formatting times excluded
-
->> Day 04b
-benchmarking...
-time                 3.719 ms   (3.713 ms .. 3.728 ms)
-                     1.000 R²   (1.000 R² .. 1.000 R²)
-mean                 3.719 ms   (3.715 ms .. 3.725 ms)
-std dev              15.69 μs   (11.54 μs .. 20.34 μs)
-
-* parsing and formatting times excluded
-```
 
 
 
@@ -965,27 +880,6 @@ seatId = foldl' iGuessWe'reDoingThis 0
 ```
 
 
-### Day 5 Benchmarks
-
-```
->> Day 05a
-benchmarking...
-time                 25.96 μs   (25.89 μs .. 26.04 μs)
-                     1.000 R²   (1.000 R² .. 1.000 R²)
-mean                 25.93 μs   (25.89 μs .. 25.97 μs)
-std dev              140.6 ns   (120.9 ns .. 172.3 ns)
-
-* parsing and formatting times excluded
-
->> Day 05b
-benchmarking...
-time                 22.65 μs   (22.64 μs .. 22.67 μs)
-                     1.000 R²   (1.000 R² .. 1.000 R²)
-mean                 22.65 μs   (22.63 μs .. 22.67 μs)
-std dev              61.92 ns   (48.11 ns .. 80.83 ns)
-
-* parsing and formatting times excluded
-```
 
 
 
@@ -1045,29 +939,6 @@ part2 = sum . map (S.size . foldr1 S.intersection)
 That's it!
 
 
-### Day 6 Benchmarks
-
-```
->> Day 06a
-benchmarking...
-time                 96.26 μs   (95.08 μs .. 97.17 μs)
-                     0.999 R²   (0.999 R² .. 1.000 R²)
-mean                 96.25 μs   (95.59 μs .. 96.84 μs)
-std dev              2.286 μs   (1.945 μs .. 2.575 μs)
-variance introduced by outliers: 19% (moderately inflated)
-
-* parsing and formatting times excluded
-
->> Day 06b
-benchmarking...
-time                 97.45 μs   (96.94 μs .. 98.20 μs)
-                     1.000 R²   (0.999 R² .. 1.000 R²)
-mean                 97.23 μs   (96.63 μs .. 97.79 μs)
-std dev              1.997 μs   (1.571 μs .. 2.519 μs)
-variance introduced by outliers: 15% (moderately inflated)
-
-* parsing and formatting times excluded
-```
 
 
 
@@ -1207,27 +1078,6 @@ the higher-order function that can abstract over them, even though you know you
 don't need to :)
 
 
-### Day 7 Benchmarks
-
-```
->> Day 07a
-benchmarking...
-time                 1.103 ms   (1.094 ms .. 1.110 ms)
-                     1.000 R²   (0.999 R² .. 1.000 R²)
-mean                 1.077 ms   (1.072 ms .. 1.084 ms)
-std dev              16.68 μs   (13.50 μs .. 21.21 μs)
-
-* parsing and formatting times excluded
-
->> Day 07b
-benchmarking...
-time                 9.221 μs   (9.213 μs .. 9.230 μs)
-                     1.000 R²   (1.000 R² .. 1.000 R²)
-mean                 9.215 μs   (9.206 μs .. 9.222 μs)
-std dev              29.47 ns   (24.84 ns .. 35.25 ns)
-
-* parsing and formatting times excluded
-```
 
 
 
@@ -1546,27 +1396,6 @@ reckoning, 52% of my input file instructions were ACC instructions, so this
 small thing actually shaves off a decent amount of time.
 
 
-### Day 8 Benchmarks
-
-```
->> Day 08a
-benchmarking...
-time                 4.606 μs   (4.596 μs .. 4.615 μs)
-                     1.000 R²   (1.000 R² .. 1.000 R²)
-mean                 4.589 μs   (4.581 μs .. 4.596 μs)
-std dev              26.74 ns   (22.37 ns .. 31.28 ns)
-
-* parsing and formatting times excluded
-
->> Day 08b
-benchmarking...
-time                 1.898 ms   (1.885 ms .. 1.908 ms)
-                     1.000 R²   (1.000 R² .. 1.000 R²)
-mean                 1.869 ms   (1.864 ms .. 1.876 ms)
-std dev              21.66 μs   (18.97 μs .. 25.17 μs)
-
-* parsing and formatting times excluded
-```
 
 
 
@@ -1673,28 +1502,6 @@ switching to a full on mutable answer, or in a very complex way that is
 extremely specific to the situation.  If you think of one, let me know! :D
 
 
-### Day 9 Benchmarks
-
-```
->> Day 09a
-benchmarking...
-time                 165.5 μs   (164.2 μs .. 168.1 μs)
-                     0.995 R²   (0.987 R² .. 1.000 R²)
-mean                 165.4 μs   (164.0 μs .. 171.1 μs)
-std dev              9.331 μs   (572.3 ns .. 19.81 μs)
-variance introduced by outliers: 56% (severely inflated)
-
-* parsing and formatting times excluded
-
->> Day 09b
-benchmarking...
-time                 183.2 μs   (183.0 μs .. 183.3 μs)
-                     1.000 R²   (1.000 R² .. 1.000 R²)
-mean                 183.1 μs   (183.0 μs .. 183.5 μs)
-std dev              908.3 ns   (587.5 ns .. 1.414 μs)
-
-* parsing and formatting times excluded
-```
 
 
 
@@ -1786,27 +1593,6 @@ eventually :)
 [d10cfs]: https://www.reddit.com/r/adventofcode/comments/kabi91/2020_day_10_closedform_mathematical_solution/
 
 
-### Day 10 Benchmarks
-
-```
->> Day 10a
-benchmarking...
-time                 4.547 μs   (4.529 μs .. 4.562 μs)
-                     1.000 R²   (1.000 R² .. 1.000 R²)
-mean                 4.555 μs   (4.547 μs .. 4.564 μs)
-std dev              32.22 ns   (28.43 ns .. 38.57 ns)
-
-* parsing and formatting times excluded
-
->> Day 10b
-benchmarking...
-time                 6.334 μs   (6.313 μs .. 6.361 μs)
-                     1.000 R²   (1.000 R² .. 1.000 R²)
-mean                 6.343 μs   (6.332 μs .. 6.358 μs)
-std dev              40.12 ns   (31.52 ns .. 50.46 ns)
-
-* parsing and formatting times excluded
-```
 
 
 
@@ -1946,27 +1732,6 @@ part2 mp = solveWith 5 los mp
 ```
 
 
-### Day 11 Benchmarks
-
-```
->> Day 11a
-benchmarking...
-time                 85.80 ms   (85.07 ms .. 86.85 ms)
-                     1.000 R²   (0.999 R² .. 1.000 R²)
-mean                 84.06 ms   (83.22 ms .. 84.79 ms)
-std dev              1.268 ms   (858.3 μs .. 1.791 ms)
-
-* parsing and formatting times excluded
-
->> Day 11b
-benchmarking...
-time                 78.74 ms   (77.56 ms .. 79.88 ms)
-                     1.000 R²   (0.999 R² .. 1.000 R²)
-mean                 80.08 ms   (79.56 ms .. 81.12 ms)
-std dev              1.188 ms   (496.0 μs .. 1.905 ms)
-
-* parsing and formatting times excluded
-```
 
 
 
@@ -2163,28 +1928,6 @@ mannDist (V2 x y) = abs x + abs y
 ````
 
 
-### Day 12 Benchmarks
-
-```
->> Day 12a
-benchmarking...
-time                 2.728 μs   (2.712 μs .. 2.745 μs)
-                     1.000 R²   (1.000 R² .. 1.000 R²)
-mean                 2.745 μs   (2.732 μs .. 2.759 μs)
-std dev              46.48 ns   (40.15 ns .. 52.35 ns)
-variance introduced by outliers: 16% (moderately inflated)
-
-* parsing and formatting times excluded
-
->> Day 12b
-benchmarking...
-time                 6.246 μs   (6.223 μs .. 6.270 μs)
-                     1.000 R²   (1.000 R² .. 1.000 R²)
-mean                 6.236 μs   (6.226 μs .. 6.250 μs)
-std dev              38.05 ns   (30.35 ns .. 46.78 ns)
-
-* parsing and formatting times excluded
-```
 
 
 
@@ -2273,28 +2016,6 @@ part2 = fst . foldl' go (0, 1)
 ```
 
 
-### Day 13 Benchmarks
-
-```
->> Day 13a
-benchmarking...
-time                 155.1 ns   (154.9 ns .. 155.2 ns)
-                     1.000 R²   (1.000 R² .. 1.000 R²)
-mean                 155.0 ns   (154.8 ns .. 155.2 ns)
-std dev              468.5 ps   (379.5 ps .. 624.5 ps)
-
-* parsing and formatting times excluded
-
->> Day 13b
-benchmarking...
-time                 4.118 μs   (4.108 μs .. 4.135 μs)
-                     1.000 R²   (1.000 R² .. 1.000 R²)
-mean                 4.173 μs   (4.156 μs .. 4.212 μs)
-std dev              95.29 ns   (80.89 ns .. 114.0 ns)
-variance introduced by outliers: 26% (moderately inflated)
-
-* parsing and formatting times excluded
-```
 
 
 
@@ -2425,27 +2146,6 @@ part2 = foldl' go (IM.empty, [])
 indices into the existing ones.
 
 
-### Day 14 Benchmarks
-
-```
->> Day 14a
-benchmarking...
-time                 186.7 μs   (186.5 μs .. 187.1 μs)
-                     1.000 R²   (1.000 R² .. 1.000 R²)
-mean                 186.8 μs   (186.5 μs .. 187.2 μs)
-std dev              1.053 μs   (594.2 ns .. 1.714 μs)
-
-* parsing and formatting times excluded
-
->> Day 14b
-benchmarking...
-time                 24.93 ms   (24.72 ms .. 25.09 ms)
-                     1.000 R²   (1.000 R² .. 1.000 R²)
-mean                 25.11 ms   (25.02 ms .. 25.19 ms)
-std dev              198.9 μs   (152.1 μs .. 279.0 μs)
-
-* parsing and formatting times excluded
-```
 
 
 
@@ -2567,29 +2267,6 @@ part2 = looper 30000000
 ```
 
 
-### Day 15 Benchmarks
-
-```
->> Day 15a
-benchmarking...
-time                 2.519 μs   (2.475 μs .. 2.588 μs)
-                     0.997 R²   (0.996 R² .. 0.998 R²)
-mean                 2.511 μs   (2.472 μs .. 2.545 μs)
-std dev              122.4 ns   (106.8 ns .. 135.3 ns)
-variance introduced by outliers: 63% (severely inflated)
-
-* parsing and formatting times excluded
-
->> Day 15b
-benchmarking...
-time                 281.7 ms   (272.7 ms .. 290.8 ms)
-                     0.999 R²   (0.997 R² .. 1.000 R²)
-mean                 290.7 ms   (285.1 ms .. 301.1 ms)
-std dev              10.94 ms   (1.407 ms .. 14.57 ms)
-variance introduced by outliers: 16% (moderately inflated)
-
-* parsing and formatting times excluded
-```
 
 
 
@@ -2723,28 +2400,6 @@ part2 = product
 ```
 
 
-### Day 16 Benchmarks
-
-```
->> Day 16a
-benchmarking...
-time                 602.5 μs   (601.9 μs .. 603.2 μs)
-                     1.000 R²   (1.000 R² .. 1.000 R²)
-mean                 600.7 μs   (600.1 μs .. 601.4 μs)
-std dev              2.309 μs   (1.614 μs .. 3.329 μs)
-
-* parsing and formatting times excluded
-
->> Day 16b
-benchmarking...
-time                 653.1 μs   (632.8 μs .. 688.4 μs)
-                     0.991 R²   (0.981 R² .. 1.000 R²)
-mean                 622.3 μs   (616.6 μs .. 637.1 μs)
-std dev              29.84 μs   (11.71 μs .. 54.55 μs)
-variance introduced by outliers: 41% (moderately inflated)
-
-* parsing and formatting times excluded
-```
 
 
 
@@ -2890,29 +2545,6 @@ part2 = S.size . (!! 6) . iterate stepper
 And that's it --- code that should work for both parts :)
 
 
-### Day 17 Benchmarks
-
-```
->> Day 17a
-benchmarking...
-time                 1.157 ms   (1.145 ms .. 1.184 ms)
-                     0.996 R²   (0.991 R² .. 1.000 R²)
-mean                 1.160 ms   (1.150 ms .. 1.193 ms)
-std dev              59.47 μs   (6.700 μs .. 117.2 μs)
-variance introduced by outliers: 40% (moderately inflated)
-
-* parsing and formatting times excluded
-
->> Day 17b
-benchmarking...
-time                 1.984 ms   (1.946 ms .. 2.016 ms)
-                     0.998 R²   (0.995 R² .. 0.999 R²)
-mean                 2.004 ms   (1.970 ms .. 2.086 ms)
-std dev              167.7 μs   (42.52 μs .. 324.8 μs)
-variance introduced by outliers: 60% (severely inflated)
-
-* parsing and formatting times excluded
-```
 
 
 
@@ -3042,28 +2674,6 @@ dependencies like I described here.  But still, I think it's fun to see how
 these things end up looking like under the hood :)
 
 
-### Day 18 Benchmarks
-
-```
->> Day 18a
-benchmarking...
-time                 1.266 ms   (1.259 ms .. 1.274 ms)
-                     0.999 R²   (0.999 R² .. 1.000 R²)
-mean                 1.257 ms   (1.249 ms .. 1.266 ms)
-std dev              29.95 μs   (21.19 μs .. 42.67 μs)
-variance introduced by outliers: 13% (moderately inflated)
-
-* parsing and formatting times excluded
-
->> Day 18b
-benchmarking...
-time                 1.284 ms   (1.279 ms .. 1.288 ms)
-                     1.000 R²   (1.000 R² .. 1.000 R²)
-mean                 1.266 ms   (1.262 ms .. 1.272 ms)
-std dev              17.54 μs   (13.23 μs .. 22.66 μs)
-
-* parsing and formatting times excluded
-```
 
 
 
@@ -3315,27 +2925,6 @@ generateAll rules = hylo generateAlg (rules IM.!) 0
 ```
 
 
-### Day 19 Benchmarks
-
-```
->> Day 19a
-benchmarking...
-time                 3.926 ms   (3.899 ms .. 3.949 ms)
-                     0.999 R²   (0.999 R² .. 1.000 R²)
-mean                 3.913 ms   (3.890 ms .. 3.942 ms)
-std dev              82.24 μs   (64.05 μs .. 112.8 μs)
-
-* parsing and formatting times excluded
-
->> Day 19b
-benchmarking...
-time                 24.08 ms   (23.82 ms .. 24.43 ms)
-                     1.000 R²   (0.999 R² .. 1.000 R²)
-mean                 24.24 ms   (24.10 ms .. 24.35 ms)
-std dev              281.5 μs   (205.7 μs .. 377.0 μs)
-
-* parsing and formatting times excluded
-```
 
 
 
@@ -3612,15 +3201,6 @@ of a square compose and interact) to break the puzzle down into pieces that
 were much easier to think about.
 
 
-### Day 20 Benchmarks
-
-```
->> Day 20a
-(No parse)
->> Day 20b
-(No parse)
-
-```
 
 
 
@@ -3726,28 +3306,6 @@ part2 info = do
 ```
 
 
-### Day 21 Benchmarks
-
-```
->> Day 21a
-benchmarking...
-time                 202.2 μs   (201.8 μs .. 202.4 μs)
-                     1.000 R²   (1.000 R² .. 1.000 R²)
-mean                 199.8 μs   (198.9 μs .. 200.4 μs)
-std dev              2.637 μs   (2.122 μs .. 3.172 μs)
-
-* parsing and formatting times excluded
-
->> Day 21b
-benchmarking...
-time                 114.5 μs   (113.7 μs .. 114.9 μs)
-                     0.999 R²   (0.999 R² .. 1.000 R²)
-mean                 110.8 μs   (109.9 μs .. 111.7 μs)
-std dev              3.248 μs   (2.926 μs .. 3.554 μs)
-variance introduced by outliers: 27% (moderately inflated)
-
-* parsing and formatting times excluded
-```
 
 
 
@@ -3954,27 +3512,6 @@ fantasy that immutability = slower, when in reality it's often an
 *optimization*.
 
 
-### Day 22 Benchmarks
-
-```
->> Day 22a
-benchmarking...
-time                 157.9 μs   (157.5 μs .. 158.1 μs)
-                     1.000 R²   (1.000 R² .. 1.000 R²)
-mean                 156.9 μs   (156.6 μs .. 157.2 μs)
-std dev              1.145 μs   (976.9 ns .. 1.335 μs)
-
-* parsing and formatting times excluded
-
->> Day 22b
-benchmarking...
-time                 4.760 ms   (4.745 ms .. 4.776 ms)
-                     1.000 R²   (1.000 R² .. 1.000 R²)
-mean                 4.770 ms   (4.758 ms .. 4.783 ms)
-std dev              42.70 μs   (34.82 μs .. 55.29 μs)
-
-* parsing and formatting times excluded
-```
 
 
 
@@ -4171,28 +3708,6 @@ Overall, a very fun puzzle that required a bunch of interesting data structure
 and representation breakthroughs to tackle :)
 
 
-### Day 23 Benchmarks
-
-```
->> Day 23a
-benchmarking...
-time                 3.557 μs   (3.551 μs .. 3.563 μs)
-                     1.000 R²   (1.000 R² .. 1.000 R²)
-mean                 3.559 μs   (3.556 μs .. 3.564 μs)
-std dev              15.18 ns   (10.92 ns .. 20.97 ns)
-
-* parsing and formatting times excluded
-
->> Day 23b
-benchmarking...
-time                 193.5 ms   (192.4 ms .. 194.5 ms)
-                     1.000 R²   (1.000 R² .. 1.000 R²)
-mean                 195.1 ms   (194.2 ms .. 196.3 ms)
-std dev              1.402 ms   (770.4 μs .. 1.965 ms)
-variance introduced by outliers: 14% (moderately inflated)
-
-* parsing and formatting times excluded
-```
 
 
 
@@ -4318,24 +3833,6 @@ part2 paths = S.size (iterate step pts !!! 100)
 ```
 
 
-### Day 24 Benchmarks
-
-```
->> Day 24a
-benchmarking...
-time                 789.7 μs   (788.4 μs .. 792.4 μs)
-                     1.000 R²   (1.000 R² .. 1.000 R²)
-mean                 790.1 μs   (788.9 μs .. 791.7 μs)
-std dev              4.920 μs   (3.912 μs .. 6.493 μs)
-
->> Day 24b
-benchmarking...
-time                 159.4 ms   (157.8 ms .. 162.2 ms)
-                     1.000 R²   (0.999 R² .. 1.000 R²)
-mean                 158.6 ms   (157.9 ms .. 159.9 ms)
-std dev              1.396 ms   (715.9 μs .. 2.219 ms)
-variance introduced by outliers: 12% (moderately inflated)
-```
 
 
 
@@ -4398,18 +3895,5 @@ these reflections, and I hope they have been helpful in some way :)  Special
 thanks to Eric Wastl too for such a great event as always.  Until next year!
 
 
-### Day 25 Benchmarks
-
-```
->> Day 25a
-benchmarking...
-time                 996.5 μs   (991.3 μs .. 1.003 ms)
-                     0.999 R²   (0.997 R² .. 1.000 R²)
-mean                 988.3 μs   (984.0 μs .. 1.000 ms)
-std dev              24.01 μs   (6.539 μs .. 45.00 μs)
-variance introduced by outliers: 13% (moderately inflated)
-
-* parsing and formatting times excluded
-```
 
 
