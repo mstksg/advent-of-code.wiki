@@ -1,4 +1,4 @@
-[2020](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020) / 2021 / [2023](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023)
+[2020](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020) / 2021 / [2022](https://github.com/mstksg/advent-of-code/wiki/Reflections-2022) / [2023](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023)
 
 Table of Contents
 -----------------
