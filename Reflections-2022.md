@@ -1,4 +1,4 @@
-[2020](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020) / [2021](https://github.com/mstksg/advent-of-code/wiki/Reflections-2021) / 2022 / [2023](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023)
+[2019](https://github.com/mstksg/advent-of-code/wiki/Reflections-2019) / [2020](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020) / [2021](https://github.com/mstksg/advent-of-code/wiki/Reflections-2021) / 2022 / [2023](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023)
 
 Table of Contents
 -----------------
@@ -683,6 +683,10 @@ std dev              26.01 ms   (13.24 ms .. 36.14 ms)
 variance introduced by outliers: 19% (moderately inflated)
 
 * parsing and formatting times excluded
+
+>> Day 16a
+<< not benchmarked >>
+
 ```
 
 
