@@ -9,15 +9,25 @@ Table of Contents
 * [Day 4](https://github.com/mstksg/advent-of-code/wiki/Reflections-2018#day-4)
 * [Day 5](https://github.com/mstksg/advent-of-code/wiki/Reflections-2018#day-5)
 * [Day 6](https://github.com/mstksg/advent-of-code/wiki/Reflections-2018#day-6)
+* [Day 7](https://github.com/mstksg/advent-of-code/wiki/Reflections-2018#day-7) (benchmark only)
 * [Day 8](https://github.com/mstksg/advent-of-code/wiki/Reflections-2018#day-8)
 * [Day 9](https://github.com/mstksg/advent-of-code/wiki/Reflections-2018#day-9)
 * [Day 10](https://github.com/mstksg/advent-of-code/wiki/Reflections-2018#day-10)
 * [Day 11](https://github.com/mstksg/advent-of-code/wiki/Reflections-2018#day-11)
 * [Day 12](https://github.com/mstksg/advent-of-code/wiki/Reflections-2018#day-12)
 * [Day 13](https://github.com/mstksg/advent-of-code/wiki/Reflections-2018#day-13)
+* [Day 14](https://github.com/mstksg/advent-of-code/wiki/Reflections-2018#day-14) (benchmark only)
 * [Day 15](https://github.com/mstksg/advent-of-code/wiki/Reflections-2018#day-15)
 * [Day 16](https://github.com/mstksg/advent-of-code/wiki/Reflections-2018#day-16)
+* [Day 17](https://github.com/mstksg/advent-of-code/wiki/Reflections-2018#day-17) (benchmark only)
+* [Day 18](https://github.com/mstksg/advent-of-code/wiki/Reflections-2018#day-18) (benchmark only)
+* [Day 19](https://github.com/mstksg/advent-of-code/wiki/Reflections-2018#day-19) (benchmark only)
 * [Day 20](https://github.com/mstksg/advent-of-code/wiki/Reflections-2018#day-20)
+* [Day 21](https://github.com/mstksg/advent-of-code/wiki/Reflections-2018#day-21) (benchmark only)
+* [Day 22](https://github.com/mstksg/advent-of-code/wiki/Reflections-2018#day-22) (benchmark only)
+* [Day 23](https://github.com/mstksg/advent-of-code/wiki/Reflections-2018#day-23) (benchmark only)
+* [Day 24](https://github.com/mstksg/advent-of-code/wiki/Reflections-2018#day-24) (benchmark only)
+* [Day 25](https://github.com/mstksg/advent-of-code/wiki/Reflections-2018#day-25) (benchmark only)
 
 
 Day 1
@@ -98,6 +108,27 @@ firstRepeated xs = cata go xs S.empty
 `firstRepeated` as a non-recursive function.
 
 
+### Day 1 Benchmarks
+
+```
+>> Day 01a
+benchmarking...
+time                 2.073 μs   (2.060 μs .. 2.089 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 2.079 μs   (2.071 μs .. 2.086 μs)
+std dev              25.58 ns   (21.37 ns .. 30.82 ns)
+
+* parsing and formatting times excluded
+
+>> Day 01b
+benchmarking...
+time                 69.88 ms   (69.68 ms .. 70.34 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 69.30 ms   (69.04 ms .. 69.49 ms)
+std dev              433.2 μs   (299.3 μs .. 629.2 μs)
+
+* parsing and formatting times excluded
+```
 
 
 
@@ -192,6 +223,27 @@ day02a = fmap (uncurry onlySame) . firstNeighbor
 Parsing is just `lines :: String -> [String]`, which splits a string on lines.
 
 
+### Day 2 Benchmarks
+
+```
+>> Day 02a
+benchmarking...
+time                 466.7 μs   (465.8 μs .. 467.6 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 466.6 μs   (466.2 μs .. 467.3 μs)
+std dev              1.876 μs   (1.503 μs .. 2.523 μs)
+
+* parsing and formatting times excluded
+
+>> Day 02b
+benchmarking...
+time                 37.80 ms   (37.66 ms .. 37.97 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 37.74 ms   (37.69 ms .. 37.82 ms)
+std dev              135.3 μs   (98.29 μs .. 169.7 μs)
+
+* parsing and formatting times excluded
+```
 
 
 
@@ -306,6 +358,25 @@ parseLine = mkLine
 ```
 
 
+### Day 3 Benchmarks
+
+```
+>> Day 03a
+benchmarking...
+time                 224.3 ms   (216.2 ms .. 232.2 ms)
+                     0.999 R²   (0.999 R² .. 1.000 R²)
+mean                 223.4 ms   (220.8 ms .. 225.6 ms)
+std dev              3.073 ms   (1.968 ms .. 4.187 ms)
+variance introduced by outliers: 14% (moderately inflated)
+
+>> Day 03b
+benchmarking...
+time                 208.1 ms   (202.6 ms .. 212.8 ms)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 206.7 ms   (204.8 ms .. 209.1 ms)
+std dev              2.866 ms   (1.683 ms .. 4.133 ms)
+variance introduced by outliers: 14% (moderately inflated)
+```
 
 
 
@@ -508,6 +579,23 @@ parseLine str = do
 ```
 
 
+### Day 4 Benchmarks
+
+```
+>> Day 04a
+benchmarking...
+time                 7.874 ms   (7.817 ms .. 7.922 ms)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 7.836 ms   (7.753 ms .. 7.878 ms)
+std dev              171.1 μs   (111.5 μs .. 285.6 μs)
+
+>> Day 04b
+benchmarking...
+time                 7.633 ms   (7.615 ms .. 7.658 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 7.618 ms   (7.608 ms .. 7.636 ms)
+std dev              39.31 μs   (24.75 μs .. 67.41 μs)
+```
 
 
 
@@ -594,6 +682,24 @@ day05b xs = minimum [ length $ foldr funkyCons [] (remove c xs)
 have to strip it from the input.)
 
 
+### Day 5 Benchmarks
+
+```
+>> Day 05a
+benchmarking...
+time                 2.975 ms   (2.936 ms .. 3.007 ms)
+                     0.999 R²   (0.999 R² .. 0.999 R²)
+mean                 2.773 ms   (2.729 ms .. 2.811 ms)
+std dev              130.0 μs   (104.5 μs .. 151.8 μs)
+variance introduced by outliers: 30% (moderately inflated)
+
+>> Day 05b
+benchmarking...
+time                 22.61 ms   (22.49 ms .. 22.73 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 22.54 ms   (22.41 ms .. 22.61 ms)
+std dev              200.0 μs   (99.94 μs .. 362.1 μs)
+```
 
 
 
@@ -809,6 +915,68 @@ parseLine = (packUp =<<)
 ```
 
 
+### Day 6 Benchmarks
+
+```
+>> Day 06a
+benchmarking...
+time                 218.8 ms   (217.0 ms .. 221.1 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 219.7 ms   (218.9 ms .. 220.4 ms)
+std dev              1.054 ms   (589.6 μs .. 1.208 ms)
+variance introduced by outliers: 14% (moderately inflated)
+
+* parsing and formatting times excluded
+
+>> Day 06b
+benchmarking...
+time                 59.52 ms   (59.16 ms .. 59.75 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 59.88 ms   (59.73 ms .. 60.01 ms)
+std dev              260.1 μs   (205.8 μs .. 341.4 μs)
+
+* parsing and formatting times excluded
+```
+
+
+
+Day 7
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2018/day07.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Prompt][d07p]* / *[Code][d07g]* / *[Standalone][d07s]*
+
+[d07p]: https://adventofcode.com/2018/day/7
+[d07g]: https://github.com/mstksg/advent-of-code/blob/master/2018/AOC2018/Day07.hs
+[d07s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2018/day07.md
+
+
+
+### Day 7 Benchmarks
+
+```
+>> Day 07a
+benchmarking...
+time                 35.85 μs   (35.80 μs .. 35.93 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 35.86 μs   (35.84 μs .. 35.90 μs)
+std dev              117.8 ns   (90.77 ns .. 156.8 ns)
+
+* parsing and formatting times excluded
+
+>> Day 07b
+benchmarking...
+time                 54.33 μs   (54.25 μs .. 54.40 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 54.28 μs   (54.23 μs .. 54.34 μs)
+std dev              192.4 ns   (158.2 ns .. 241.2 ns)
+
+* parsing and formatting times excluded
+```
 
 
 
@@ -885,6 +1053,29 @@ day02a = fromRight 0 . P.parse sum1 ""
 We can get a list of `[Int]` from a string input using `map read . words`.
 
 
+### Day 8 Benchmarks
+
+```
+>> Day 08a
+benchmarking...
+time                 1.113 ms   (1.107 ms .. 1.121 ms)
+                     0.999 R²   (0.999 R² .. 1.000 R²)
+mean                 1.107 ms   (1.097 ms .. 1.115 ms)
+std dev              30.34 μs   (23.04 μs .. 41.54 μs)
+variance introduced by outliers: 16% (moderately inflated)
+
+* parsing and formatting times excluded
+
+>> Day 08b
+benchmarking...
+time                 802.9 μs   (797.8 μs .. 807.2 μs)
+                     0.999 R²   (0.999 R² .. 1.000 R²)
+mean                 808.1 μs   (798.5 μs .. 824.9 μs)
+std dev              46.63 μs   (7.157 μs .. 86.23 μs)
+variance introduced by outliers: 48% (moderately inflated)
+
+* parsing and formatting times excluded
+```
 
 
 
@@ -976,6 +1167,28 @@ day09b numPlayers maxPiece = V.maximum (run numPlayers (maxPiece * 100))
 From this naive implementation, Part 1 takes 56.ms, and Part 2 takes 4.5s.
 
 
+### Day 9 Benchmarks
+
+```
+>> Day 09a
+benchmarking...
+time                 26.38 ms   (26.07 ms .. 26.59 ms)
+                     0.999 R²   (0.999 R² .. 1.000 R²)
+mean                 25.70 ms   (25.23 ms .. 25.92 ms)
+std dev              683.7 μs   (468.6 μs .. 1.104 ms)
+
+* parsing and formatting times excluded
+
+>> Day 09b
+benchmarking...
+time                 2.968 s    (2.929 s .. 3.010 s)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 2.980 s    (2.968 s .. 3.000 s)
+std dev              18.75 ms   (552.4 μs .. 23.16 ms)
+variance introduced by outliers: 19% (moderately inflated)
+
+* parsing and formatting times excluded
+```
 
 
 
@@ -998,6 +1211,27 @@ into two lists and using `zipWith (+)` for the simulation.  However, I found a
 much nicer closed-form version that [I wrote about in my blog][d10b]!
 
 
+### Day 10 Benchmarks
+
+```
+>> Day 10a
+benchmarking...
+time                 53.57 μs   (53.41 μs .. 53.69 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 53.24 μs   (53.17 μs .. 53.34 μs)
+std dev              319.9 ns   (260.8 ns .. 393.6 ns)
+
+* parsing and formatting times excluded
+
+>> Day 10b
+benchmarking...
+time                 19.74 μs   (19.71 μs .. 19.79 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 19.71 μs   (19.69 μs .. 19.75 μs)
+std dev              95.08 ns   (81.40 ns .. 117.6 ns)
+
+* parsing and formatting times excluded
+```
 
 
 
@@ -1108,6 +1342,28 @@ Note the benchmarks below are actually using an early-cut-off version of
 `findMaxAny` that I implemented after thinking about ways of optimization.
 
 
+### Day 11 Benchmarks
+
+```
+>> Day 11a
+benchmarking...
+time                 54.18 ms   (53.55 ms .. 54.76 ms)
+                     0.999 R²   (0.997 R² .. 1.000 R²)
+mean                 53.98 ms   (53.52 ms .. 54.54 ms)
+std dev              1.064 ms   (579.7 μs .. 1.702 ms)
+
+* parsing and formatting times excluded
+
+>> Day 11b
+benchmarking...
+time                 340.4 ms   (318.5 ms .. 357.7 ms)
+                     1.000 R²   (0.998 R² .. 1.000 R²)
+mean                 348.8 ms   (344.0 ms .. 353.6 ms)
+std dev              5.746 ms   (3.558 ms .. 7.010 ms)
+variance introduced by outliers: 19% (moderately inflated)
+
+* parsing and formatting times excluded
+```
 
 
 
@@ -1218,6 +1474,27 @@ stepN n w ctx = goN extra
 ```
 
 
+### Day 12 Benchmarks
+
+```
+>> Day 12a
+benchmarking...
+time                 707.6 μs   (703.2 μs .. 720.5 μs)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 706.4 μs   (704.9 μs .. 710.1 μs)
+std dev              7.595 μs   (3.659 μs .. 13.36 μs)
+
+* parsing and formatting times excluded
+
+>> Day 12b
+benchmarking...
+time                 15.84 ms   (15.82 ms .. 15.87 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 15.82 ms   (15.80 ms .. 15.85 ms)
+std dev              52.70 μs   (38.16 μs .. 86.85 μs)
+
+* parsing and formatting times excluded
+```
 
 
 
@@ -1375,6 +1652,65 @@ values or points, `hylo` will ask `stepCarts w` for them.  So, `stepCarts w` is
 iterated as many times as `firstCrash` and `lastPoint` needs.
 
 
+### Day 13 Benchmarks
+
+```
+>> Day 13a
+benchmarking...
+time                 7.862 ms   (7.760 ms .. 7.998 ms)
+                     0.998 R²   (0.996 R² .. 1.000 R²)
+mean                 7.825 ms   (7.780 ms .. 7.892 ms)
+std dev              151.0 μs   (100.3 μs .. 223.5 μs)
+
+>> Day 13b
+benchmarking...
+time                 13.63 ms   (13.55 ms .. 13.70 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 13.56 ms   (13.52 ms .. 13.62 ms)
+std dev              123.4 μs   (90.91 μs .. 180.1 μs)
+```
+
+
+
+Day 14
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2018/day14.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Prompt][d14p]* / *[Code][d14g]* / *[Standalone][d14s]*
+
+[d14p]: https://adventofcode.com/2018/day/14
+[d14g]: https://github.com/mstksg/advent-of-code/blob/master/2018/AOC2018/Day14.hs
+[d14s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2018/day14.md
+
+
+
+### Day 14 Benchmarks
+
+```
+>> Day 14a
+benchmarking...
+time                 383.5 μs   (382.8 μs .. 384.3 μs)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 388.6 μs   (386.5 μs .. 391.6 μs)
+std dev              8.666 μs   (5.369 μs .. 12.27 μs)
+variance introduced by outliers: 14% (moderately inflated)
+
+* parsing and formatting times excluded
+
+>> Day 14b
+benchmarking...
+time                 158.7 ms   (156.8 ms .. 160.2 ms)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 159.2 ms   (158.8 ms .. 160.4 ms)
+std dev              994.7 μs   (167.4 μs .. 1.479 ms)
+variance introduced by outliers: 12% (moderately inflated)
+
+* parsing and formatting times excluded
+```
 
 
 
@@ -1464,6 +1800,25 @@ benchmarks kept on re-using the stored list.
 However, using `time`, I timed Part 1 to about 180ms, and Part 2 to 10s.
 
 
+### Day 15 Benchmarks
+
+```
+>> Day 15a
+benchmarking...
+time                 2.538 s    (2.496 s .. 2.567 s)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 2.534 s    (2.527 s .. 2.541 s)
+std dev              8.059 ms   (554.1 μs .. 11.28 ms)
+variance introduced by outliers: 19% (moderately inflated)
+
+>> Day 15b
+benchmarking...
+time                 13.27 s    (13.21 s .. 13.37 s)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 13.26 s    (13.24 s .. 13.27 s)
+std dev              13.45 ms   (5.983 ms .. 18.75 ms)
+variance introduced by outliers: 19% (moderately inflated)
+```
 
 
 
@@ -1633,6 +1988,139 @@ day16b ts = V.head . foldl' step (V.replicate 0)
 ```
 
 
+### Day 16 Benchmarks
+
+```
+>> Day 16a
+benchmarking...
+time                 5.526 ms   (5.496 ms .. 5.567 ms)
+                     0.999 R²   (0.999 R² .. 1.000 R²)
+mean                 5.536 ms   (5.500 ms .. 5.579 ms)
+std dev              102.7 μs   (75.91 μs .. 144.8 μs)
+
+>> Day 16b
+benchmarking...
+time                 214.7 ms   (213.9 ms .. 215.6 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 214.5 ms   (214.1 ms .. 214.9 ms)
+std dev              537.6 μs   (326.9 μs .. 791.3 μs)
+variance introduced by outliers: 14% (moderately inflated)
+```
+
+
+
+Day 17
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2018/day17.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Prompt][d17p]* / *[Code][d17g]* / *[Standalone][d17s]*
+
+[d17p]: https://adventofcode.com/2018/day/17
+[d17g]: https://github.com/mstksg/advent-of-code/blob/master/2018/AOC2018/Day17.hs
+[d17s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2018/day17.md
+
+
+
+### Day 17 Benchmarks
+
+```
+>> Day 17a
+benchmarking...
+time                 34.08 ms   (33.67 ms .. 34.43 ms)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 33.86 ms   (33.69 ms .. 34.03 ms)
+std dev              364.3 μs   (254.4 μs .. 530.7 μs)
+
+* parsing and formatting times excluded
+
+>> Day 17b
+benchmarking...
+time                 31.61 ms   (30.86 ms .. 32.58 ms)
+                     0.998 R²   (0.996 R² .. 1.000 R²)
+mean                 30.99 ms   (30.71 ms .. 31.35 ms)
+std dev              711.7 μs   (512.6 μs .. 952.2 μs)
+
+* parsing and formatting times excluded
+```
+
+
+
+Day 18
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2018/day18.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Prompt][d18p]* / *[Code][d18g]* / *[Standalone][d18s]*
+
+[d18p]: https://adventofcode.com/2018/day/18
+[d18g]: https://github.com/mstksg/advent-of-code/blob/master/2018/AOC2018/Day18.hs
+[d18s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2018/day18.md
+
+
+
+### Day 18 Benchmarks
+
+```
+>> Day 18a
+benchmarking...
+time                 19.05 ms   (18.91 ms .. 19.21 ms)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 18.98 ms   (18.87 ms .. 19.05 ms)
+std dev              213.9 μs   (163.1 μs .. 303.9 μs)
+
+>> Day 18b
+benchmarking...
+time                 2.273 s    (2.138 s .. 2.491 s)
+                     0.999 R²   (0.998 R² .. NaN R²)
+mean                 2.241 s    (2.214 s .. 2.260 s)
+std dev              29.24 ms   (16.74 ms .. 41.24 ms)
+variance introduced by outliers: 19% (moderately inflated)
+```
+
+
+
+Day 19
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2018/day19.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Prompt][d19p]* / *[Code][d19g]* / *[Standalone][d19s]*
+
+[d19p]: https://adventofcode.com/2018/day/19
+[d19g]: https://github.com/mstksg/advent-of-code/blob/master/2018/AOC2018/Day19.hs
+[d19s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2018/day19.md
+
+
+
+### Day 19 Benchmarks
+
+```
+>> Day 19a
+benchmarking...
+time                 335.8 ms   (313.7 ms .. 358.0 ms)
+                     0.999 R²   (0.998 R² .. 1.000 R²)
+mean                 338.9 ms   (335.7 ms .. 344.5 ms)
+std dev              5.320 ms   (100.3 μs .. 6.466 ms)
+variance introduced by outliers: 19% (moderately inflated)
+
+>> Day 19b
+benchmarking...
+time                 3.873 s    (3.857 s .. 3.912 s)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 3.889 s    (3.882 s .. 3.897 s)
+std dev              9.604 ms   (3.697 ms .. 12.62 ms)
+variance introduced by outliers: 19% (moderately inflated)
+```
 
 
 
@@ -1791,5 +2279,207 @@ day20b inp = length . filter (>= 1000) $ roomDistances edges
 ```
 
 
+### Day 20 Benchmarks
+
+```
+>> Day 20a
+benchmarking...
+time                 25.45 ms   (25.20 ms .. 25.69 ms)
+                     0.999 R²   (0.998 R² .. 1.000 R²)
+mean                 25.59 ms   (25.34 ms .. 26.05 ms)
+std dev              716.3 μs   (416.3 μs .. 1.107 ms)
+
+>> Day 20b
+benchmarking...
+time                 371.5 ms   (362.3 ms .. 378.7 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 370.9 ms   (369.3 ms .. 372.4 ms)
+std dev              1.803 ms   (1.174 ms .. 2.123 ms)
+variance introduced by outliers: 19% (moderately inflated)
+```
+
+
+
+Day 21
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2018/day21.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Prompt][d21p]* / *[Code][d21g]* / *[Standalone][d21s]*
+
+[d21p]: https://adventofcode.com/2018/day/21
+[d21g]: https://github.com/mstksg/advent-of-code/blob/master/2018/AOC2018/Day21.hs
+[d21s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2018/day21.md
+
+
+
+### Day 21 Benchmarks
+
+```
+>> Day 21a
+benchmarking...
+time                 57.54 μs   (57.44 μs .. 57.60 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 57.49 μs   (57.43 μs .. 57.56 μs)
+std dev              233.9 ns   (202.5 ns .. 274.9 ns)
+
+>> Day 21b
+benchmarking...
+time                 208.3 ms   (205.3 ms .. 212.4 ms)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 206.9 ms   (206.1 ms .. 208.1 ms)
+std dev              1.363 ms   (883.3 μs .. 1.747 ms)
+variance introduced by outliers: 14% (moderately inflated)
+```
+
+
+
+Day 22
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2018/day22.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Prompt][d22p]* / *[Code][d22g]* / *[Standalone][d22s]*
+
+[d22p]: https://adventofcode.com/2018/day/22
+[d22g]: https://github.com/mstksg/advent-of-code/blob/master/2018/AOC2018/Day22.hs
+[d22s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2018/day22.md
+
+
+
+### Day 22 Benchmarks
+
+```
+>> Day 22a
+benchmarking...
+time                 3.793 ms   (3.757 ms .. 3.819 ms)
+                     0.999 R²   (0.999 R² .. 1.000 R²)
+mean                 3.648 ms   (3.612 ms .. 3.678 ms)
+std dev              100.6 μs   (84.43 μs .. 124.6 μs)
+variance introduced by outliers: 12% (moderately inflated)
+
+* parsing and formatting times excluded
+
+>> Day 22b
+benchmarking...
+time                 270.5 ms   (267.8 ms .. 273.8 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 269.1 ms   (268.2 ms .. 269.9 ms)
+std dev              1.087 ms   (795.9 μs .. 1.390 ms)
+variance introduced by outliers: 16% (moderately inflated)
+
+* parsing and formatting times excluded
+```
+
+
+
+Day 23
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2018/day23.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Prompt][d23p]* / *[Code][d23g]* / *[Standalone][d23s]*
+
+[d23p]: https://adventofcode.com/2018/day/23
+[d23g]: https://github.com/mstksg/advent-of-code/blob/master/2018/AOC2018/Day23.hs
+[d23s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2018/day23.md
+
+
+
+### Day 23 Benchmarks
+
+```
+>> Day 23a
+benchmarking...
+time                 6.961 ms   (6.914 ms .. 7.005 ms)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 6.936 ms   (6.892 ms .. 6.989 ms)
+std dev              128.0 μs   (95.11 μs .. 161.2 μs)
+
+>> Day 23b
+benchmarking...
+time                 43.67 ms   (42.03 ms .. 44.73 ms)
+                     0.995 R²   (0.987 R² .. 1.000 R²)
+mean                 46.00 ms   (45.26 ms .. 47.56 ms)
+std dev              2.120 ms   (1.196 ms .. 3.400 ms)
+variance introduced by outliers: 13% (moderately inflated)
+```
+
+
+
+Day 24
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2018/day24.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Prompt][d24p]* / *[Code][d24g]* / *[Standalone][d24s]*
+
+[d24p]: https://adventofcode.com/2018/day/24
+[d24g]: https://github.com/mstksg/advent-of-code/blob/master/2018/AOC2018/Day24.hs
+[d24s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2018/day24.md
+
+
+
+### Day 24 Benchmarks
+
+```
+>> Day 24a
+benchmarking...
+time                 11.73 ms   (11.70 ms .. 11.77 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 11.71 ms   (11.70 ms .. 11.73 ms)
+std dev              42.57 μs   (33.50 μs .. 56.41 μs)
+
+>> Day 24b
+benchmarking...
+time                 216.0 ms   (215.6 ms .. 216.3 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 215.9 ms   (215.7 ms .. 216.1 ms)
+std dev              268.3 μs   (109.6 μs .. 392.9 μs)
+variance introduced by outliers: 14% (moderately inflated)
+```
+
+
+
+Day 25
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2018/day25.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Prompt][d25p]* / *[Code][d25g]* / *[Standalone][d25s]*
+
+[d25p]: https://adventofcode.com/2018/day/25
+[d25g]: https://github.com/mstksg/advent-of-code/blob/master/2018/AOC2018/Day25.hs
+[d25s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2018/day25.md
+
+
+
+### Day 25 Benchmarks
+
+```
+>> Day 25a
+benchmarking...
+time                 24.47 ms   (24.26 ms .. 24.74 ms)
+                     0.998 R²   (0.993 R² .. 1.000 R²)
+mean                 24.82 ms   (24.59 ms .. 25.27 ms)
+std dev              720.8 μs   (432.4 μs .. 1.024 ms)
+
+* parsing and formatting times excluded
+```
 
 
