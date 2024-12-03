@@ -188,7 +188,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 [d03s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day03.md
 
 You can think of the whole thing is essentially a state machine / finite
-automata. For part 1 it's straightforward: chump as many `mul(x,y)` as
+automata. For part 1 it's straightforward: chomp as many `mul(x,y)` as
 possible, summing the muls:
 
 ```haskell
