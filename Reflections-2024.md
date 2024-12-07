@@ -9,6 +9,7 @@ Table of Contents
 * [Day 4](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-4)
 * [Day 5](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-5)
 * [Day 6](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-6)
+* [Day 7](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-7)
 
 
 Day 1
@@ -591,5 +592,82 @@ std dev              290.5 μs   (156.0 μs .. 433.8 μs)
 
 * parsing and formatting times excluded
 ```
+
+
+
+Day 7
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2024/day07.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Top](#)* / *[Prompt][d07p]* / *[Code][d07g]* / *[Standalone][d07s]*
+
+[d07p]: https://adventofcode.com/2024/day/7
+[d07g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day07.hs
+[d07s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day07.md
+
+This one works out well as a list monad based search. Essentially you are
+picking operations where:
+
+```haskell
+targ == (x ? y) ? z
+```
+
+and if those `?` operations induce a list monad split, you can then search all
+of the possible choices:
+
+```haskell
+checkEquation :: [Int -> Int -> Int] -> Int -> [Int] -> Bool
+checkEquation ops targ xs = targ `elem` foldl1M branchOnOp xs
+  where
+    branchOnOp a b = map (\f -> f a b) ops
+```
+
+Then you can do `checkEquation [(+),(*)]` for part 1 and `checkEquation
+[(+),(*),cat]` for part 2.
+
+However, it is kind of helpful to work backwards from the target to see if you
+can get the initial number.  For example, in `292: 11 6 16 20`, you can
+eliminate `*` as an option for the _final_ operation right off the bat.
+
+So really, you can rephrase the problem as:
+
+```haskell
+x == y ? (z ? targ)
+```
+
+where `?` are the inverse operations, but you have some way to easily eliminate
+operations that don't make sense.
+
+```haskell
+checkBackEquation :: [Int -> Int -> Maybe Int] -> Int -> [Int] -> Bool
+checkBackEquation unOps targ (x:xs) = x `elem` foldrM branchOnUnOp targ xs
+  where
+    branchOnUnOp a b = mapMaybe (\f -> f a b) unOPs
+```
+
+And our un-ops are:
+
+```haskell
+unAdd :: Int -> Int -> Maybe Int
+unAdd x y = [y - x | y >= x]
+
+unMul :: Int -> Int -> Maybe Int
+unMul x y = [y `div` x | y `mod` x == 0]
+
+unCat :: Int -> Int -> Maybe Int
+unCat x y = [d | m == x]
+  where
+    pow = ceiling $ logBase 10 (fromIntegral (x + 1))
+    (d, m) = y `divMod` (10 ^ pow)
+```
+
+So part 1 is `checkBackEquation [unAdd, unMul]` and part 2 is
+`checkBackEquation [unAdd, unMul, unCat]`.
+
+
 
 
