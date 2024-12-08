@@ -10,6 +10,7 @@ Table of Contents
 * [Day 5](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-5)
 * [Day 6](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-6)
 * [Day 7](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-7)
+* [Day 8](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-8)
 
 
 Day 1
@@ -694,5 +695,64 @@ std dev              3.710 μs   (2.848 μs .. 4.910 μs)
 
 * parsing and formatting times excluded
 ```
+
+
+
+Day 8
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2024/day08.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Top](#)* / *[Prompt][d08p]* / *[Code][d08g]* / *[Standalone][d08s]*
+
+[d08p]: https://adventofcode.com/2024/day/8
+[d08g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day08.hs
+[d08s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day08.md
+
+Mostly straightforward Haskell, building up the set of all antinodes by
+iterating over every pair of antennae.  The main thing we parameterize over is
+the way of generating the antinode points from a given pair of locations.
+
+```haskell
+makeAntinodes :: Eq a => Map Point a -> (Point -> Point -> [Point]) -> Set Point
+makeAntinodes mp genPts = S.fromList do
+  (p1, c1) <- M.toList mp
+  (p2, c2) <- M.toList mp
+  guard $ p1 /= p2 && c1 == c2
+  genPts p1 p2
+
+day08 :: (Point -> Point -> [Point]) -> NEMap Point (Maybe Char) :~> Int
+day08 stepper mp = S.size $
+    makeAntinodes ants \p1 p2 ->
+      takeWhile (inBoundingBox bb) $ stepper p1 p2
+  where
+    bb = boundingBox (NEM.keys mp)
+    ants = NEM.mapMaybe id mp
+
+day08a :: NEMap Point (Maybe Char) -> Int
+day08a = day08 \p1 p2 -> [p2 + p2 - p1]
+
+day08b :: NEMap Point (Maybe Char) -> Int
+day08b = day08 \p1 p2 -> iterate (+ (p2 - p1)) p2
+```
+
+Using some utility functions I have laying around:
+
+```haskell
+boundingBox :: (Foldable1 f, Applicative g, Ord a) => f (g a) -> V2 (g a)
+boundingBox =
+  (\(T2 (Ap mn) (Ap mx)) -> V2 (getMin <$> mn) (getMax <$> mx))
+    . foldMap1 (\p -> T2 (Ap (Min <$> p)) (Ap (Max <$> p)))
+
+inBoundingBox :: (Applicative g, Foldable g, Ord a) => V2 (g a) -> g a -> Bool
+inBoundingBox (V2 mn mx) x = and $ go <$> x <*> mn <*> mx
+  where
+    go x' mn' mx' = x' >= mn' && x' <= mx'
+```
+
+
 
 
