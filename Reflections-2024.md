@@ -12,6 +12,7 @@ Table of Contents
 * [Day 7](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-7)
 * [Day 8](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-8)
 * [Day 9](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-9) (benchmark only)
+* [Day 10](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-10)
 
 
 Day 1
@@ -799,6 +800,77 @@ time                 17.69 ms   (17.63 ms .. 17.77 ms)
                      1.000 R²   (1.000 R² .. 1.000 R²)
 mean                 17.85 ms   (17.79 ms .. 17.96 ms)
 std dev              183.3 μs   (109.8 μs .. 296.2 μs)
+
+* parsing and formatting times excluded
+```
+
+
+
+Day 10
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2024/day10.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Top](#)* / *[Prompt][d10p]* / *[Code][d10g]* / *[Standalone][d10s]*
+
+[d10p]: https://adventofcode.com/2024/day/10
+[d10g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day10.hs
+[d10s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day10.md
+
+A lot of times in Haskell, two problems end up having the same algorithm, just
+with a different choice of `Monoid`.  This puzzle is a good example of that.
+
+We can do a simple DFS and collect all 9's into a monoid:
+
+```haskell
+gatherNines :: Monoid m => (Point -> m) -> Map Point Int -> Point -> m
+gatherNines f mp = go 0
+  where
+    go x p
+      | x == 9 = f p
+      | otherwise =
+          foldMap (go (x+1)) . M.keys . M.filter (== (x+1)) $ mp `M.restrictKeys` neighbs
+      where
+        neighbs = S.fromList $ (p +) <$> [V2 0 (-1), V2 1 0, V2 0 1, V2 (-1) 0]
+```
+
+For part 1 the monoid is `Set Point` (the unique 9's) and for part 2 the monoid
+is `Sum Int` (number of paths)
+
+```haskell
+solve :: Monoid m => (Point -> m) -> (m -> Int) -> Map Point Int -> Int
+solve gather observe mp =
+    sum . map (observe . gatherNines gather mp) . M.keys $ M.filter (== 0) mp
+
+part1 :: Map Point Int -> Int
+part1 = solve S.singleton S.size
+
+part2 :: Map Point Int -> Int
+part2 = solve (const (Sum 1)) getSum
+```
+
+
+### Day 10 Benchmarks
+
+```
+>> Day 10a
+benchmarking...
+time                 4.814 ms   (4.787 ms .. 4.843 ms)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 4.824 ms   (4.801 ms .. 4.852 ms)
+std dev              78.24 μs   (54.79 μs .. 116.7 μs)
+
+* parsing and formatting times excluded
+
+>> Day 10b
+benchmarking...
+time                 4.727 ms   (4.713 ms .. 4.753 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 4.736 ms   (4.726 ms .. 4.752 ms)
+std dev              37.76 μs   (28.79 μs .. 49.63 μs)
 
 * parsing and formatting times excluded
 ```
