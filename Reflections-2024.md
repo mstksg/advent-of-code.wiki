@@ -13,6 +13,7 @@ Table of Contents
 * [Day 8](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-8)
 * [Day 9](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-9)
 * [Day 10](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-10)
+* [Day 11](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-11)
 
 
 Day 1
@@ -957,5 +958,56 @@ std dev              37.76 μs   (28.79 μs .. 49.63 μs)
 
 * parsing and formatting times excluded
 ```
+
+
+
+Day 11
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2024/day11.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Top](#)* / *[Prompt][d11p]* / *[Code][d11g]* / *[Standalone][d11s]*
+
+[d11p]: https://adventofcode.com/2024/day/11
+[d11g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day11.hs
+[d11s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day11.md
+
+Today's "one trick" seems to be realizing that the actual ordered "list" is a
+red herring: a number's progression doesn't depend on any of its neighbors. So
+we really want a function `growTo :: Int -> Int -> Int`, that takes a
+starting number, a number of steps to progress, and the final length that
+number yields after that many steps.
+
+Structured like this, it becomes a classic dynamic programming puzzle, because
+ie `growTo 52 75` is just `growTo 5 74 + growTo 2 75`, which are all
+memoizable. We can use the data-memocombinators library to structure the
+dynamic programming memoization:
+
+```haskell
+growTo :: Int -> Int -> Int
+growTo = Memo.memo2 Memo.integral Memo.integral go
+  where
+    go _ 0 = 1
+    go n k = sum [ growTo m (k - 1) | m <- step n ]
+
+step :: Int -> [Int]
+step c
+  | c == 0 = [1]
+  | even pow = review _ListTup $ c `divMod` (10 ^ (pow `div` 2))
+  | otherwise = [c * 2024]
+  where
+    pow = numDigits c
+
+part1 :: [Int] -> Int
+part1 = sum . map (`growTo` 25)
+
+part2 :: [Int] -> Int
+part2 = sum . map (`growTo` 75)
+```
+
+
 
 
