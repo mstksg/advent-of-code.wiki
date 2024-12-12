@@ -1081,23 +1081,20 @@ neighborsByDir pts = neighborsAt <$> [V2 0 1, V2 1 0, V2 0 (-1), V2 (-1) 0]
 Now part 1 basically is the size of all of those points, and part 2 is the
 number of contiguous regions of those points:
 
-
 ```haskell
-part1 :: Ord a => Map Point a -> Int
-part1 = sum
-    [ S.size region * S.size dirRegion
+solve :: Ord a => (Set Point -> Int) -> Map Point a -> Int
+solve countFences mp = sum
+    [ S.size region * countFences dirRegion
     | letterRegions <- regions mp
     , region <- letterRegions
     , dirRegion <- neighborsByDir region
     ]
+
+part1 :: Ord a => Map Point a -> Int
+part1 = solve S.size
 
 part2 :: Ord a => Map Point a -> Int
-part2 = sum
-    [ S.size region * length (contiguousRegions dirRegion)
-    | letterRegions <- regions mp
-    , region <- letterRegions
-    , dirRegion <- neighborsByDir region
-    ]
+part2 = solve (length . contiguousRegions)
 ```
 
 Okay I'll admit that I had `contiguousRegions` saved from multiple years of
@@ -1126,5 +1123,27 @@ contiguousRegions = startNewPool S.empty
 ```
 
 
+### Day 12 Benchmarks
+
+```
+>> Day 12a
+benchmarking...
+time                 44.45 ms   (42.17 ms .. 49.85 ms)
+                     0.972 R²   (0.929 R² .. 1.000 R²)
+mean                 43.86 ms   (42.95 ms .. 47.64 ms)
+std dev              2.986 ms   (792.5 μs .. 5.596 ms)
+variance introduced by outliers: 20% (moderately inflated)
+
+* parsing and formatting times excluded
+
+>> Day 12b
+benchmarking...
+time                 42.87 ms   (42.16 ms .. 43.47 ms)
+                     0.999 R²   (0.999 R² .. 1.000 R²)
+mean                 42.53 ms   (42.38 ms .. 42.77 ms)
+std dev              363.0 μs   (176.7 μs .. 597.5 μs)
+
+* parsing and formatting times excluded
+```
 
 
