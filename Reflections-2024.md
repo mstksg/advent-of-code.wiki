@@ -22,6 +22,7 @@ Table of Contents
 * [Day 17](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-17) (benchmark only)
 * [Day 18](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-18) (benchmark only)
 * [Day 19](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-19) (benchmark only)
+* [Day 20](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-20) (benchmark only)
 
 
 Day 1
@@ -1435,6 +1436,48 @@ time                 280.6 ms   (251.4 ms .. 302.0 ms)
 mean                 284.8 ms   (277.9 ms .. 289.1 ms)
 std dev              7.324 ms   (1.051 ms .. 10.79 ms)
 variance introduced by outliers: 16% (moderately inflated)
+
+* parsing and formatting times excluded
+```
+
+
+
+Day 20
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2024/day20.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Top](#)* / *[Prompt][d20p]* / *[Code][d20g]* / *[Standalone][d20s]*
+
+[d20p]: https://adventofcode.com/2024/day/20
+[d20g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day20.hs
+[d20s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day20.md
+
+
+
+### Day 20 Benchmarks
+
+```
+>> Day 20a
+benchmarking...
+time                 730.4 ms   (703.9 ms .. 758.3 ms)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 733.4 ms   (729.2 ms .. 740.5 ms)
+std dev              6.739 ms   (1.106 ms .. 8.676 ms)
+variance introduced by outliers: 19% (moderately inflated)
+
+* parsing and formatting times excluded
+
+>> Day 20b
+benchmarking...
+time                 1.237 s    (1.214 s .. NaN s)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 1.236 s    (1.233 s .. 1.240 s)
+std dev              3.888 ms   (287.6 μs .. 4.837 ms)
+variance introduced by outliers: 19% (moderately inflated)
 
 * parsing and formatting times excluded
 ```
