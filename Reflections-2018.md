@@ -948,7 +948,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2018/day07.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d07p]* / *[Code][d07g]* / *[Standalone][d07s]*
+*[Top](#)* / *[Prompt][d07p]* / *[Code][d07g]*
 
 [d07p]: https://adventofcode.com/2018/day/7
 [d07g]: https://github.com/mstksg/advent-of-code/blob/master/2018/AOC2018/Day07.hs
@@ -1680,7 +1680,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2018/day14.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d14p]* / *[Code][d14g]* / *[Standalone][d14s]*
+*[Top](#)* / *[Prompt][d14p]* / *[Code][d14g]*
 
 [d14p]: https://adventofcode.com/2018/day/14
 [d14g]: https://github.com/mstksg/advent-of-code/blob/master/2018/AOC2018/Day14.hs
@@ -2017,7 +2017,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2018/day17.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d17p]* / *[Code][d17g]* / *[Standalone][d17s]*
+*[Top](#)* / *[Prompt][d17p]* / *[Code][d17g]*
 
 [d17p]: https://adventofcode.com/2018/day/17
 [d17g]: https://github.com/mstksg/advent-of-code/blob/master/2018/AOC2018/Day17.hs
@@ -2057,7 +2057,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2018/day18.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d18p]* / *[Code][d18g]* / *[Standalone][d18s]*
+*[Top](#)* / *[Prompt][d18p]* / *[Code][d18g]*
 
 [d18p]: https://adventofcode.com/2018/day/18
 [d18g]: https://github.com/mstksg/advent-of-code/blob/master/2018/AOC2018/Day18.hs
@@ -2094,7 +2094,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2018/day19.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d19p]* / *[Code][d19g]* / *[Standalone][d19s]*
+*[Top](#)* / *[Prompt][d19p]* / *[Code][d19g]*
 
 [d19p]: https://adventofcode.com/2018/day/19
 [d19g]: https://github.com/mstksg/advent-of-code/blob/master/2018/AOC2018/Day19.hs
@@ -2308,7 +2308,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2018/day21.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d21p]* / *[Code][d21g]* / *[Standalone][d21s]*
+*[Top](#)* / *[Prompt][d21p]* / *[Code][d21g]*
 
 [d21p]: https://adventofcode.com/2018/day/21
 [d21g]: https://github.com/mstksg/advent-of-code/blob/master/2018/AOC2018/Day21.hs
@@ -2345,7 +2345,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2018/day22.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d22p]* / *[Code][d22g]* / *[Standalone][d22s]*
+*[Top](#)* / *[Prompt][d22p]* / *[Code][d22g]*
 
 [d22p]: https://adventofcode.com/2018/day/22
 [d22g]: https://github.com/mstksg/advent-of-code/blob/master/2018/AOC2018/Day22.hs
@@ -2387,7 +2387,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2018/day23.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d23p]* / *[Code][d23g]* / *[Standalone][d23s]*
+*[Top](#)* / *[Prompt][d23p]* / *[Code][d23g]*
 
 [d23p]: https://adventofcode.com/2018/day/23
 [d23g]: https://github.com/mstksg/advent-of-code/blob/master/2018/AOC2018/Day23.hs
@@ -2424,7 +2424,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2018/day24.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d24p]* / *[Code][d24g]* / *[Standalone][d24s]*
+*[Top](#)* / *[Prompt][d24p]* / *[Code][d24g]*
 
 [d24p]: https://adventofcode.com/2018/day/24
 [d24g]: https://github.com/mstksg/advent-of-code/blob/master/2018/AOC2018/Day24.hs
@@ -2461,7 +2461,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2018/day25.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d25p]* / *[Code][d25g]* / *[Standalone][d25s]*
+*[Top](#)* / *[Prompt][d25p]* / *[Code][d25g]*
 
 [d25p]: https://adventofcode.com/2018/day/25
 [d25g]: https://github.com/mstksg/advent-of-code/blob/master/2018/AOC2018/Day25.hs

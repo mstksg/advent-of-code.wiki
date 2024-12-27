@@ -23,8 +23,11 @@ Table of Contents
 * [Day 18](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-18) (benchmark only)
 * [Day 19](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-19) (benchmark only)
 * [Day 20](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-20) (benchmark only)
+* [Day 21](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-21) (benchmark only)
 * [Day 22](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-22) (benchmark only)
 * [Day 23](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-23)
+* [Day 24](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-24) (benchmark only)
+* [Day 25](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-25) (benchmark only)
 
 
 Day 1
@@ -1166,7 +1169,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2024/day13.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d13p]* / *[Code][d13g]* / *[Standalone][d13s]*
+*[Top](#)* / *[Prompt][d13p]* / *[Code][d13g]*
 
 [d13p]: https://adventofcode.com/2024/day/13
 [d13g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day13.hs
@@ -1206,7 +1209,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2024/day14.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d14p]* / *[Code][d14g]* / *[Standalone][d14s]*
+*[Top](#)* / *[Prompt][d14p]* / *[Code][d14g]*
 
 [d14p]: https://adventofcode.com/2024/day/14
 [d14g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day14.hs
@@ -1246,7 +1249,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2024/day15.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d15p]* / *[Code][d15g]* / *[Standalone][d15s]*
+*[Top](#)* / *[Prompt][d15p]* / *[Code][d15g]*
 
 [d15p]: https://adventofcode.com/2024/day/15
 [d15g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day15.hs
@@ -1287,7 +1290,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2024/day16.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d16p]* / *[Code][d16g]* / *[Standalone][d16s]*
+*[Top](#)* / *[Prompt][d16p]* / *[Code][d16g]*
 
 [d16p]: https://adventofcode.com/2024/day/16
 [d16g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day16.hs
@@ -1329,7 +1332,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2024/day17.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d17p]* / *[Code][d17g]* / *[Standalone][d17s]*
+*[Top](#)* / *[Prompt][d17p]* / *[Code][d17g]*
 
 [d17p]: https://adventofcode.com/2024/day/17
 [d17g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day17.hs
@@ -1370,7 +1373,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2024/day18.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d18p]* / *[Code][d18g]* / *[Standalone][d18s]*
+*[Top](#)* / *[Prompt][d18p]* / *[Code][d18g]*
 
 [d18p]: https://adventofcode.com/2024/day/18
 [d18g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day18.hs
@@ -1410,7 +1413,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2024/day19.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d19p]* / *[Code][d19g]* / *[Standalone][d19s]*
+*[Top](#)* / *[Prompt][d19p]* / *[Code][d19g]*
 
 [d19p]: https://adventofcode.com/2024/day/19
 [d19g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day19.hs
@@ -1452,7 +1455,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2024/day20.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d20p]* / *[Code][d20g]* / *[Standalone][d20s]*
+*[Top](#)* / *[Prompt][d20p]* / *[Code][d20g]*
 
 [d20p]: https://adventofcode.com/2024/day/20
 [d20g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day20.hs
@@ -1486,6 +1489,46 @@ variance introduced by outliers: 19% (moderately inflated)
 
 
 
+Day 21
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2024/day21.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Top](#)* / *[Prompt][d21p]* / *[Code][d21g]*
+
+[d21p]: https://adventofcode.com/2024/day/21
+[d21g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day21.hs
+[d21s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day21.md
+
+
+
+### Day 21 Benchmarks
+
+```
+>> Day 21a
+benchmarking...
+time                 836.4 μs   (835.0 μs .. 837.6 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 838.9 μs   (837.6 μs .. 840.4 μs)
+std dev              5.489 μs   (4.298 μs .. 7.066 μs)
+
+* parsing and formatting times excluded
+
+>> Day 21b
+benchmarking...
+time                 836.6 μs   (834.9 μs .. 838.8 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 837.2 μs   (836.0 μs .. 840.9 μs)
+std dev              5.832 μs   (2.314 μs .. 11.46 μs)
+
+* parsing and formatting times excluded
+```
+
+
+
 Day 22
 ------
 
@@ -1494,7 +1537,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2024/day22.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d22p]* / *[Code][d22g]* / *[Standalone][d22s]*
+*[Top](#)* / *[Prompt][d22p]* / *[Code][d22g]*
 
 [d22p]: https://adventofcode.com/2024/day/22
 [d22g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day22.hs
@@ -1619,6 +1662,80 @@ time                 48.57 ms   (48.41 ms .. 48.73 ms)
                      1.000 R²   (1.000 R² .. 1.000 R²)
 mean                 48.66 ms   (48.57 ms .. 48.78 ms)
 std dev              200.5 μs   (137.2 μs .. 264.3 μs)
+
+* parsing and formatting times excluded
+```
+
+
+
+Day 24
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2024/day24.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Top](#)* / *[Prompt][d24p]* / *[Code][d24g]*
+
+[d24p]: https://adventofcode.com/2024/day/24
+[d24g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day24.hs
+[d24s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day24.md
+
+
+
+### Day 24 Benchmarks
+
+```
+>> Day 24a
+benchmarking...
+time                 97.06 μs   (95.96 μs .. 97.88 μs)
+                     0.999 R²   (0.999 R² .. 1.000 R²)
+mean                 94.19 μs   (93.47 μs .. 94.95 μs)
+std dev              2.477 μs   (2.155 μs .. 2.931 μs)
+variance introduced by outliers: 23% (moderately inflated)
+
+* parsing and formatting times excluded
+
+>> Day 24b
+benchmarking...
+time                 1.696 s    (1.664 s .. 1.734 s)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 1.699 s    (1.690 s .. 1.712 s)
+std dev              12.02 ms   (88.75 μs .. 14.67 ms)
+variance introduced by outliers: 19% (moderately inflated)
+
+* parsing and formatting times excluded
+```
+
+
+
+Day 25
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2024/day25.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Top](#)* / *[Prompt][d25p]* / *[Code][d25g]*
+
+[d25p]: https://adventofcode.com/2024/day/25
+[d25g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day25.hs
+[d25s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day25.md
+
+
+
+### Day 25 Benchmarks
+
+```
+>> Day 25a
+benchmarking...
+time                 6.789 ms   (6.668 ms .. 6.890 ms)
+                     0.990 R²   (0.973 R² .. 1.000 R²)
+mean                 6.953 ms   (6.849 ms .. 7.262 ms)
+std dev              552.1 μs   (61.43 μs .. 1.049 ms)
+variance introduced by outliers: 46% (moderately inflated)
 
 * parsing and formatting times excluded
 ```

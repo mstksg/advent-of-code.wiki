@@ -212,7 +212,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2023/day03.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d03p]* / *[Code][d03g]* / *[Standalone][d03s]*
+*[Top](#)* / *[Prompt][d03p]* / *[Code][d03g]*
 
 [d03p]: https://adventofcode.com/2023/day/3
 [d03g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day03.hs
@@ -252,7 +252,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2023/day04.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d04p]* / *[Code][d04g]* / *[Standalone][d04s]*
+*[Top](#)* / *[Prompt][d04p]* / *[Code][d04g]*
 
 [d04p]: https://adventofcode.com/2023/day/4
 [d04g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day04.hs
@@ -415,7 +415,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2023/day06.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d06p]* / *[Code][d06g]* / *[Standalone][d06s]*
+*[Top](#)* / *[Prompt][d06p]* / *[Code][d06g]*
 
 [d06p]: https://adventofcode.com/2023/day/6
 [d06g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day06.hs
@@ -457,7 +457,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2023/day07.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d07p]* / *[Code][d07g]* / *[Standalone][d07s]*
+*[Top](#)* / *[Prompt][d07p]* / *[Code][d07g]*
 
 [d07p]: https://adventofcode.com/2023/day/7
 [d07g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day07.hs
@@ -493,7 +493,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2023/day08.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d08p]* / *[Code][d08g]* / *[Standalone][d08s]*
+*[Top](#)* / *[Prompt][d08p]* / *[Code][d08g]*
 
 [d08p]: https://adventofcode.com/2023/day/8
 [d08g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day08.hs
@@ -533,7 +533,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2023/day09.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d09p]* / *[Code][d09g]* / *[Standalone][d09s]*
+*[Top](#)* / *[Prompt][d09p]* / *[Code][d09g]*
 
 [d09p]: https://adventofcode.com/2023/day/9
 [d09g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day09.hs
@@ -575,7 +575,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2023/day10.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d10p]* / *[Code][d10g]* / *[Standalone][d10s]*
+*[Top](#)* / *[Prompt][d10p]* / *[Code][d10g]*
 
 [d10p]: https://adventofcode.com/2023/day/10
 [d10g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day10.hs
@@ -616,7 +616,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2023/day11.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d11p]* / *[Code][d11g]* / *[Standalone][d11s]*
+*[Top](#)* / *[Prompt][d11p]* / *[Code][d11g]*
 
 [d11p]: https://adventofcode.com/2023/day/11
 [d11g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day11.hs
@@ -656,7 +656,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2023/day13.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d13p]* / *[Code][d13g]* / *[Standalone][d13s]*
+*[Top](#)* / *[Prompt][d13p]* / *[Code][d13g]*
 
 [d13p]: https://adventofcode.com/2023/day/13
 [d13g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day13.hs
@@ -696,7 +696,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2023/day14.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d14p]* / *[Code][d14g]* / *[Standalone][d14s]*
+*[Top](#)* / *[Prompt][d14p]* / *[Code][d14g]*
 
 [d14p]: https://adventofcode.com/2023/day/14
 [d14g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day14.hs
@@ -737,7 +737,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2023/day15.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d15p]* / *[Code][d15g]* / *[Standalone][d15s]*
+*[Top](#)* / *[Prompt][d15p]* / *[Code][d15g]*
 
 [d15p]: https://adventofcode.com/2023/day/15
 [d15g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day15.hs
@@ -777,7 +777,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2023/day17.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d17p]* / *[Code][d17g]* / *[Standalone][d17s]*
+*[Top](#)* / *[Prompt][d17p]* / *[Code][d17g]*
 
 [d17p]: https://adventofcode.com/2023/day/17
 [d17g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day17.hs
@@ -819,7 +819,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2023/day19.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d19p]* / *[Code][d19g]* / *[Standalone][d19s]*
+*[Top](#)* / *[Prompt][d19p]* / *[Code][d19g]*
 
 [d19p]: https://adventofcode.com/2023/day/19
 [d19g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day19.hs
