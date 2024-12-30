@@ -21,7 +21,7 @@ Table of Contents
 * [Day 16](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-16) (benchmark only)
 * [Day 17](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-17) (benchmark only)
 * [Day 18](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-18)
-* [Day 19](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-19) (benchmark only)
+* [Day 19](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-19)
 * [Day 20](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-20) (benchmark only)
 * [Day 21](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-21) (benchmark only)
 * [Day 22](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-22) (benchmark only)
@@ -1659,12 +1659,13 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2024/day19.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d19p]* / *[Code][d19g]*
+*[Top](#)* / *[Prompt][d19p]* / *[Code][d19g]* / *[Standalone][d19s]*
 
 [d19p]: https://adventofcode.com/2024/day/19
 [d19g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day19.hs
 [d19s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day19.md
 
+This one can be solved in a fun way using an infinite n-trie.
 
 
 ### Day 19 Benchmarks
