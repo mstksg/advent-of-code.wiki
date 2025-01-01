@@ -18,7 +18,7 @@ Table of Contents
 * [Day 13](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-13)
 * [Day 14](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-14)
 * [Day 15](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-15)
-* [Day 16](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-16) (benchmark only)
+* [Day 16](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-16)
 * [Day 17](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-17) (benchmark only)
 * [Day 18](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-18)
 * [Day 19](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-19)
@@ -1492,12 +1492,123 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2024/day16.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d16p]* / *[Code][d16g]*
+*[Top](#)* / *[Prompt][d16p]* / *[Code][d16g]* / *[Standalone][d16s]*
 
 [d16p]: https://adventofcode.com/2024/day/16
 [d16g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day16.hs
 [d16s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day16.md
 
+Nothing too deep I could think of for this one other than a specialized
+dijkstra BFS, that initially acts like normal dijkstra until the first
+successful path is found: after that, it treats that as the best cost, and it
+only re-adds points back to the queue if the cost is less than the known best
+cost.
+
+```haskell
+data Path n p = Path {pCurr :: n, pSeen :: Set n, pCost :: p}
+  deriving stock (Eq, Ord, Show)
+
+allMinimalPaths ::
+  forall n p.
+  (Ord n, Ord p, Num p) =>
+  -- | neighborhood
+  (n -> Map n p) ->
+  -- | start
+  n ->
+  -- | target
+  (n -> Bool) ->
+  -- | all paths with the shortest cost
+  Maybe (p, [Set n])
+allMinimalPaths expand start targ = go0 (M.singleton start path0) (M.singleton 0 (NESeq.singleton path0))
+  where
+    path0 = Path start S.empty 0
+    go0 :: Map n (Path n p) -> Map p (NESeq (Path n p)) -> Maybe (p, [Set n])
+    go0 bests queue = do
+      ((p, Path{..} NESeq.:<|| xs), queue') <- M.minViewWithKey queue
+      let queue'' = case NESeq.nonEmptySeq xs of
+            Nothing -> queue'
+            Just xs' -> M.insert p xs' queue'
+      if targ pCurr
+        then Just (p, pSeen : go1 p bests (M.takeWhileAntitone (<= p) queue''))
+        else
+          uncurry go0 . M.foldlWithKey' (processNeighbor pCost pSeen) (bests, queue'') $ expand pCurr
+    go1 :: p -> Map n (Path n p) -> Map p (NESeq (Path n m p)) -> [Set n]
+    go1 minCost bests queue = case M.minViewWithKey queue of
+      Nothing -> []
+      Just ((p, Path{..} NESeq.:<|| xs), queue') ->
+        let queue'' = case NESeq.nonEmptySeq xs of
+              Nothing -> queue'
+              Just xs' -> M.insert p xs' queue'
+         in if targ pCurr
+              then pSeen : go1 minCost bests queue''
+              else
+                uncurry (go1 minCost)
+                  . second (M.takeWhileAntitone (<= minCost))
+                  . M.foldlWithKey' (processNeighbor pCost pSeen) (bests, queue'')
+                  $ expand pCurr
+    processNeighbor ::
+      p ->
+      Set n ->
+      (Map n (Path n p), Map p (NESeq (Path n p))) ->
+      n ->
+      p ->
+      (Map n (Path n p), Map p (NESeq (Path n p)))
+    processNeighbor cost seen (bests, queue) x newCost
+      | x `S.member` seen = (bests, queue)
+      | otherwise = case M.lookup x bests of
+          Nothing -> (M.insert x newPath bests, newQueue)
+          Just Path{..}
+            | cost + newCost <= pCost -> (M.insert x newPath bests, newQueue)
+            | otherwise -> (bests, queue)
+      where
+        newPath = Path x (S.insert x seen) (cost + newCost)
+        newQueue =
+          M.insertWith
+            (flip (<>))
+            (cost + newCost)
+            (NESeq.singleton newPath)
+            queue
+```
+
+Then we can solve part 1 and part 2 with the same search:
+
+```haskell
+type Point = V2 Int
+
+type Dir = Finite 4
+
+dirPoint :: Dir -> Point
+dirPoint = SV.index $ SV.fromTuple (V2 0 (-1), V2 1 0, V2 0 1, V2 (-1) 0)
+
+step :: Set Point -> (Point, Dir) -> Map (Point, Dir) Int
+step walls (p, d) =
+  M.fromList
+    [ ((p, d'), 1000)
+    | d' <- [d + 1, d - 1]
+    , (p + dirPoint d') `S.notMember` walls
+    ]
+    <> if p' `S.member` walls
+      then mempty
+      else M.singleton (p', d) 1
+  where
+    p' = p + dirPoint d
+
+solve :: Set Point -> Point -> Point -> Maybe (Int, [Set Point])
+solve walls start end = 
+  second (map (S.map fst)) <$> allMinimalPaths proj (step walls) (start, East) ((== end) . fst)
+
+part1 :: Set Point -> Point -> Point -> Maybe Int
+part1 walls start end = fst <$> solve walls start end
+
+part2 :: Set Point -> Point -> Point -> Maybe Int
+part2 walls start end = S.size mconcat . snd <$> solve walls start end
+```
+
+Right now we consider two nodes to be the same if they have the same position
+and the same direction, but there's a slight optimization we can do if we
+consider them to be the same if they are in the same position and on the same
+axis (going north/south vs going east/west) since it closes off paths that
+backtrack.  However in practice this isn't really a big savings (5% for me).
 
 
 ### Day 16 Benchmarks
@@ -1505,20 +1616,20 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 ```
 >> Day 16a
 benchmarking...
-time                 313.6 ms   (307.1 ms .. 319.8 ms)
-                     1.000 R²   (1.000 R² .. 1.000 R²)
-mean                 314.8 ms   (313.9 ms .. 316.4 ms)
-std dev              1.616 ms   (315.0 μs .. 2.207 ms)
+time                 314.6 ms   (288.1 ms .. 337.2 ms)
+                     0.998 R²   (0.995 R² .. 1.000 R²)
+mean                 322.6 ms   (315.8 ms .. 327.8 ms)
+std dev              7.420 ms   (5.508 ms .. 9.232 ms)
 variance introduced by outliers: 16% (moderately inflated)
 
 * parsing and formatting times excluded
 
 >> Day 16b
 benchmarking...
-time                 322.2 ms   (311.2 ms .. 332.4 ms)
+time                 323.8 ms   (320.3 ms .. 330.2 ms)
                      1.000 R²   (0.999 R² .. 1.000 R²)
-mean                 320.8 ms   (317.9 ms .. 324.1 ms)
-std dev              3.921 ms   (2.314 ms .. 5.846 ms)
+mean                 323.5 ms   (319.1 ms .. 326.7 ms)
+std dev              4.496 ms   (2.480 ms .. 6.795 ms)
 variance introduced by outliers: 16% (moderately inflated)
 
 * parsing and formatting times excluded
