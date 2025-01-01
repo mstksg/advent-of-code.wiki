@@ -24,7 +24,7 @@ Table of Contents
 * [Day 19](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-19)
 * [Day 20](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-20)
 * [Day 21](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-21) (benchmark only)
-* [Day 22](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-22) (benchmark only)
+* [Day 22](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-22)
 * [Day 23](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-23)
 * [Day 24](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-24) (benchmark only)
 * [Day 25](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024#day-25)
@@ -1966,12 +1966,60 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2024/day22.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d22p]* / *[Code][d22g]*
+*[Top](#)* / *[Prompt][d22p]* / *[Code][d22g]* / *[Standalone][d22s]*
 
 [d22p]: https://adventofcode.com/2024/day/22
 [d22g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day22.hs
 [d22s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day22.md
 
+First let's set up the RNG step:
+
+```haskell
+step :: Int -> Int
+step = prune . phase3 . prune . phase2 . prune . phase1
+  where
+    phase1 n = (n `shift` 6) `xor` n
+    phase2 n = (n `shift` (-5)) `xor` n
+    phase3 n = (n `shift` 11) `xor` n
+    prune = (.&. 16777215)
+```
+
+Part 1 is just running and summing:
+
+
+```haskell
+part1 :: [Int] -> Int
+part1 = sum . map ((!! 2000) . iterate)
+```
+
+Part 2 is a little more interesting. We want to make a map of 4-sequences to
+the first price they would get. On a chain of iterations, we can iteratively
+chomp on runs of 4:
+
+```haskell
+chompChomp :: [Int] -> [([Int], Int)]
+chompChomp (a : b : c : d : e : fs) =
+    ([da, db, dc, dd], e) : chompChomp (b : c : d : e : fs)
+  where
+    da = b - a
+    db = c - b
+    dc = d - c
+    dd = e - d
+chompChomp _ = []
+
+priceForChain :: Int -> Map [Int] Int
+priceForChain = M.fromListWith (const id) . chompChomp . take 2000 . map (`mod` 10) . iterate step
+```
+
+Then we can sum all of the sequence prices and get the maximum:
+
+```haskell
+part2 :: [Int] -> Int
+part2 = maximum . M.elems . M.fromListWith (+) . map priceForChain
+```
+
+I'm not super happy with the fact that this takes 3 seconds (even after
+optimizing to using `IntMap` on a base-19 encoding of the sequence).
 
 
 ### Day 22 Benchmarks
@@ -1979,20 +2027,21 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 ```
 >> Day 22a
 benchmarking...
-time                 84.47 ms   (82.54 ms .. 88.08 ms)
-                     0.998 R²   (0.993 R² .. 1.000 R²)
-mean                 83.30 ms   (82.68 ms .. 84.79 ms)
-std dev              1.625 ms   (543.2 μs .. 2.715 ms)
+time                 28.09 ms   (27.10 ms .. 28.65 ms)
+                     0.994 R²   (0.979 R² .. 1.000 R²)
+mean                 29.09 ms   (28.60 ms .. 30.31 ms)
+std dev              1.589 ms   (387.5 μs .. 2.463 ms)
+variance introduced by outliers: 21% (moderately inflated)
 
 * parsing and formatting times excluded
 
 >> Day 22b
 benchmarking...
-time                 5.653 s    (5.314 s .. 6.426 s)
-                     0.998 R²   (NaN R² .. 1.000 R²)
-mean                 6.488 s    (6.099 s .. 7.163 s)
-std dev              642.2 ms   (58.08 ms .. 808.9 ms)
-variance introduced by outliers: 23% (moderately inflated)
+time                 3.095 s    (3.060 s .. 3.129 s)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 3.086 s    (3.073 s .. 3.090 s)
+std dev              8.510 ms   (919.8 μs .. 10.82 ms)
+variance introduced by outliers: 19% (moderately inflated)
 
 * parsing and formatting times excluded
 ```
