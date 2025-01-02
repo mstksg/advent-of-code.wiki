@@ -32,7 +32,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d01p]* / *[Code][d01g]* / *[Standalone][d01s]*
 
 [d01p]: https://adventofcode.com/2023/day/1
-[d01g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day01.hs
+[d01g]: https://github.com/mstksg/advent-of-code/blob/main/2023/AOC2023/Day01.hs
 [d01s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2023/day01.md
 
 This year's day 1 was definitely a little spicier than most!  But Haskell's
@@ -124,7 +124,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d02p]* / *[Code][d02g]* / *[Standalone][d02s]*
 
 [d02p]: https://adventofcode.com/2023/day/2
-[d02g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day02.hs
+[d02g]: https://github.com/mstksg/advent-of-code/blob/main/2023/AOC2023/Day02.hs
 [d02s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2023/day02.md
 
 This one was definitely a bit too heavy on the parsing side heh. But maybe the
@@ -215,7 +215,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d03p]* / *[Code][d03g]*
 
 [d03p]: https://adventofcode.com/2023/day/3
-[d03g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day03.hs
+[d03g]: https://github.com/mstksg/advent-of-code/blob/main/2023/AOC2023/Day03.hs
 [d03s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2023/day03.md
 
 
@@ -255,7 +255,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d04p]* / *[Code][d04g]*
 
 [d04p]: https://adventofcode.com/2023/day/4
-[d04g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day04.hs
+[d04g]: https://github.com/mstksg/advent-of-code/blob/main/2023/AOC2023/Day04.hs
 [d04s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2023/day04.md
 
 
@@ -295,7 +295,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d05p]* / *[Code][d05g]* / *[Standalone][d05s]*
 
 [d05p]: https://adventofcode.com/2023/day/5
-[d05g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day05.hs
+[d05g]: https://github.com/mstksg/advent-of-code/blob/main/2023/AOC2023/Day05.hs
 [d05s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2023/day05.md
 
 Another year and another puzzle where I feel like using Haskell's
@@ -418,7 +418,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d06p]* / *[Code][d06g]*
 
 [d06p]: https://adventofcode.com/2023/day/6
-[d06g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day06.hs
+[d06g]: https://github.com/mstksg/advent-of-code/blob/main/2023/AOC2023/Day06.hs
 [d06s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2023/day06.md
 
 
@@ -460,7 +460,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d07p]* / *[Code][d07g]*
 
 [d07p]: https://adventofcode.com/2023/day/7
-[d07g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day07.hs
+[d07g]: https://github.com/mstksg/advent-of-code/blob/main/2023/AOC2023/Day07.hs
 [d07s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2023/day07.md
 
 
@@ -496,7 +496,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d08p]* / *[Code][d08g]*
 
 [d08p]: https://adventofcode.com/2023/day/8
-[d08g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day08.hs
+[d08g]: https://github.com/mstksg/advent-of-code/blob/main/2023/AOC2023/Day08.hs
 [d08s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2023/day08.md
 
 
@@ -536,7 +536,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d09p]* / *[Code][d09g]*
 
 [d09p]: https://adventofcode.com/2023/day/9
-[d09g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day09.hs
+[d09g]: https://github.com/mstksg/advent-of-code/blob/main/2023/AOC2023/Day09.hs
 [d09s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2023/day09.md
 
 
@@ -578,7 +578,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d10p]* / *[Code][d10g]*
 
 [d10p]: https://adventofcode.com/2023/day/10
-[d10g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day10.hs
+[d10g]: https://github.com/mstksg/advent-of-code/blob/main/2023/AOC2023/Day10.hs
 [d10s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2023/day10.md
 
 
@@ -619,7 +619,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d11p]* / *[Code][d11g]*
 
 [d11p]: https://adventofcode.com/2023/day/11
-[d11g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day11.hs
+[d11g]: https://github.com/mstksg/advent-of-code/blob/main/2023/AOC2023/Day11.hs
 [d11s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2023/day11.md
 
 
@@ -659,7 +659,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d13p]* / *[Code][d13g]*
 
 [d13p]: https://adventofcode.com/2023/day/13
-[d13g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day13.hs
+[d13g]: https://github.com/mstksg/advent-of-code/blob/main/2023/AOC2023/Day13.hs
 [d13s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2023/day13.md
 
 
@@ -699,7 +699,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d14p]* / *[Code][d14g]*
 
 [d14p]: https://adventofcode.com/2023/day/14
-[d14g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day14.hs
+[d14g]: https://github.com/mstksg/advent-of-code/blob/main/2023/AOC2023/Day14.hs
 [d14s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2023/day14.md
 
 
@@ -740,7 +740,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d15p]* / *[Code][d15g]*
 
 [d15p]: https://adventofcode.com/2023/day/15
-[d15g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day15.hs
+[d15g]: https://github.com/mstksg/advent-of-code/blob/main/2023/AOC2023/Day15.hs
 [d15s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2023/day15.md
 
 
@@ -780,7 +780,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d17p]* / *[Code][d17g]*
 
 [d17p]: https://adventofcode.com/2023/day/17
-[d17g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day17.hs
+[d17g]: https://github.com/mstksg/advent-of-code/blob/main/2023/AOC2023/Day17.hs
 [d17s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2023/day17.md
 
 
@@ -822,7 +822,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d19p]* / *[Code][d19g]*
 
 [d19p]: https://adventofcode.com/2023/day/19
-[d19g]: https://github.com/mstksg/advent-of-code/blob/master/2023/AOC2023/Day19.hs
+[d19g]: https://github.com/mstksg/advent-of-code/blob/main/2023/AOC2023/Day19.hs
 [d19s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2023/day19.md
 
 

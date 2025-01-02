@@ -41,7 +41,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d01p]* / *[Code][d01g]* / *[Standalone][d01s]*
 
 [d01p]: https://adventofcode.com/2024/day/1
-[d01g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day01.hs
+[d01g]: https://github.com/mstksg/advent-of-code/blob/main/2024/AOC2024/Day01.hs
 [d01s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day01.md
 
 Day 1 is always a Haskell warmup :)
@@ -105,7 +105,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d02p]* / *[Code][d02g]* / *[Standalone][d02s]*
 
 [d02p]: https://adventofcode.com/2024/day/2
-[d02g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day02.hs
+[d02g]: https://github.com/mstksg/advent-of-code/blob/main/2024/AOC2024/Day02.hs
 [d02s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day02.md
 
 Again a straightforward Haskell day. I have a utility function I use for a
@@ -206,7 +206,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d03p]* / *[Code][d03g]* / *[Standalone][d03s]*
 
 [d03p]: https://adventofcode.com/2024/day/3
-[d03g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day03.hs
+[d03g]: https://github.com/mstksg/advent-of-code/blob/main/2024/AOC2024/Day03.hs
 [d03s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day03.md
 
 You can think of the whole thing is essentially a state machine / finite
@@ -283,7 +283,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d04p]* / *[Code][d04g]* / *[Standalone][d04s]*
 
 [d04p]: https://adventofcode.com/2024/day/4
-[d04g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day04.hs
+[d04g]: https://github.com/mstksg/advent-of-code/blob/main/2024/AOC2024/Day04.hs
 [d04s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day04.md
 
 Here we are matching "stencils" across different windows, so it's always fun
@@ -391,7 +391,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d05p]* / *[Code][d05g]* / *[Standalone][d05s]*
 
 [d05p]: https://adventofcode.com/2024/day/5
-[d05g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day05.hs
+[d05g]: https://github.com/mstksg/advent-of-code/blob/main/2024/AOC2024/Day05.hs
 [d05s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day05.md
 
 This one lends itself pretty nicely to basically topologically sorting each
@@ -487,7 +487,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d06p]* / *[Code][d06g]* / *[Standalone][d06s]*
 
 [d06p]: https://adventofcode.com/2024/day/6
-[d06g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day06.hs
+[d06g]: https://github.com/mstksg/advent-of-code/blob/main/2024/AOC2024/Day06.hs
 [d06s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day06.md
 
 This one features a common staple of Advent of Code: the 2D grid. In this case
@@ -624,7 +624,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d07p]* / *[Code][d07g]* / *[Standalone][d07s]*
 
 [d07p]: https://adventofcode.com/2024/day/7
-[d07g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day07.hs
+[d07g]: https://github.com/mstksg/advent-of-code/blob/main/2024/AOC2024/Day07.hs
 [d07s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day07.md
 
 This one works out well as a list monad based search. Essentially you are
@@ -726,7 +726,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d08p]* / *[Code][d08g]* / *[Standalone][d08s]*
 
 [d08p]: https://adventofcode.com/2024/day/8
-[d08g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day08.hs
+[d08g]: https://github.com/mstksg/advent-of-code/blob/main/2024/AOC2024/Day08.hs
 [d08s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day08.md
 
 Mostly straightforward Haskell, building up the set of all antinodes by
@@ -792,7 +792,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d09p]* / *[Code][d09g]* / *[Standalone][d09s]*
 
 [d09p]: https://adventofcode.com/2024/day/9
-[d09g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day09.hs
+[d09g]: https://github.com/mstksg/advent-of-code/blob/main/2024/AOC2024/Day09.hs
 [d09s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day09.md
 
 Both of these today involve consuming queues, but the nature of the queues are
@@ -915,7 +915,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d10p]* / *[Code][d10g]* / *[Standalone][d10s]*
 
 [d10p]: https://adventofcode.com/2024/day/10
-[d10g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day10.hs
+[d10g]: https://github.com/mstksg/advent-of-code/blob/main/2024/AOC2024/Day10.hs
 [d10s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day10.md
 
 A lot of times in Haskell, two problems end up having the same algorithm, just
@@ -986,7 +986,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d11p]* / *[Code][d11g]* / *[Standalone][d11s]*
 
 [d11p]: https://adventofcode.com/2024/day/11
-[d11g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day11.hs
+[d11g]: https://github.com/mstksg/advent-of-code/blob/main/2024/AOC2024/Day11.hs
 [d11s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day11.md
 
 Today's "one trick" seems to be realizing that the actual ordered "list" is a
@@ -1059,7 +1059,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d12p]* / *[Code][d12g]* / *[Standalone][d12s]*
 
 [d12p]: https://adventofcode.com/2024/day/12
-[d12g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day12.hs
+[d12g]: https://github.com/mstksg/advent-of-code/blob/main/2024/AOC2024/Day12.hs
 [d12s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day12.md
 
 First of all, let's assume we had a function that took a set and found all
@@ -1172,7 +1172,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d13p]* / *[Code][d13g]* / *[Standalone][d13s]*
 
 [d13p]: https://adventofcode.com/2024/day/13
-[d13g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day13.hs
+[d13g]: https://github.com/mstksg/advent-of-code/blob/main/2024/AOC2024/Day13.hs
 [d13s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day13.md
 
 This one reduces to basically solving two linear equations, but it's kind of
@@ -1268,7 +1268,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d14p]* / *[Code][d14g]* / *[Standalone][d14s]*
 
 [d14p]: https://adventofcode.com/2024/day/14
-[d14g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day14.hs
+[d14g]: https://github.com/mstksg/advent-of-code/blob/main/2024/AOC2024/Day14.hs
 [d14s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day14.md
 
 Problems like this showcase the utility of using `V2` from *linear* for keeping
@@ -1358,7 +1358,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d15p]* / *[Code][d15g]* / *[Standalone][d15s]*
 
 [d15p]: https://adventofcode.com/2024/day/15
-[d15g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day15.hs
+[d15g]: https://github.com/mstksg/advent-of-code/blob/main/2024/AOC2024/Day15.hs
 [d15s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day15.md
 
 This is puzzle involves iteratively following "steps" and seeing how things
@@ -1495,7 +1495,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d16p]* / *[Code][d16g]* / *[Standalone][d16s]*
 
 [d16p]: https://adventofcode.com/2024/day/16
-[d16g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day16.hs
+[d16g]: https://github.com/mstksg/advent-of-code/blob/main/2024/AOC2024/Day16.hs
 [d16s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day16.md
 
 Nothing too deep I could think of for this one other than a specialized
@@ -1648,7 +1648,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d17p]* / *[Code][d17g]*
 
 [d17p]: https://adventofcode.com/2024/day/17
-[d17g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day17.hs
+[d17g]: https://github.com/mstksg/advent-of-code/blob/main/2024/AOC2024/Day17.hs
 [d17s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day17.md
 
 
@@ -1689,7 +1689,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d18p]* / *[Code][d18g]* / *[Standalone][d18s]*
 
 [d18p]: https://adventofcode.com/2024/day/18
-[d18g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day18.hs
+[d18g]: https://github.com/mstksg/advent-of-code/blob/main/2024/AOC2024/Day18.hs
 [d18s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day18.md
 
 Honestly there really isn't much to this puzzle other than applying a basic BFS
@@ -1819,7 +1819,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d19p]* / *[Code][d19g]* / *[Standalone][d19s]*
 
 [d19p]: https://adventofcode.com/2024/day/19
-[d19g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day19.hs
+[d19g]: https://github.com/mstksg/advent-of-code/blob/main/2024/AOC2024/Day19.hs
 [d19s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day19.md
 
 This one can be solved using an infinite trie --- we build up an infinite trie
@@ -1943,7 +1943,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d20p]* / *[Code][d20g]* / *[Standalone][d20s]*
 
 [d20p]: https://adventofcode.com/2024/day/20
-[d20g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day20.hs
+[d20g]: https://github.com/mstksg/advent-of-code/blob/main/2024/AOC2024/Day20.hs
 [d20s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day20.md
 
 Because this is a "race track" with no branching, finding the path to the end
@@ -2039,7 +2039,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d21p]* / *[Code][d21g]*
 
 [d21p]: https://adventofcode.com/2024/day/21
-[d21g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day21.hs
+[d21g]: https://github.com/mstksg/advent-of-code/blob/main/2024/AOC2024/Day21.hs
 [d21s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day21.md
 
 
@@ -2080,7 +2080,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d22p]* / *[Code][d22g]* / *[Standalone][d22s]*
 
 [d22p]: https://adventofcode.com/2024/day/22
-[d22g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day22.hs
+[d22g]: https://github.com/mstksg/advent-of-code/blob/main/2024/AOC2024/Day22.hs
 [d22s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day22.md
 
 First let's set up the RNG step:
@@ -2172,7 +2172,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d23p]* / *[Code][d23g]* / *[Standalone][d23s]*
 
 [d23p]: https://adventofcode.com/2024/day/23
-[d23g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day23.hs
+[d23g]: https://github.com/mstksg/advent-of-code/blob/main/2024/AOC2024/Day23.hs
 [d23s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day23.md
 
 This one end up being a nice hylomorphism.
@@ -2270,7 +2270,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d24p]* / *[Code][d24g]*
 
 [d24p]: https://adventofcode.com/2024/day/24
-[d24g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day24.hs
+[d24g]: https://github.com/mstksg/advent-of-code/blob/main/2024/AOC2024/Day24.hs
 [d24s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day24.md
 
 
@@ -2312,7 +2312,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d25p]* / *[Code][d25g]* / *[Standalone][d25s]*
 
 [d25p]: https://adventofcode.com/2024/day/25
-[d25g]: https://github.com/mstksg/advent-of-code/blob/master/2024/AOC2024/Day25.hs
+[d25g]: https://github.com/mstksg/advent-of-code/blob/main/2024/AOC2024/Day25.hs
 [d25s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2024/day25.md
 
 As usual, a nice relaxing day to celebrate Christmas :)

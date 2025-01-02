@@ -26,7 +26,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d01p]* / *[Code][d01g]*
 
 [d01p]: https://adventofcode.com/2016/day/1
-[d01g]: https://github.com/mstksg/advent-of-code/blob/master/2016/AOC2016/Day01.hs
+[d01g]: https://github.com/mstksg/advent-of-code/blob/main/2016/AOC2016/Day01.hs
 [d01s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2016/day01.md
 
 
@@ -63,7 +63,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d02p]* / *[Code][d02g]*
 
 [d02p]: https://adventofcode.com/2016/day/2
-[d02g]: https://github.com/mstksg/advent-of-code/blob/master/2016/AOC2016/Day02.hs
+[d02g]: https://github.com/mstksg/advent-of-code/blob/main/2016/AOC2016/Day02.hs
 [d02s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2016/day02.md
 
 
@@ -105,7 +105,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d03p]* / *[Code][d03g]*
 
 [d03p]: https://adventofcode.com/2016/day/3
-[d03g]: https://github.com/mstksg/advent-of-code/blob/master/2016/AOC2016/Day03.hs
+[d03g]: https://github.com/mstksg/advent-of-code/blob/main/2016/AOC2016/Day03.hs
 [d03s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2016/day03.md
 
 
@@ -146,7 +146,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d04p]* / *[Code][d04g]*
 
 [d04p]: https://adventofcode.com/2016/day/4
-[d04g]: https://github.com/mstksg/advent-of-code/blob/master/2016/AOC2016/Day04.hs
+[d04g]: https://github.com/mstksg/advent-of-code/blob/main/2016/AOC2016/Day04.hs
 [d04s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2016/day04.md
 
 
@@ -183,7 +183,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d05p]* / *[Code][d05g]*
 
 [d05p]: https://adventofcode.com/2016/day/5
-[d05g]: https://github.com/mstksg/advent-of-code/blob/master/2016/AOC2016/Day05.hs
+[d05g]: https://github.com/mstksg/advent-of-code/blob/main/2016/AOC2016/Day05.hs
 [d05s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2016/day05.md
 
 
@@ -225,7 +225,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d06p]* / *[Code][d06g]*
 
 [d06p]: https://adventofcode.com/2016/day/6
-[d06g]: https://github.com/mstksg/advent-of-code/blob/master/2016/AOC2016/Day06.hs
+[d06g]: https://github.com/mstksg/advent-of-code/blob/main/2016/AOC2016/Day06.hs
 [d06s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2016/day06.md
 
 
@@ -266,7 +266,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d07p]* / *[Code][d07g]*
 
 [d07p]: https://adventofcode.com/2016/day/7
-[d07g]: https://github.com/mstksg/advent-of-code/blob/master/2016/AOC2016/Day07.hs
+[d07g]: https://github.com/mstksg/advent-of-code/blob/main/2016/AOC2016/Day07.hs
 [d07s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2016/day07.md
 
 
@@ -307,7 +307,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d08p]* / *[Code][d08g]*
 
 [d08p]: https://adventofcode.com/2016/day/8
-[d08g]: https://github.com/mstksg/advent-of-code/blob/master/2016/AOC2016/Day08.hs
+[d08g]: https://github.com/mstksg/advent-of-code/blob/main/2016/AOC2016/Day08.hs
 [d08s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2016/day08.md
 
 
@@ -343,7 +343,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d09p]* / *[Code][d09g]*
 
 [d09p]: https://adventofcode.com/2016/day/9
-[d09g]: https://github.com/mstksg/advent-of-code/blob/master/2016/AOC2016/Day09.hs
+[d09g]: https://github.com/mstksg/advent-of-code/blob/main/2016/AOC2016/Day09.hs
 [d09s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2016/day09.md
 
 
@@ -383,7 +383,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d10p]* / *[Code][d10g]*
 
 [d10p]: https://adventofcode.com/2016/day/10
-[d10g]: https://github.com/mstksg/advent-of-code/blob/master/2016/AOC2016/Day10.hs
+[d10g]: https://github.com/mstksg/advent-of-code/blob/main/2016/AOC2016/Day10.hs
 [d10s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2016/day10.md
 
 

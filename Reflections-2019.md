@@ -41,7 +41,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d01p]* / *[Code][d01g]* / *[Standalone][d01s]*
 
 [d01p]: https://adventofcode.com/2019/day/1
-[d01g]: https://github.com/mstksg/advent-of-code/blob/master/2019/AOC2019/Day01.hs
+[d01g]: https://github.com/mstksg/advent-of-code/blob/main/2019/AOC2019/Day01.hs
 [d01s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2019/day01.md
 
 
@@ -101,7 +101,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d02p]* / *[Code][d02g]* / *[Standalone][d02s]*
 
 [d02p]: https://adventofcode.com/2019/day/2
-[d02g]: https://github.com/mstksg/advent-of-code/blob/master/2019/AOC2019/Day02.hs
+[d02g]: https://github.com/mstksg/advent-of-code/blob/main/2019/AOC2019/Day02.hs
 [d02s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2019/day02.md
 
 So the bytecode/VM problems start day 2 this year, eh?
@@ -260,7 +260,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d03p]* / *[Code][d03g]* / *[Standalone][d03s]*
 
 [d03p]: https://adventofcode.com/2019/day/3
-[d03g]: https://github.com/mstksg/advent-of-code/blob/master/2019/AOC2019/Day03.hs
+[d03g]: https://github.com/mstksg/advent-of-code/blob/main/2019/AOC2019/Day03.hs
 [d03s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2019/day03.md
 
 As another data processing one, I feel like this might be another win for
@@ -385,7 +385,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d04p]* / *[Code][d04g]* / *[Standalone][d04s]*
 
 [d04p]: https://adventofcode.com/2019/day/4
-[d04g]: https://github.com/mstksg/advent-of-code/blob/master/2019/AOC2019/Day04.hs
+[d04g]: https://github.com/mstksg/advent-of-code/blob/main/2019/AOC2019/Day04.hs
 [d04s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2019/day04.md
 
 I should probably appreciate these Haskell freebies while they still last :)  I
@@ -483,7 +483,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d05p]* / *[Code][d05g]*
 
 [d05p]: https://adventofcode.com/2019/day/5
-[d05g]: https://github.com/mstksg/advent-of-code/blob/master/2019/AOC2019/Day05.hs
+[d05g]: https://github.com/mstksg/advent-of-code/blob/main/2019/AOC2019/Day05.hs
 [d05s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2019/day05.md
 
 
@@ -523,7 +523,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d06p]* / *[Code][d06g]* / *[Standalone][d06s]*
 
 [d06p]: https://adventofcode.com/2019/day/6
-[d06g]: https://github.com/mstksg/advent-of-code/blob/master/2019/AOC2019/Day06.hs
+[d06g]: https://github.com/mstksg/advent-of-code/blob/main/2019/AOC2019/Day06.hs
 [d06s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2019/day06.md
 
 This one is pretty fun in Haskell because you get to use a trick that everyone
@@ -728,7 +728,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d07p]* / *[Code][d07g]*
 
 [d07p]: https://adventofcode.com/2019/day/7
-[d07g]: https://github.com/mstksg/advent-of-code/blob/master/2019/AOC2019/Day07.hs
+[d07g]: https://github.com/mstksg/advent-of-code/blob/main/2019/AOC2019/Day07.hs
 [d07s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2019/day07.md
 
 
@@ -768,7 +768,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d08p]* / *[Code][d08g]* / *[Standalone][d08s]*
 
 [d08p]: https://adventofcode.com/2019/day/8
-[d08g]: https://github.com/mstksg/advent-of-code/blob/master/2019/AOC2019/Day08.hs
+[d08g]: https://github.com/mstksg/advent-of-code/blob/main/2019/AOC2019/Day08.hs
 [d08s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2019/day08.md
 
 This one feels like another Haskell freebie from the early days.  I'm not
@@ -887,7 +887,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d09p]* / *[Code][d09g]*
 
 [d09p]: https://adventofcode.com/2019/day/9
-[d09g]: https://github.com/mstksg/advent-of-code/blob/master/2019/AOC2019/Day09.hs
+[d09g]: https://github.com/mstksg/advent-of-code/blob/main/2019/AOC2019/Day09.hs
 [d09s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2019/day09.md
 
 
@@ -928,7 +928,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d10p]* / *[Code][d10g]* / *[Standalone][d10s]*
 
 [d10p]: https://adventofcode.com/2019/day/10
-[d10g]: https://github.com/mstksg/advent-of-code/blob/master/2019/AOC2019/Day10.hs
+[d10g]: https://github.com/mstksg/advent-of-code/blob/main/2019/AOC2019/Day10.hs
 [d10s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2019/day10.md
 
 Ah, a 2D lattice map problem -- a staple of Advent of Code, and a favorite to
@@ -1122,7 +1122,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d11p]* / *[Code][d11g]* / *[Standalone][d11s]*
 
 [d11p]: https://adventofcode.com/2019/day/11
-[d11g]: https://github.com/mstksg/advent-of-code/blob/master/2019/AOC2019/Day11.hs
+[d11g]: https://github.com/mstksg/advent-of-code/blob/main/2019/AOC2019/Day11.hs
 [d11s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2019/day11.md
 
 Okay, so I have a bit of backlog on my intcode-related posts (days 5, 7,
@@ -1386,7 +1386,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d12p]* / *[Code][d12g]*
 
 [d12p]: https://adventofcode.com/2019/day/12
-[d12g]: https://github.com/mstksg/advent-of-code/blob/master/2019/AOC2019/Day12.hs
+[d12g]: https://github.com/mstksg/advent-of-code/blob/main/2019/AOC2019/Day12.hs
 [d12s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2019/day12.md
 
 
@@ -1422,7 +1422,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d13p]* / *[Code][d13g]*
 
 [d13p]: https://adventofcode.com/2019/day/13
-[d13g]: https://github.com/mstksg/advent-of-code/blob/master/2019/AOC2019/Day13.hs
+[d13g]: https://github.com/mstksg/advent-of-code/blob/main/2019/AOC2019/Day13.hs
 [d13s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2019/day13.md
 
 
@@ -1463,7 +1463,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d14p]* / *[Code][d14g]*
 
 [d14p]: https://adventofcode.com/2019/day/14
-[d14g]: https://github.com/mstksg/advent-of-code/blob/master/2019/AOC2019/Day14.hs
+[d14g]: https://github.com/mstksg/advent-of-code/blob/main/2019/AOC2019/Day14.hs
 [d14s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2019/day14.md
 
 
@@ -1503,7 +1503,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d15p]* / *[Code][d15g]*
 
 [d15p]: https://adventofcode.com/2019/day/15
-[d15g]: https://github.com/mstksg/advent-of-code/blob/master/2019/AOC2019/Day15.hs
+[d15g]: https://github.com/mstksg/advent-of-code/blob/main/2019/AOC2019/Day15.hs
 [d15s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2019/day15.md
 
 
@@ -1545,7 +1545,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d16p]* / *[Code][d16g]*
 
 [d16p]: https://adventofcode.com/2019/day/16
-[d16g]: https://github.com/mstksg/advent-of-code/blob/master/2019/AOC2019/Day16.hs
+[d16g]: https://github.com/mstksg/advent-of-code/blob/main/2019/AOC2019/Day16.hs
 [d16s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2019/day16.md
 
 
@@ -1587,7 +1587,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d17p]* / *[Code][d17g]* / *[Standalone][d17s]*
 
 [d17p]: https://adventofcode.com/2019/day/17
-[d17g]: https://github.com/mstksg/advent-of-code/blob/master/2019/AOC2019/Day17.hs
+[d17g]: https://github.com/mstksg/advent-of-code/blob/main/2019/AOC2019/Day17.hs
 [d17s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2019/day17.md
 
 It's been a while since one of these!  I spent a lot of last week traveling and
@@ -1803,7 +1803,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d18p]* / *[Code][d18g]*
 
 [d18p]: https://adventofcode.com/2019/day/18
-[d18g]: https://github.com/mstksg/advent-of-code/blob/master/2019/AOC2019/Day18.hs
+[d18g]: https://github.com/mstksg/advent-of-code/blob/main/2019/AOC2019/Day18.hs
 [d18s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2019/day18.md
 
 
@@ -1845,7 +1845,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d19p]* / *[Code][d19g]*
 
 [d19p]: https://adventofcode.com/2019/day/19
-[d19g]: https://github.com/mstksg/advent-of-code/blob/master/2019/AOC2019/Day19.hs
+[d19g]: https://github.com/mstksg/advent-of-code/blob/main/2019/AOC2019/Day19.hs
 [d19s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2019/day19.md
 
 
@@ -1887,7 +1887,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d20p]* / *[Code][d20g]*
 
 [d20p]: https://adventofcode.com/2019/day/20
-[d20g]: https://github.com/mstksg/advent-of-code/blob/master/2019/AOC2019/Day20.hs
+[d20g]: https://github.com/mstksg/advent-of-code/blob/main/2019/AOC2019/Day20.hs
 [d20s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2019/day20.md
 
 
@@ -1927,7 +1927,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d21p]* / *[Code][d21g]*
 
 [d21p]: https://adventofcode.com/2019/day/21
-[d21g]: https://github.com/mstksg/advent-of-code/blob/master/2019/AOC2019/Day21.hs
+[d21g]: https://github.com/mstksg/advent-of-code/blob/main/2019/AOC2019/Day21.hs
 [d21s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2019/day21.md
 
 
@@ -1968,7 +1968,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d22p]* / *[Code][d22g]* / *[Standalone][d22s]*
 
 [d22p]: https://adventofcode.com/2019/day/22
-[d22g]: https://github.com/mstksg/advent-of-code/blob/master/2019/AOC2019/Day22.hs
+[d22g]: https://github.com/mstksg/advent-of-code/blob/main/2019/AOC2019/Day22.hs
 [d22s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2019/day22.md
 
 Today's challenge, I think, shows a lot of advantages in the ways that Haskell
@@ -2306,7 +2306,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d23p]* / *[Code][d23g]*
 
 [d23p]: https://adventofcode.com/2019/day/23
-[d23g]: https://github.com/mstksg/advent-of-code/blob/master/2019/AOC2019/Day23.hs
+[d23g]: https://github.com/mstksg/advent-of-code/blob/main/2019/AOC2019/Day23.hs
 [d23s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2019/day23.md
 
 
@@ -2347,7 +2347,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d24p]* / *[Code][d24g]*
 
 [d24p]: https://adventofcode.com/2019/day/24
-[d24g]: https://github.com/mstksg/advent-of-code/blob/master/2019/AOC2019/Day24.hs
+[d24g]: https://github.com/mstksg/advent-of-code/blob/main/2019/AOC2019/Day24.hs
 [d24s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2019/day24.md
 
 
@@ -2388,7 +2388,7 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 *[Top](#)* / *[Prompt][d25p]* / *[Code][d25g]*
 
 [d25p]: https://adventofcode.com/2019/day/25
-[d25g]: https://github.com/mstksg/advent-of-code/blob/master/2019/AOC2019/Day25.hs
+[d25g]: https://github.com/mstksg/advent-of-code/blob/main/2019/AOC2019/Day25.hs
 [d25s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2019/day25.md
 
 
