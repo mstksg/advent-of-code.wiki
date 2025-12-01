@@ -8,4 +8,5 @@ Check out the reflections page for each year!
 * [2022 Reflections](https://github.com/mstksg/advent-of-code/wiki/Reflections-2022)
 * [2023 Reflections](https://github.com/mstksg/advent-of-code/wiki/Reflections-2023)
 * [2024 Reflections](https://github.com/mstksg/advent-of-code/wiki/Reflections-2024)
+* [2025 Reflections](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025)
 
