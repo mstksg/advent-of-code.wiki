@@ -57,6 +57,8 @@ part2 = length . filter (== 0) . concat . snd . mapAccumL go 50
       | otherwise = (curr + bump, [curr + bump .. curr - 1])
 ```
 
+Because of lazy lists, this is constant space! :)
+
 
 ### Day 1 Benchmarks
 
