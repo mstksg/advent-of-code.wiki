@@ -5,6 +5,7 @@ Table of Contents
 
 * [Day 1](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025#day-1)
 * [Day 2](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025#day-2)
+* [Day 3](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025#day-3)
 
 
 Day 1
@@ -148,6 +149,93 @@ time                 264.2 μs   (257.1 μs .. 272.4 μs)
 mean                 258.2 μs   (256.5 μs .. 263.7 μs)
 std dev              10.60 μs   (4.192 μs .. 19.23 μs)
 variance introduced by outliers: 38% (moderately inflated)
+
+* parsing and formatting times excluded
+```
+
+
+
+Day 3
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2025/day03.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Top](#)* / *[Prompt][d03p]* / *[Code][d03g]* / *[Standalone][d03s]*
+
+[d03p]: https://adventofcode.com/2025/day/3
+[d03g]: https://github.com/mstksg/advent-of-code/blob/main/2025/AOC2025/Day03.hs
+[d03s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2025/day03.md
+
+My strategy was a depth first search, basically look for 999999999999, then
+999999999998, then 999999997, etc. but immediately backtrack if any of the
+steps are impossible.
+
+So, this means keeping track of a state of "what's left", and then branching
+out at different digit picks -- perfect for [StateT
+List](https://blog.jle.im/entry/unique-sample-drawing-searches-with-list-and-statet.html)!
+
+```haskell
+nextDigit :: StateT [Int] [] Int
+nextDigit = do
+  n <- lift [9,8,7,6,5,4,3,2,1]
+  modifyM \xs ->
+    [ xs'
+    | x : xs' <- tails xs
+    , x == n
+    ]
+  pure n
+```
+
+We pick a digit non-deterministically, and then we non-deterministically chop
+down our "what's left" list until we reach that digit. So `nextDigit` for
+`87681` would descend to `result, state` pairs of `(8, [7,6,8,1])`, `(8, [1])`,
+`(7, [6,8,1])`, `(6, [8,1])`, and `(1, [])`.  Those are our new candidates and
+the associated state after picking them.  The trick is that we list them in the
+order that they are most likely to yield the biggest total number.
+
+Once we do that, we just need to `replicateM 12` to do it 12 (or 2) times:
+
+```haskell
+search :: Int -> StateT [Int] [] String
+search n = map intToDigit <$> replicateM n nextDigit
+```
+
+This will perform `nextDigit` `n` times, each time chomping down more of the
+string. The ones that yield no possible continuations will be pruned --
+basically any time the "what's left" state gets empty, `nextDigit` will fail
+for the rest of that branch.
+
+```haskell
+solve :: Int -> [String] -> Int
+solve n = sum . map (read . head . evalState (search n) . map digitToInt)
+
+part1 = solve 2
+part2 = solve 12
+```
+
+
+### Day 3 Benchmarks
+
+```
+>> Day 03a
+benchmarking...
+time                 286.6 μs   (285.6 μs .. 288.0 μs)
+                     0.998 R²   (0.995 R² .. 1.000 R²)
+mean                 296.5 μs   (290.5 μs .. 309.3 μs)
+std dev              28.79 μs   (18.25 μs .. 45.33 μs)
+variance introduced by outliers: 78% (severely inflated)
+
+* parsing and formatting times excluded
+
+>> Day 03b
+benchmarking...
+time                 4.350 ms   (4.332 ms .. 4.383 ms)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 4.344 ms   (4.330 ms .. 4.357 ms)
+std dev              44.51 μs   (33.76 μs .. 58.07 μs)
 
 * parsing and formatting times excluded
 ```
