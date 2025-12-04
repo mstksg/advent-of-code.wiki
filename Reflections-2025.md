@@ -6,6 +6,7 @@ Table of Contents
 * [Day 1](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025#day-1)
 * [Day 2](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025#day-2)
 * [Day 3](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025#day-3)
+* [Day 4](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025#day-4)
 
 
 Day 1
@@ -236,6 +237,85 @@ time                 4.350 ms   (4.332 ms .. 4.383 ms)
                      1.000 R²   (0.999 R² .. 1.000 R²)
 mean                 4.344 ms   (4.330 ms .. 4.357 ms)
 std dev              44.51 μs   (33.76 μs .. 58.07 μs)
+
+* parsing and formatting times excluded
+```
+
+
+
+Day 4
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2025/day04.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Top](#)* / *[Prompt][d04p]* / *[Code][d04g]* / *[Standalone][d04s]*
+
+[d04p]: https://adventofcode.com/2025/day/4
+[d04g]: https://github.com/mstksg/advent-of-code/blob/main/2025/AOC2025/Day04.hs
+[d04s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2025/day04.md
+
+For these I have a handy utility function to parse an ascii map into a set of
+points:
+
+```haskell
+data V2 a = V2 a a
+
+parseAsciiSet :: (Char -> Bool) -> String -> Set (V2 Int)
+```
+
+and also a handy function that gets all eight neighbors of a point:
+
+```haskell
+fullNeighbsSet :: V2 Int -> Set (V2 Int)
+```
+
+They're actually fun to implement, exercise left to reader :)
+
+Anyway once you have those, you can write a function of all reachable rolls:
+
+```haskell
+reachable :: Set (V2 Int) -> Set (V2 Int)
+reachable pts = flip S.filter pts \pt ->
+  S.size (fullNeighbsSet pt `S.intersection` pts) < 4
+```
+
+And so we have:
+
+```haskell
+part1 :: Set (V2 Int) -> Int
+part1 = S.size . reachable
+
+part2 :: Set (V2 Int) -> Int
+part2 = S.size . fold . takeWhile (not . S.null) . unfoldr (Just . go)
+  where
+    go pts = (removed, pts `S.difference` removed)
+      where
+        removed = reachable pts
+```
+
+
+### Day 4 Benchmarks
+
+```
+>> Day 04a
+benchmarking...
+time                 28.92 ms   (28.76 ms .. 29.04 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 28.96 ms   (28.84 ms .. 29.15 ms)
+std dev              317.2 μs   (170.3 μs .. 444.5 μs)
+
+* parsing and formatting times excluded
+
+>> Day 04b
+benchmarking...
+time                 725.9 ms   (713.9 ms .. 731.3 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 727.0 ms   (725.3 ms .. 728.3 ms)
+std dev              1.889 ms   (1.298 ms .. 2.189 ms)
+variance introduced by outliers: 19% (moderately inflated)
 
 * parsing and formatting times excluded
 ```
