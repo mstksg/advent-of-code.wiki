@@ -7,6 +7,7 @@ Table of Contents
 * [Day 2](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025#day-2)
 * [Day 3](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025#day-3)
 * [Day 4](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025#day-4)
+* [Day 5](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025#day-5)
 
 
 Day 1
@@ -316,6 +317,71 @@ time                 725.9 ms   (713.9 ms .. 731.3 ms)
 mean                 727.0 ms   (725.3 ms .. 728.3 ms)
 std dev              1.889 ms   (1.298 ms .. 2.189 ms)
 variance introduced by outliers: 19% (moderately inflated)
+
+* parsing and formatting times excluded
+```
+
+
+
+Day 5
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2025/day05.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Top](#)* / *[Prompt][d05p]* / *[Code][d05g]* / *[Standalone][d05s]*
+
+[d05p]: https://adventofcode.com/2025/day/5
+[d05g]: https://github.com/mstksg/advent-of-code/blob/main/2025/AOC2025/Day05.hs
+[d05s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2025/day05.md
+
+Maybe unfortunately, this one is just a straightforward application of the
+*[data-interval](https://hackage.haskell.org/package/data-interval)* library.
+
+The main data structure is an interval set:
+
+```haskell
+buildSet :: [(Int, Int)] -> IntervalSet Int
+buildSet = foldMap \(x, y) -> IVS.singleton (Finite x I.<=..<= Finite y)
+```
+
+Part 1 is just filtering for the points in the set:
+
+```haskell
+part1 :: IntervalSet Int -> [Int] -> Int
+part1 iset = length . filter (`IVS.member` buildSet iset)
+```
+
+And part 2 is just getting the size of that set:
+
+```haskell
+part2 :: IntervalSet Int -> Int
+part2 = sum . map ((+ 1) . IV.width) . IVS.toAscList
+```
+
+
+### Day 5 Benchmarks
+
+```
+>> Day 05a
+benchmarking...
+time                 426.8 μs   (422.6 μs .. 431.8 μs)
+                     0.999 R²   (0.997 R² .. 1.000 R²)
+mean                 426.1 μs   (423.8 μs .. 429.8 μs)
+std dev              9.564 μs   (5.527 μs .. 15.69 μs)
+variance introduced by outliers: 14% (moderately inflated)
+
+* parsing and formatting times excluded
+
+>> Day 05b
+benchmarking...
+time                 307.5 μs   (306.4 μs .. 309.5 μs)
+                     0.999 R²   (0.997 R² .. 1.000 R²)
+mean                 308.3 μs   (306.9 μs .. 314.4 μs)
+std dev              9.350 μs   (1.691 μs .. 19.53 μs)
+variance introduced by outliers: 24% (moderately inflated)
 
 * parsing and formatting times excluded
 ```
