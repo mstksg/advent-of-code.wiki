@@ -8,6 +8,7 @@ Table of Contents
 * [Day 3](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025#day-3)
 * [Day 4](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025#day-4)
 * [Day 5](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025#day-5)
+* [Day 6](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025#day-6)
 
 
 Day 1
@@ -382,6 +383,84 @@ time                 307.5 μs   (306.4 μs .. 309.5 μs)
 mean                 308.3 μs   (306.9 μs .. 314.4 μs)
 std dev              9.350 μs   (1.691 μs .. 19.53 μs)
 variance introduced by outliers: 24% (moderately inflated)
+
+* parsing and formatting times excluded
+```
+
+
+
+Day 6
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2025/day06.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Top](#)* / *[Prompt][d06p]* / *[Code][d06g]* / *[Standalone][d06s]*
+
+[d06p]: https://adventofcode.com/2025/day/6
+[d06g]: https://github.com/mstksg/advent-of-code/blob/main/2025/AOC2025/Day06.hs
+[d06s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2025/day06.md
+
+Our trusty friend `transpose` comes in handy here!
+
+For part 1, we parse the grid and then transpose and reverse each line, matching on the `head` to get
+the operation we care about:
+
+```haskell
+import Data.List (transpose)
+
+part1 :: String -> Int
+part1 = sum . map (go . reverse) . transpose . map words . lines
+  where
+    go ("*":xs) = product $ map read xs
+    go ("+":xs) = sum $ map read xs
+```
+
+And for part 2, we actually can transpose the entire long strings to get
+"columns". Splitting on blank columns, we see that they are pretty
+straightforward to process:
+
+```
+["623+","431 ","  4 "]
+```
+
+We just need to grab the `+` and then add the rest. Lots of ways to do this, I
+ended up using `init` (gets all but the last item) and `last` for my solve:
+
+```haskell
+import Data.Char (isSpace)
+import Data.List.Split (splitWhen)
+
+part2 :: String -> Int
+part2 = sum . map go . splitWhen (all isSpace) . transpose . lines
+  where
+    go (x:xs) = case last x of
+      '*' -> product $ map read (init x : xs)
+      '+' -> sum $ map read (init x : xs)
+```
+
+
+### Day 6 Benchmarks
+
+```
+>> Day 06a
+benchmarking...
+time                 3.530 ms   (3.491 ms .. 3.589 ms)
+                     0.995 R²   (0.989 R² .. 0.999 R²)
+mean                 3.593 ms   (3.540 ms .. 3.654 ms)
+std dev              182.6 μs   (130.5 μs .. 292.0 μs)
+variance introduced by outliers: 31% (moderately inflated)
+
+* parsing and formatting times excluded
+
+>> Day 06b
+benchmarking...
+time                 2.772 ms   (2.764 ms .. 2.778 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 2.754 ms   (2.746 ms .. 2.762 ms)
+std dev              29.01 μs   (22.91 μs .. 34.65 μs)
 
 * parsing and formatting times excluded
 ```
