@@ -9,6 +9,7 @@ Table of Contents
 * [Day 4](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025#day-4)
 * [Day 5](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025#day-5)
 * [Day 6](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025#day-6)
+* [Day 7](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025#day-7)
 
 
 Day 1
@@ -461,6 +462,95 @@ time                 2.772 ms   (2.764 ms .. 2.778 ms)
                      1.000 R²   (1.000 R² .. 1.000 R²)
 mean                 2.754 ms   (2.746 ms .. 2.762 ms)
 std dev              29.01 μs   (22.91 μs .. 34.65 μs)
+
+* parsing and formatting times excluded
+```
+
+
+
+Day 7
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2025/day07.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Top](#)* / *[Prompt][d07p]* / *[Code][d07g]* / *[Standalone][d07s]*
+
+[d07p]: https://adventofcode.com/2025/day/7
+[d07g]: https://github.com/mstksg/advent-of-code/blob/main/2025/AOC2025/Day07.hs
+[d07s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2025/day07.md
+
+Both of these can be done with knot-tying -- part 1 tying the knot upwards from
+bottom to top to check if a given splitter received any light, and part 2 tying
+the knot downwards to add up the number of paths under both paths of a
+splitter. Assuming you have your splitter as a `Set Point`:
+
+```haskell
+type Point = V2 Int
+
+part1 :: Point -> Set Point -> Int
+part1 sourcePos splitters = M.size $ M.filter id reached
+  where
+    reached :: Map Point Bool
+    reached = flip M.fromSet splitters \(V2 x y0) ->
+      let cands = takeWhile ((`S.notMember` splitters) . V2 x) [y0 - 2, y0 - 4 .. 0]
+       in flip any cands \y ->
+            V2 x y == sourcePos
+              || NEM.findWithDefault False (V2 (x - 1) y) reached
+              || NEM.findWithDefault False (V2 (x + 1) y) reached
+```
+
+`cands` climbs all the way up until it hits a splitter, which effectively
+blocks the beam. So, along the way, we either hit the source (`V2 x y ==
+sourcePos`) or hit the output of a splitter, in which case our result is if
+that splitter itself got any light.
+
+```haskell
+part2 :: Point -> Set Point -> Int
+part2 sourcePos splitters = pathsFrom M.! (sourcePos + V2 0 2)
+  where
+    maxY = maximum $ S.map (view _y) $ map splitters
+    downFrom (V2 x y0) = fromMaybe 1 $ listToMaybe 
+      [ n
+      | Just n <- M.lookup . V2 x <$> [y0, y0 + 2 .. maxY]
+      ]
+    pathsFrom :: Map Point Int
+    pathsFrom = flip M.fromSet splitters \p ->
+      downFrom (p + V2 1 2) + downFrom (p + V2 (-1) 2)
+```
+
+`downFrom` drops downwards until we leave the map (returning 1), or until we
+hit a splitter, in which case the number of paths is the number of paths from
+the splitter we hit.
+
+Overall by only memoizing/knot-tying against the splitter set, we save a lot of
+time from constructing the memo table for the entire grid.
+
+I really want to unite both of these into a single function and swap out `+`
+for `||` somehow, but I can't quite seem to massage them...
+
+
+### Day 7 Benchmarks
+
+```
+>> Day 07a
+benchmarking...
+time                 294.4 μs   (290.3 μs .. 297.8 μs)
+                     0.998 R²   (0.996 R² .. 0.999 R²)
+mean                 292.1 μs   (288.4 μs .. 300.8 μs)
+std dev              17.52 μs   (9.509 μs .. 26.57 μs)
+variance introduced by outliers: 56% (severely inflated)
+
+* parsing and formatting times excluded
+
+>> Day 07b
+benchmarking...
+time                 343.3 μs   (342.8 μs .. 343.9 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 343.1 μs   (342.7 μs .. 343.6 μs)
+std dev              1.471 μs   (1.172 μs .. 1.847 μs)
 
 * parsing and formatting times excluded
 ```
