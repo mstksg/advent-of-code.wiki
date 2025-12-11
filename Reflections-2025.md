@@ -11,6 +11,7 @@ Table of Contents
 * [Day 6](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025#day-6)
 * [Day 7](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025#day-7)
 * [Day 8](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025#day-8)
+* [Day 11](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025#day-11)
 
 
 Day 1
@@ -639,6 +640,94 @@ time                 114.2 ms   (110.4 ms .. 116.7 ms)
 mean                 114.2 ms   (112.9 ms .. 116.2 ms)
 std dev              2.700 ms   (1.234 ms .. 3.836 ms)
 variance introduced by outliers: 11% (moderately inflated)
+
+* parsing and formatting times excluded
+```
+
+
+
+Day 11
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2025/day11.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Top](#)* / *[Prompt][d11p]* / *[Code][d11g]* / *[Standalone][d11s]*
+
+[d11p]: https://adventofcode.com/2025/day/11
+[d11g]: https://github.com/mstksg/advent-of-code/blob/main/2025/AOC2025/Day11.hs
+[d11s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2025/day11.md
+
+
+This one yields itself very nicely to knot-tying: we create the map of the
+ways to get to the `"out"` by being 1 if we are one away from `out`, or else
+the sum of all of the ways of our next hops.  Because of knot-tying, this
+handles the memoization for us using lazy maps.
+
+```haskell
+pathsTo :: Ord a => Map a [a] -> a -> a -> Int
+pathsTo conns start end = res M.! start
+  where
+    res =
+      conns <&> \nexts ->
+        sum
+          [ if y == end then 1 else M.findWithDefault 0 y res
+          | y <- nexts
+          ]
+
+part1 :: [(String, [String])] -> Int
+part1 conns = pathsTo (M.fromList conns) "you" "out"
+```
+
+Part 2 we can do the same thing, except our "state nodes" are now `(String, Set
+String)` instead of `String`: we have the current path the set of "points we
+must still visit". In this case, we start at node `("svr", S.fromList ["dac","fft])`
+and end at node `("out", S.empty)`:
+
+```haskell
+-- | Keys are all of the original keys, but repeated for every subset: instead
+-- of 'foo', we have (foo, [dac,fft]), (foo, [dac]), (foo, [fft]), and (foo,
+-- []).
+addVisited :: Ord a => Map a [a] -> Set a -> Map (a, Set a) [(a, Set a)]
+addVisited conns required =
+  M.fromList
+    [ ((x, subset), map (,S.delete x subset) xs)
+    | (x, xs) <- M.toList conns
+    , subset <- toList $ S.powerSet required
+    ]
+
+part2 :: [(String, [String])] -> Int
+part2 conns = pathsTo (M.fromList xs `addVisited` toVisit) ("svr", toVisit) ("out", S.empty)
+  where
+    toVisit = S.fromList ["dac", "fft"]
+```
+
+Creating `addVisited` we just need to make sure that if we descend from one of
+the required items, that item is deleted from the set: that is, `(dac,
+[dac,fff])` contains `[(dac,[fff])]`.
+
+
+### Day 11 Benchmarks
+
+```
+>> Day 11a
+benchmarking...
+time                 134.5 μs   (133.3 μs .. 135.8 μs)
+                     0.999 R²   (0.999 R² .. 1.000 R²)
+mean                 134.0 μs   (133.3 μs .. 135.1 μs)
+std dev              2.577 μs   (2.250 μs .. 3.243 μs)
+variance introduced by outliers: 13% (moderately inflated)
+
+* parsing and formatting times excluded
+
+>> Day 11b
+benchmarking...
+time                 1.264 ms   (1.258 ms .. 1.272 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 1.273 ms   (1.270 ms .. 1.277 ms)
+std dev              12.59 μs   (10.23 μs .. 14.89 μs)
 
 * parsing and formatting times excluded
 ```
