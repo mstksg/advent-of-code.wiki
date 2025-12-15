@@ -11,9 +11,7 @@ Table of Contents
 * [Day 6](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025#day-6)
 * [Day 7](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025#day-7)
 * [Day 8](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025#day-8)
-* [Day 9](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025#day-9) (benchmark only)
 * [Day 11](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025#day-11)
-* [Day 12](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025#day-12) (benchmark only)
 
 
 Day 1
@@ -648,47 +646,6 @@ variance introduced by outliers: 11% (moderately inflated)
 
 
 
-Day 9
-------
-
-<!--
-This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
-`./reflections/2025/day09.md`.  If you want to edit this, edit that file instead!
--->
-
-*[Top](#)* / *[Prompt][d09p]* / *[Code][d09g]*
-
-[d09p]: https://adventofcode.com/2025/day/9
-[d09g]: https://github.com/mstksg/advent-of-code/blob/main/2025/AOC2025/Day09.hs
-[d09s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2025/day09.md
-
-
-
-### Day 9 Benchmarks
-
-```
->> Day 09a
-benchmarking...
-time                 1.306 ms   (1.301 ms .. 1.311 ms)
-                     1.000 R²   (1.000 R² .. 1.000 R²)
-mean                 1.304 ms   (1.301 ms .. 1.307 ms)
-std dev              8.638 μs   (7.239 μs .. 11.10 μs)
-
-* parsing and formatting times excluded
-
->> Day 09b
-benchmarking...
-time                 585.0 ms   (579.4 ms .. 593.7 ms)
-                     1.000 R²   (1.000 R² .. 1.000 R²)
-mean                 588.4 ms   (585.9 ms .. 592.4 ms)
-std dev              3.868 ms   (674.5 μs .. 5.015 ms)
-variance introduced by outliers: 19% (moderately inflated)
-
-* parsing and formatting times excluded
-```
-
-
-
 Day 11
 ------
 
@@ -771,38 +728,6 @@ time                 1.264 ms   (1.258 ms .. 1.272 ms)
                      1.000 R²   (1.000 R² .. 1.000 R²)
 mean                 1.273 ms   (1.270 ms .. 1.277 ms)
 std dev              12.59 μs   (10.23 μs .. 14.89 μs)
-
-* parsing and formatting times excluded
-```
-
-
-
-Day 12
-------
-
-<!--
-This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
-`./reflections/2025/day12.md`.  If you want to edit this, edit that file instead!
--->
-
-*[Top](#)* / *[Prompt][d12p]* / *[Code][d12g]*
-
-[d12p]: https://adventofcode.com/2025/day/12
-[d12g]: https://github.com/mstksg/advent-of-code/blob/main/2025/AOC2025/Day12.hs
-[d12s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2025/day12.md
-
-
-
-### Day 12 Benchmarks
-
-```
->> Day 12a
-benchmarking...
-time                 23.72 μs   (23.62 μs .. 23.90 μs)
-                     0.999 R²   (0.997 R² .. 1.000 R²)
-mean                 24.60 μs   (24.04 μs .. 25.99 μs)
-std dev              2.978 μs   (1.803 μs .. 5.369 μs)
-variance introduced by outliers: 89% (severely inflated)
 
 * parsing and formatting times excluded
 ```
