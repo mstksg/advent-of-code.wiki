@@ -14,7 +14,7 @@ Table of Contents
 * [Day 9](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025#day-9)
 * [Day 10](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025#day-10) (benchmark only)
 * [Day 11](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025#day-11)
-* [Day 12](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025#day-12) (benchmark only)
+* [Day 12](https://github.com/mstksg/advent-of-code/wiki/Reflections-2025#day-12)
 
 
 Day 1
@@ -924,12 +924,29 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 `./reflections/2025/day12.md`.  If you want to edit this, edit that file instead!
 -->
 
-*[Top](#)* / *[Prompt][d12p]* / *[Code][d12g]*
+*[Top](#)* / *[Prompt][d12p]* / *[Code][d12g]* / *[Standalone][d12s]*
 
 [d12p]: https://adventofcode.com/2025/day/12
 [d12g]: https://github.com/mstksg/advent-of-code/blob/main/2025/AOC2025/Day12.hs
 [d12s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2025/day12.md
 
+Uhh I got spoiled on this one, that you just need to check that the area of the
+region is big enough to fill the area of all of the blocks
+
+```haskell
+goodEnough
+    :: [Int]   -- ^ size of each block
+    -> V2 Int  -- ^ bounds
+    -> [Int]   -- ^ how much of each block
+    -> Bool
+goodEnough blockSizes bounds ns = product bounds >= sum (zipWith (*) blockSizes ns)
+
+day12
+    :: [Set (V2 Int)]     -- ^ blocks
+    -> [(V2 Int, [Int])]  -- ^ things to try out
+    -> Int
+day12 blocks = length . filter (uncurry (goodEnough (map S.size blocks)))
+```
 
 
 ### Day 12 Benchmarks
