@@ -4,6 +4,7 @@ Table of Contents
 -----------------
 
 * [Day 1](https://github.com/mstksg/advent-of-code/wiki/Reflections-2026#day-1)
+* [Day 2](https://github.com/mstksg/advent-of-code/wiki/Reflections-2026#day-2)
 
 
 Day 1
@@ -72,6 +73,103 @@ time                 10.45 μs   (10.27 μs .. 10.71 μs)
 mean                 10.31 μs   (10.25 μs .. 10.44 μs)
 std dev              270.6 ns   (85.08 ns .. 453.2 ns)
 variance introduced by outliers: 29% (moderately inflated)
+
+* parsing and formatting times excluded
+```
+
+*(Code benchmarked might be different than the code
+described in the reflection writeup)*
+
+
+
+Day 2
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2026/day02.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Top](#)* / *[Prompt][d02p]* / *[Code][d02g]* / *[Standalone][d02s]*
+
+[d02p]: https://adventofcode.com/2026/day/2
+[d02g]: https://github.com/mstksg/advent-of-code/blob/main/2026/AOC2026/Day02.hs
+[d02s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2026/day02.md
+
+Day 2 can be pretty clean with some modular arithmetic, which is where the
+*finite-typelits* library comes in handy.
+
+We can parse the colors into our `Finite 6`, which is `{0,1,2,3,4,5}`:
+
+```haskell
+colors :: Map Char (Finite 6)
+colors = M.fromList $ zip "roygbv" [0..]
+
+parse :: String -> [Finite 6]
+parse = map (colors M.!)
+```
+
+Now, if we are currently on 2 (yellow) and need to get to 5 (violet), the cost
+is `5 - 3` (since we start from `3` green, the spot after yellow). So the
+formula for the cost of moving from `prev` to `next` is `next - (prev + 1)`.
+And, if we are using `Finite 6`, the wrap-around works out.
+
+So part 1 is just the step-by-step difference, starting from 0 (red):
+
+```haskell
+part1 :: [Finite 6] -> Int
+part1 xs = sum $ zipWith go (0 : xs) xs
+  where
+    go prev next = fromIntegral (next - prev) + 1
+```
+
+Part 2 actually works out well for modular arithmetic too: from every step, the
+optimal step is the _previous_ color from where we are, starting from red, so
+we ideally want all `0`s, all `5`s, all `4`s, all `3`s, etc. in that order. For
+modular arithmetic, that's just `sortOn negate`.
+
+```haskell
+part2 :: [Finite 6] -> Int
+part2 = part1 . sortOn negate
+```
+
+Neat!
+
+However, we can do even better.  We know that the cost of going from one color
+to the next spot of the same color is 6. So, if all things are the same color,
+that's just `6 * count`. But, we do have the situation where we de-advance
+color, so we need to subtract that from our total. If you work out the
+arithmetic it ends up as `6 * (count - 1) + lastItem`. This is a closed form
+that we can gather in one pass, and the *foldl* library makes it easy:
+
+```haskell
+part2 :: [Int] -> Int
+part2 = F.fold do
+    count <- F.length
+    lastItem <- fromMaybe 0 <$> F.prefilter (> 0) F.minimum
+    pure $ 6 * (count - 1) + lastItem
+```
+
+
+### Day 2 Benchmarks
+
+```
+>> Day 02a
+benchmarking...
+time                 20.15 μs   (20.05 μs .. 20.27 μs)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 20.30 μs   (20.17 μs .. 20.43 μs)
+std dev              461.9 ns   (338.6 ns .. 572.9 ns)
+variance introduced by outliers: 22% (moderately inflated)
+
+* parsing and formatting times excluded
+
+>> Day 02b
+benchmarking...
+time                 8.645 μs   (8.595 μs .. 8.709 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 8.664 μs   (8.629 μs .. 8.693 μs)
+std dev              99.16 ns   (79.10 ns .. 131.3 ns)
 
 * parsing and formatting times excluded
 ```
