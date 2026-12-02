@@ -167,6 +167,9 @@ std dev              119.1 ns   (99.73 ns .. 149.0 ns)
 * parsing and formatting times excluded
 ```
 
+*(Code benchmarked might be different than the code
+described in the reflection writeup)*
+
 
 
 Day 2
@@ -260,6 +263,9 @@ std dev              869.0 ns   (744.8 ns .. 1.093 μs)
 
 * parsing and formatting times excluded
 ```
+
+*(Code benchmarked might be different than the code
+described in the reflection writeup)*
 
 
 
@@ -442,6 +448,9 @@ variance introduced by outliers: 50% (moderately inflated)
 
 * parsing and formatting times excluded
 ```
+
+*(Code benchmarked might be different than the code
+described in the reflection writeup)*
 
 
 
@@ -853,6 +862,9 @@ std dev              15.69 μs   (11.54 μs .. 20.34 μs)
 * parsing and formatting times excluded
 ```
 
+*(Code benchmarked might be different than the code
+described in the reflection writeup)*
+
 
 
 Day 5
@@ -987,6 +999,9 @@ std dev              61.92 ns   (48.11 ns .. 80.83 ns)
 * parsing and formatting times excluded
 ```
 
+*(Code benchmarked might be different than the code
+described in the reflection writeup)*
+
 
 
 Day 6
@@ -1068,6 +1083,9 @@ variance introduced by outliers: 15% (moderately inflated)
 
 * parsing and formatting times excluded
 ```
+
+*(Code benchmarked might be different than the code
+described in the reflection writeup)*
 
 
 
@@ -1228,6 +1246,9 @@ std dev              29.47 ns   (24.84 ns .. 35.25 ns)
 
 * parsing and formatting times excluded
 ```
+
+*(Code benchmarked might be different than the code
+described in the reflection writeup)*
 
 
 
@@ -1568,6 +1589,9 @@ std dev              21.66 μs   (18.97 μs .. 25.17 μs)
 * parsing and formatting times excluded
 ```
 
+*(Code benchmarked might be different than the code
+described in the reflection writeup)*
+
 
 
 Day 9
@@ -1696,6 +1720,9 @@ std dev              908.3 ns   (587.5 ns .. 1.414 μs)
 * parsing and formatting times excluded
 ```
 
+*(Code benchmarked might be different than the code
+described in the reflection writeup)*
+
 
 
 Day 10
@@ -1807,6 +1834,9 @@ std dev              40.12 ns   (31.52 ns .. 50.46 ns)
 
 * parsing and formatting times excluded
 ```
+
+*(Code benchmarked might be different than the code
+described in the reflection writeup)*
 
 
 
@@ -1967,6 +1997,9 @@ std dev              1.188 ms   (496.0 μs .. 1.905 ms)
 
 * parsing and formatting times excluded
 ```
+
+*(Code benchmarked might be different than the code
+described in the reflection writeup)*
 
 
 
@@ -2186,6 +2219,9 @@ std dev              38.05 ns   (30.35 ns .. 46.78 ns)
 * parsing and formatting times excluded
 ```
 
+*(Code benchmarked might be different than the code
+described in the reflection writeup)*
+
 
 
 Day 13
@@ -2295,6 +2331,9 @@ variance introduced by outliers: 26% (moderately inflated)
 
 * parsing and formatting times excluded
 ```
+
+*(Code benchmarked might be different than the code
+described in the reflection writeup)*
 
 
 
@@ -2447,6 +2486,9 @@ std dev              198.9 μs   (152.1 μs .. 279.0 μs)
 * parsing and formatting times excluded
 ```
 
+*(Code benchmarked might be different than the code
+described in the reflection writeup)*
+
 
 
 Day 15
@@ -2590,6 +2632,9 @@ variance introduced by outliers: 16% (moderately inflated)
 
 * parsing and formatting times excluded
 ```
+
+*(Code benchmarked might be different than the code
+described in the reflection writeup)*
 
 
 
@@ -2745,6 +2790,9 @@ variance introduced by outliers: 41% (moderately inflated)
 
 * parsing and formatting times excluded
 ```
+
+*(Code benchmarked might be different than the code
+described in the reflection writeup)*
 
 
 
@@ -2914,6 +2962,9 @@ variance introduced by outliers: 60% (severely inflated)
 * parsing and formatting times excluded
 ```
 
+*(Code benchmarked might be different than the code
+described in the reflection writeup)*
+
 
 
 Day 18
@@ -3064,6 +3115,9 @@ std dev              17.54 μs   (13.23 μs .. 22.66 μs)
 
 * parsing and formatting times excluded
 ```
+
+*(Code benchmarked might be different than the code
+described in the reflection writeup)*
 
 
 
@@ -3336,6 +3390,9 @@ std dev              281.5 μs   (205.7 μs .. 377.0 μs)
 
 * parsing and formatting times excluded
 ```
+
+*(Code benchmarked might be different than the code
+described in the reflection writeup)*
 
 
 
@@ -3622,6 +3679,9 @@ were much easier to think about.
 
 ```
 
+*(Code benchmarked might be different than the code
+described in the reflection writeup)*
+
 
 
 Day 21
@@ -3748,6 +3808,9 @@ variance introduced by outliers: 27% (moderately inflated)
 
 * parsing and formatting times excluded
 ```
+
+*(Code benchmarked might be different than the code
+described in the reflection writeup)*
 
 
 
@@ -3976,6 +4039,9 @@ std dev              42.70 μs   (34.82 μs .. 55.29 μs)
 * parsing and formatting times excluded
 ```
 
+*(Code benchmarked might be different than the code
+described in the reflection writeup)*
+
 
 
 Day 23
@@ -4194,6 +4260,9 @@ variance introduced by outliers: 14% (moderately inflated)
 * parsing and formatting times excluded
 ```
 
+*(Code benchmarked might be different than the code
+described in the reflection writeup)*
+
 
 
 Day 24
@@ -4337,6 +4406,9 @@ std dev              1.396 ms   (715.9 μs .. 2.219 ms)
 variance introduced by outliers: 12% (moderately inflated)
 ```
 
+*(Code benchmarked might be different than the code
+described in the reflection writeup)*
+
 
 
 Day 25
@@ -4411,5 +4483,8 @@ variance introduced by outliers: 13% (moderately inflated)
 
 * parsing and formatting times excluded
 ```
+
+*(Code benchmarked might be different than the code
+described in the reflection writeup)*
 
 

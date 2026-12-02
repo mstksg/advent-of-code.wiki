@@ -76,4 +76,7 @@ variance introduced by outliers: 29% (moderately inflated)
 * parsing and formatting times excluded
 ```
 
+*(Code benchmarked might be different than the code
+described in the reflection writeup)*
+
 
