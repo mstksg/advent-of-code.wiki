@@ -208,9 +208,6 @@ scanLines =
     . zip [0 ..]
     . map (IS.fromList . map fst . filter ((== '#') . snd) . zip [0 ..])
     . lines
-  where
-    go (i, '#') = Just i
-    go _ = Nothing
 ```
 
 Now for both parts we can use the `tails` iteration trick, which lets us pick
@@ -228,7 +225,7 @@ than it". So the loop is:
 scanLineMember :: V2 Int -> IntMap IntSet -> Bool
 scanLineMember (V2 x y) = any (x `IS.member`) . IM.lookup y
 
-part1 :: IntMap Set -> Int
+part1 :: IntMap IntSet -> Int
 part1 pts = length do
     (y, xs) <- IM.toList pts
     x : xs' <- tails $ IS.toList xs
@@ -241,16 +238,16 @@ part1 pts = length do
 Using the *linear* library's `data V2 a = V2 a a` as a nice tuple.
 
 For part 2 we can do the similar thing, but the "candidate second corner"
-doesn't necessarily exist on the same line. Instead, we search through the rest
+doesn't necessarily exist on the same row. Instead, we search through the rest
 of the rows as well, only caring about the items with an `x` value after our
 candidate first corner. This isn't as insta-efficient as our `tails` in part 1,
 but we can at least get O(log n) splitting with `split`. We can use the
-*linear* library's `perp :: V2 Int -> V2 Int` function to find the
+*linear* library's `perp :: V2 Int -> V2 Int` function to get the
 perpendicular direction from the first to second corner to find the candidate
 third and fourth corners.
 
 ```haskell
-part2 :: IntMap Set -> Int
+part2 :: IntMap IntSet -> Int
 part2 pts = length do
     yxs@((y, xs) : _) <- tails $ IM.toList pts
     x <- IS.toList xs
