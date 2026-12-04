@@ -325,9 +325,7 @@ whole backfilled string, ignoring `?`s:
 goodPrefix :: String -> String -> Bool
 goodPrefix prefix suffix = and $ zipWith goodMatch (backfill prefix suffix) suffix
   where
-    goodMatch '?' _ = True
-    goodMatch _ '?' = True
-    goodMatch r c = r == c
+    goodMatch r c = r == '?' || c == '?' || r == c
 ```
 
 ```
@@ -346,7 +344,6 @@ rgy?g?rgb...
 ^^^^^^^^^
 ```
 
-
 One nice way to back-fill this is to just zip the result with a lagged version of
 itself (in this case, three steps back) and take the lagged version if you are
 at a `?`. The knot tying is: "assume you have the correct back-filled list
@@ -356,7 +353,7 @@ already `res`, how would you compute lagged items of it?"
 backfill :: String -> String -> String
 backfill prefix suffix = res
   where
-    res = prefix ++ zipWith pick suffix res
+    res = prefix ++ zipWith pick suffix res   -- recursively refer it itself
     pick '?' p = p -- backfill please
     pick r _ = r -- no need
 ```
@@ -368,7 +365,7 @@ bestCost :: String -> Int
 bestCost xs =
   maybe (length xs) fst . find (uncurry goodPrefix . snd)
     . drop 1 . zip [0 ..]
-    $ (inits xs, tails xs)
+    $ zip (inits xs) (tails xs)
 
 part1 :: String -> Int
 part1 = sum . map bestCost . lines
