@@ -7,6 +7,7 @@ Table of Contents
 * [Day 2](https://github.com/mstksg/advent-of-code/wiki/Reflections-2026#day-2)
 * [Day 3](https://github.com/mstksg/advent-of-code/wiki/Reflections-2026#day-3)
 * [Day 4](https://github.com/mstksg/advent-of-code/wiki/Reflections-2026#day-4)
+* [Day 5](https://github.com/mstksg/advent-of-code/wiki/Reflections-2026#day-5)
 
 
 Day 1
@@ -401,5 +402,25 @@ std dev              7.431 μs   (6.199 μs .. 9.888 μs)
 
 *(Code benchmarked might be different than the code
 described in the reflection writeup)*
+
+
+
+Day 5
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2026/day05.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Top](#)* / *[Prompt][d05p]* / *[Code][d05g]* / *[Standalone][d05s]*
+
+[d05p]: https://adventofcode.com/2026/day/5
+[d05g]: https://github.com/mstksg/advent-of-code/blob/main/2026/AOC2026/Day05.hs
+[d05s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2026/day05.md
+
+
+
+
 
 
