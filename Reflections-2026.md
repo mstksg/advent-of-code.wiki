@@ -419,8 +419,77 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 [d05g]: https://github.com/mstksg/advent-of-code/blob/main/2026/AOC2026/Day05.hs
 [d05s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2026/day05.md
 
+Advent of Parsing Instructions today heh. But overall not too bad.
+
+```haskell
+parseButt :: String -> Int -> Int
+parseButt = \case
+  ['*', n] -> (* digitToInt n)
+  ['/', n] -> (`div` digitToInt n)
+  [c, '-', '>', d] -> read . map (\r -> if r == c then d else r) . show
+  "oct" -> read . flip (showIntAtBase 8 intToDigit) ""
+  "bksp" -> (`div` 10)
+  c -> (+ read c) . (* 10)
+
+parseButts :: String -> [Int -> Int]
+parseButts = map (parseButt . tail . init) . words
+```
+
+The typical "try N combinations of all things" is `replicateM` for lists:
+
+```haskell
+part1 :: String -> Int
+part1 = sum . nubOrd . map (foldr ($) 0) . replicateM 3 . parseButts
+```
+
+For part 2 I pulled out my pre-written flood fill algorithm: we are basically
+"flood filling" all of the numbers reachable from 0 with buttons.
+
+```haskell
+floodFill :: Ord a => a -> (a -> [a]) -> Set a
+floodFill x0 f = go S.empty (S.singleton x0)
+  where
+    go innr outr
+      | S.null outr' = innr'
+      | otherwise = go innr' outr'
+      where
+        innr' = S.union innr outr
+        outr' = foldMap (S.fromList . f) outr `S.difference` innr'
+```
+
+This works nicely with `sequence :: [Int -> Int] -> Int -> [Int]`, so `sequence
+. parseButts` is literally the expander function (once we add the `9999`
+cutoff) for our flood fill.
+
+```haskell
+part2 :: String -> Int
+part2 = sum . floodFill 0 . rmap (filter (<= 9999)) . sequence . parseButts
+```
 
 
+### Day 5 Benchmarks
 
+```
+>> Day 05a
+benchmarking...
+time                 116.9 μs   (116.3 μs .. 117.4 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 117.0 μs   (116.8 μs .. 117.2 μs)
+std dev              947.4 ns   (812.7 ns .. 1.115 μs)
+
+* parsing and formatting times excluded
+
+>> Day 05b
+benchmarking...
+time                 25.06 ms   (24.79 ms .. 25.54 ms)
+                     0.999 R²   (0.998 R² .. 1.000 R²)
+mean                 25.03 ms   (24.94 ms .. 25.24 ms)
+std dev              304.1 μs   (155.3 μs .. 452.6 μs)
+
+* parsing and formatting times excluded
+```
+
+*(Code benchmarked might be different than the code
+described in the reflection writeup)*
 
 
