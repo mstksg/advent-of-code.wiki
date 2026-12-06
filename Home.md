@@ -1,6 +1,7 @@
 Check out the reflections page for each year!
 
 * [2016 Reflections](https://github.com/mstksg/advent-of-code/wiki/Reflections-2016)
+* [2017 Reflections](https://github.com/mstksg/advent-of-code/wiki/Reflections-2017)
 * [2018 Reflections](https://github.com/mstksg/advent-of-code/wiki/Reflections-2018)
 * [2019 Reflections](https://github.com/mstksg/advent-of-code/wiki/Reflections-2019)
 * [2020 Reflections](https://github.com/mstksg/advent-of-code/wiki/Reflections-2020)
