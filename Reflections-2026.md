@@ -10,6 +10,7 @@ Table of Contents
 * [Day 5](https://github.com/mstksg/advent-of-code/wiki/Reflections-2026#day-5)
 * [Day 6](https://github.com/mstksg/advent-of-code/wiki/Reflections-2026#day-6) (benchmark only)
 * [Day 7](https://github.com/mstksg/advent-of-code/wiki/Reflections-2026#day-7) (benchmark only)
+* [Day 8](https://github.com/mstksg/advent-of-code/wiki/Reflections-2026#day-8) (benchmark only)
 
 
 Day 1
@@ -553,17 +554,63 @@ This section is generated and compiled by the nix derivation at ./site/default.n
 ```
 >> Day 07a
 benchmarking...
-time                 56.33 ms   (54.56 ms .. 57.56 ms)
-                     0.998 R²   (0.996 R² .. 1.000 R²)
-mean                 55.46 ms   (54.61 ms .. 56.30 ms)
-std dev              1.541 ms   (1.059 ms .. 2.155 ms)
+time                 3.802 ms   (3.705 ms .. 3.877 ms)
+                     0.993 R²   (0.986 R² .. 0.997 R²)
+mean                 3.893 ms   (3.820 ms .. 4.048 ms)
+std dev              303.2 μs   (208.8 μs .. 438.1 μs)
+variance introduced by outliers: 52% (severely inflated)
 
 >> Day 07b
 benchmarking...
-time                 52.16 ms   (51.36 ms .. 53.00 ms)
-                     0.999 R²   (0.998 R² .. 1.000 R²)
-mean                 52.30 ms   (51.90 ms .. 52.65 ms)
-std dev              668.4 μs   (486.1 μs .. 976.7 μs)
+time                 51.77 ms   (51.23 ms .. 52.37 ms)
+                     0.999 R²   (0.995 R² .. 1.000 R²)
+mean                 52.16 ms   (51.73 ms .. 52.94 ms)
+std dev              1.113 ms   (486.3 μs .. 1.871 ms)
+```
+
+*(Code benchmarked might be different than the code
+described in the reflection writeup)*
+
+
+
+Day 8
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2026/day08.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Top](#)* / *[Prompt][d08p]* / *[Code][d08g]*
+
+[d08p]: https://adventofcode.com/2026/day/8
+[d08g]: https://github.com/mstksg/advent-of-code/blob/main/2026/AOC2026/Day08.hs
+[d08s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2026/day08.md
+
+
+
+### Day 8 Benchmarks
+
+```
+>> Day 08a
+benchmarking...
+time                 19.08 μs   (18.98 μs .. 19.22 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 19.16 μs   (19.07 μs .. 19.25 μs)
+std dev              293.8 ns   (245.7 ns .. 353.9 ns)
+variance introduced by outliers: 11% (moderately inflated)
+
+* parsing and formatting times excluded
+
+>> Day 08b
+benchmarking...
+time                 25.98 μs   (25.61 μs .. 26.63 μs)
+                     0.998 R²   (0.996 R² .. 1.000 R²)
+mean                 25.93 μs   (25.80 μs .. 26.27 μs)
+std dev              757.8 ns   (225.9 ns .. 1.301 μs)
+variance introduced by outliers: 31% (moderately inflated)
+
+* parsing and formatting times excluded
 ```
 
 *(Code benchmarked might be different than the code
