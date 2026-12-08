@@ -9,6 +9,7 @@ Table of Contents
 * [Day 4](https://github.com/mstksg/advent-of-code/wiki/Reflections-2026#day-4)
 * [Day 5](https://github.com/mstksg/advent-of-code/wiki/Reflections-2026#day-5)
 * [Day 6](https://github.com/mstksg/advent-of-code/wiki/Reflections-2026#day-6) (benchmark only)
+* [Day 7](https://github.com/mstksg/advent-of-code/wiki/Reflections-2026#day-7) (benchmark only)
 
 
 Day 1
@@ -524,6 +525,45 @@ mean                 6.210 ms   (6.170 ms .. 6.289 ms)
 std dev              154.7 μs   (126.1 μs .. 203.5 μs)
 
 * parsing and formatting times excluded
+```
+
+*(Code benchmarked might be different than the code
+described in the reflection writeup)*
+
+
+
+Day 7
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2026/day07.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Top](#)* / *[Prompt][d07p]* / *[Code][d07g]*
+
+[d07p]: https://adventofcode.com/2026/day/7
+[d07g]: https://github.com/mstksg/advent-of-code/blob/main/2026/AOC2026/Day07.hs
+[d07s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2026/day07.md
+
+
+
+### Day 7 Benchmarks
+
+```
+>> Day 07a
+benchmarking...
+time                 56.33 ms   (54.56 ms .. 57.56 ms)
+                     0.998 R²   (0.996 R² .. 1.000 R²)
+mean                 55.46 ms   (54.61 ms .. 56.30 ms)
+std dev              1.541 ms   (1.059 ms .. 2.155 ms)
+
+>> Day 07b
+benchmarking...
+time                 52.16 ms   (51.36 ms .. 53.00 ms)
+                     0.999 R²   (0.998 R² .. 1.000 R²)
+mean                 52.30 ms   (51.90 ms .. 52.65 ms)
+std dev              668.4 μs   (486.1 μs .. 976.7 μs)
 ```
 
 *(Code benchmarked might be different than the code
