@@ -11,6 +11,9 @@ Table of Contents
 * [Day 6](https://github.com/mstksg/advent-of-code/wiki/Reflections-2026#day-6) (benchmark only)
 * [Day 7](https://github.com/mstksg/advent-of-code/wiki/Reflections-2026#day-7) (benchmark only)
 * [Day 8](https://github.com/mstksg/advent-of-code/wiki/Reflections-2026#day-8)
+* [Day 9](https://github.com/mstksg/advent-of-code/wiki/Reflections-2026#day-9) (benchmark only)
+* [Day 10](https://github.com/mstksg/advent-of-code/wiki/Reflections-2026#day-10) (benchmark only)
+* [Day 11](https://github.com/mstksg/advent-of-code/wiki/Reflections-2026#day-11) (benchmark only)
 
 
 Day 1
@@ -698,6 +701,140 @@ time                 25.98 μs   (25.61 μs .. 26.63 μs)
 mean                 25.93 μs   (25.80 μs .. 26.27 μs)
 std dev              757.8 ns   (225.9 ns .. 1.301 μs)
 variance introduced by outliers: 31% (moderately inflated)
+
+* parsing and formatting times excluded
+```
+
+*(Code benchmarked might be different than the code
+described in the reflection writeup)*
+
+
+
+Day 9
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2026/day09.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Top](#)* / *[Prompt][d09p]* / *[Code][d09g]*
+
+[d09p]: https://adventofcode.com/2026/day/9
+[d09g]: https://github.com/mstksg/advent-of-code/blob/main/2026/AOC2026/Day09.hs
+[d09s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2026/day09.md
+
+
+
+### Day 9 Benchmarks
+
+```
+>> Day 09a
+benchmarking...
+time                 212.5 ms   (205.5 ms .. 226.6 ms)
+                     0.998 R²   (0.992 R² .. 1.000 R²)
+mean                 210.7 ms   (208.3 ms .. 215.6 ms)
+std dev              4.407 ms   (1.661 ms .. 6.414 ms)
+variance introduced by outliers: 14% (moderately inflated)
+
+* parsing and formatting times excluded
+
+>> Day 09b
+benchmarking...
+time                 17.41 s    (17.31 s .. 17.48 s)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 17.35 s    (17.27 s .. 17.37 s)
+std dev              50.41 ms   (10.12 ms .. 64.16 ms)
+variance introduced by outliers: 19% (moderately inflated)
+
+* parsing and formatting times excluded
+```
+
+*(Code benchmarked might be different than the code
+described in the reflection writeup)*
+
+
+
+Day 10
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2026/day10.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Top](#)* / *[Prompt][d10p]* / *[Code][d10g]*
+
+[d10p]: https://adventofcode.com/2026/day/10
+[d10g]: https://github.com/mstksg/advent-of-code/blob/main/2026/AOC2026/Day10.hs
+[d10s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2026/day10.md
+
+
+
+### Day 10 Benchmarks
+
+```
+>> Day 10a
+benchmarking...
+time                 8.215 ms   (8.119 ms .. 8.353 ms)
+                     0.998 R²   (0.997 R² .. 0.999 R²)
+mean                 8.228 ms   (8.162 ms .. 8.320 ms)
+std dev              217.8 μs   (178.2 μs .. 267.1 μs)
+
+* parsing and formatting times excluded
+
+>> Day 10b
+benchmarking...
+time                 3.842 s    (3.708 s .. 3.897 s)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 3.868 s    (3.839 s .. 3.914 s)
+std dev              47.30 ms   (18.38 ms .. 65.01 ms)
+variance introduced by outliers: 19% (moderately inflated)
+
+* parsing and formatting times excluded
+```
+
+*(Code benchmarked might be different than the code
+described in the reflection writeup)*
+
+
+
+Day 11
+------
+
+<!--
+This section is generated and compiled by the nix derivation at ./site/default.nix from the the file
+`./reflections/2026/day11.md`.  If you want to edit this, edit that file instead!
+-->
+
+*[Top](#)* / *[Prompt][d11p]* / *[Code][d11g]*
+
+[d11p]: https://adventofcode.com/2026/day/11
+[d11g]: https://github.com/mstksg/advent-of-code/blob/main/2026/AOC2026/Day11.hs
+[d11s]: https://github.com/mstksg/advent-of-code/blob/main/reflections/2026/day11.md
+
+
+
+### Day 11 Benchmarks
+
+```
+>> Day 11a
+benchmarking...
+time                 1.097 μs   (1.083 μs .. 1.114 μs)
+                     0.999 R²   (0.998 R² .. 1.000 R²)
+mean                 1.089 μs   (1.084 μs .. 1.100 μs)
+std dev              22.20 ns   (15.63 ns .. 32.56 ns)
+variance introduced by outliers: 24% (moderately inflated)
+
+* parsing and formatting times excluded
+
+>> Day 11b
+benchmarking...
+time                 959.3 ms   (923.9 ms .. 980.8 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 957.6 ms   (948.4 ms .. 963.0 ms)
+std dev              8.846 ms   (4.184 ms .. 11.19 ms)
+variance introduced by outliers: 19% (moderately inflated)
 
 * parsing and formatting times excluded
 ```
